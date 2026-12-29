@@ -20,7 +20,7 @@ Three opening-turn smoke checks used actual 5+0 clocks and the existing explicit
 
 All six recorded plies were independently legal-checked by Stockfish. Clock accounting, saved replay positions, style disclosure, completed-game review, invalid-style rejection, and rejection of uncalibrated rated matches passed.
 
-In this position all three strategies chose the same move. Their static evaluations differ elsewhere, but no claim is made that they play distinctive openings or achieve a particular Elo. No full new match series or independent move-quality benchmark was run for these alternate strategies. The existing five real-clock timing games and earlier twenty-game reference benchmark are preserved as historical evidence.
+In this position all three strategies chose the same move. Their static evaluations differ elsewhere, but no claim is made that they play distinctive openings or achieve a particular Elo. This initial smoke check did not run full matches. The subsequent [six-game real-clock strategy reference test](strategy-reference.md) reports full matches and independent move-quality analysis. The existing five real-clock timing games and earlier twenty-game reference benchmark are preserved as historical evidence.
 
 The partner service remains a local disclosed-AI demonstrator; no external site has been integrated.
 

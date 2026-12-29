@@ -111,6 +111,21 @@ The original balanced evaluation is preserved in the 0.3.1 engine. The local dem
 - In the bundled UCI engine, the fixed option is `setoption name Style value Balanced|Activity|Structure`. Changing it clears search caches.
 - GET /v1/matches/{id}/review returns a completed-game record with actual positions, captures, checks, promotions, castling, real turn times and search depth when available. It rejects active matches. The local demo can step through the recorded positions after the game has ended. The engine's own search scores are not independent error grades.
 - The previous pacing options and 5+0 clock accounting are unchanged.
-- See [strategy verification](benchmarks/strategies.md) and [raw checks](../benchmarks/strategy/) for the new static and actual-clock smoke checks. Earlier calibration and pacing reports pertain to the original balanced engine and original test runs, not to the alternative strategies. No full new reference series was run.
+- See [strategy verification](benchmarks/strategies.md) and [raw checks](../benchmarks/strategy/) for the new static and actual-clock smoke checks. Earlier calibration and pacing reports pertain to the original balanced engine and original test runs, not to the alternative strategies. The subsequent [six-game real-clock strategy reference test](benchmarks/strategy-reference.md) records independent game analysis and a clock-management failure; alternate strategies remain uncalibrated.
 
 The optional learning candidate remains a separate experimental build and does not implement the new Style option. The service uses the original balanced engine by default.
+
+### Reproduce a strategy reference match
+
+Run the service locally, then use an official compatible Stockfish binary and select one explicit strategy. The final optional argument is `balanced`, `activity`, or `structure`:
+
+    node scripts/paced-service-benchmark.mjs 8766 cheap-steak 1960 white 3s /path/to/stockfish data/reference/activity-white.json activity
+
+This is a full real 5+0 reference game, not a timed simulation. Use separate games with Black and White for each selected strategy.
+
+Full rule comparisons against independent Stockfish are also available:
+
+    python3 tests/verify-legality.py --stockfish /path/to/stockfish
+
+This compares complete legal move sets in archived positions and perft counts in special rule positions; it does not play or accelerate a game.
+

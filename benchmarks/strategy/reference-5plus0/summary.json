@@ -1,0 +1,173 @@
+{
+  "method": "Real 5+0 local disclosed AI matches, actual service clock accounting. Same nominal 1960 reference and fixed disclosed 3-second presentation preference. No accelerated clocks. Two games per strategy, alternate colors. Each strategy remains provisional, not a population Elo estimate.",
+  "referenceEngine": "Stockfish dev-20261226-2ff5946d",
+  "profiles": [
+    {
+      "style": "balanced",
+      "referenceTarget": 1960,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "verifiedClockRows": 296,
+      "aiActualTurn": {
+        "count": 148,
+        "meanMs": 3698.38,
+        "medianMs": 3002.5,
+        "minMs": 35,
+        "maxMs": 10105
+      },
+      "aiCalculation": {
+        "count": 148,
+        "meanMs": 3262.92,
+        "medianMs": 2822.41,
+        "minMs": 0.43,
+        "maxMs": 10004.1
+      },
+      "aiDisclosedPresentationWait": {
+        "count": 148,
+        "meanMs": 352.36,
+        "medianMs": 0.0,
+        "minMs": 0,
+        "maxMs": 2957.18
+      },
+      "games": [
+        {
+          "game": 1,
+          "color": "white",
+          "result": "0-1",
+          "termination": "time-forfeit",
+          "plies": 202,
+          "wallTimeMs": 609004,
+          "finalClocksMs": {
+            "white": 0,
+            "black": 4455
+          }
+        },
+        {
+          "game": 2,
+          "color": "black",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 94,
+          "wallTimeMs": 543174,
+          "finalClocksMs": {
+            "white": 13978,
+            "black": 52627
+          }
+        }
+      ]
+    },
+    {
+      "style": "activity",
+      "referenceTarget": 1960,
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "verifiedClockRows": 187,
+      "aiActualTurn": {
+        "count": 94,
+        "meanMs": 5266.62,
+        "medianMs": 4695.0,
+        "minMs": 3000,
+        "maxMs": 10171
+      },
+      "aiCalculation": {
+        "count": 94,
+        "meanMs": 4880.37,
+        "medianMs": 4497.81,
+        "minMs": 0.56,
+        "maxMs": 10003.89
+      },
+      "aiDisclosedPresentationWait": {
+        "count": 94,
+        "meanMs": 252.85,
+        "medianMs": 0.0,
+        "minMs": 0,
+        "maxMs": 2943.25
+      },
+      "games": [
+        {
+          "game": 3,
+          "color": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 85,
+          "wallTimeMs": 523000,
+          "finalClocksMs": {
+            "white": 64351,
+            "black": 21333
+          }
+        },
+        {
+          "game": 4,
+          "color": "black",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 102,
+          "wallTimeMs": 545979,
+          "finalClocksMs": {
+            "white": 23852,
+            "black": 40587
+          }
+        }
+      ]
+    },
+    {
+      "style": "structure",
+      "referenceTarget": 1960,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "verifiedClockRows": 218,
+      "aiActualTurn": {
+        "count": 109,
+        "meanMs": 4938.48,
+        "medianMs": 4127,
+        "minMs": 1695,
+        "maxMs": 10165
+      },
+      "aiCalculation": {
+        "count": 109,
+        "meanMs": 4273.31,
+        "medianMs": 3918.45,
+        "minMs": 0.56,
+        "maxMs": 10001.93
+      },
+      "aiDisclosedPresentationWait": {
+        "count": 109,
+        "meanMs": 550.07,
+        "medianMs": 0,
+        "minMs": 0,
+        "maxMs": 2938.73
+      },
+      "games": [
+        {
+          "game": 5,
+          "color": "white",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 90,
+          "wallTimeMs": 499202,
+          "finalClocksMs": {
+            "white": 58707,
+            "black": 52288
+          }
+        },
+        {
+          "game": 6,
+          "color": "black",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 128,
+          "wallTimeMs": 605129,
+          "finalClocksMs": {
+            "white": 3059,
+            "black": 2999
+          }
+        }
+      ]
+    }
+  ],
+  "completedGames": 6,
+  "verifiedClockPlies": 701
+}
