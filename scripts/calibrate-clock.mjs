@@ -6,8 +6,9 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here=dirname(fileURLToPath(import.meta.url));
+const root=resolve(here,'..');
 function parseArgs(args){
-  const out={games:1,baseMinutes:5,startColor:'white',studyDepth:0,elo:1448,maxPlies:1000,stockfish:process.env.STOCKFISH_BIN||'',engine:resolve(here,'sirco-cheap-steak'),output:resolve(here,'sirco-elo-match.json')};
+  const out={games:1,baseMinutes:5,startColor:'white',studyDepth:0,elo:1448,maxPlies:1000,stockfish:process.env.STOCKFISH_BIN||'',engine:resolve(root,'build','sirco-cheap-steak'),output:resolve(root,'data','sirco-elo-match.json')};
   for(let i=0;i<args.length;i++){
     const a=args[i];
     if(a==='--help'||a==='-h') return {help:true};
@@ -29,7 +30,7 @@ function parseArgs(args){
 const HELP=`Run completed games between Sirco Cheap Steak and Stockfish.
 
 Usage:
-  node calibrate-clock.mjs --stockfish /path/to/stockfish [options]
+  node scripts/calibrate-clock.mjs --stockfish /path/to/stockfish [options]
 
 Options:
   --games N          Number of games (default 1; colors alternate)
@@ -38,15 +39,15 @@ Options:
   --study-depth N   Disclosed engine depth cap, 0 means uncapped
   --elo N            Fixed opponent target (1320..3190; default 1448)
   --max-plies N      Safety cap per game (default 1000)
-  --engine PATH      Sirco executable (default ./sirco-cheap-steak)
-  --out PATH         JSON results path (default ./sirco-elo-match.json)
+  --engine PATH      Sirco executable (default ./build/sirco-cheap-steak)
+  --out PATH         JSON results path (default ./data/sirco-elo-match.json)
 
 Stockfish is not bundled. Its UCI_LimitStrength option is enabled and UCI_Elo
 is fixed to the requested reference value throughout the batch. Elo is updated from real results using K=32.
 The estimate is specific to this benchmark, not a verified Chess.com rating.`;
 
 class UciProcess{
-  constructor(command,label){this.command=command;this.label=label;this.lines=[];this.waiters=[];this.closed=false;this.stderr='';this.child=spawn(command,[],{cwd:here,stdio:['pipe','pipe','pipe']});
+  constructor(command,label){this.command=command;this.label=label;this.lines=[];this.waiters=[];this.closed=false;this.stderr='';this.child=spawn(command,[],{cwd:process.cwd(),stdio:['pipe','pipe','pipe']});
     this.rl=createInterface({input:this.child.stdout,crlfDelay:Infinity});
     this.rl.on('line',line=>{this.lines.push(line);for(let i=0;i<this.waiters.length;i++){const w=this.waiters[i];if(w.predicate(line)){this.waiters.splice(i,1);clearTimeout(w.timer);w.resolve(line);break;}}});
     this.child.stderr.on('data',chunk=>{this.stderr=(this.stderr+chunk.toString()).slice(-4096);});

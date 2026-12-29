@@ -65,16 +65,16 @@ The baseline and candidate both built from a clean source directory with C++17 a
 
 ## Research and limitations
 
-A 2025 Cognitive Science study analyzed over 12 million online chess games and found an association between time spent thinking and the value of further calculation. A 2016 study of 100 speed-chess games similarly examined the importance of calculation. These are aggregate published findings, not raw human-game data analyzed by this project. See RESEARCH.md for references. The implementation uses actual chess clocks and fixed, disclosed presentation choices, not human timing imitation.
+A 2025 Cognitive Science study analyzed over 12 million online chess games and found an association between time spent thinking and the value of further calculation. A 2016 study of 100 speed-chess games similarly examined the importance of calculation. These are aggregate published findings, not raw human-game data analyzed by this project. See docs/research.md for references. The implementation uses actual chess clocks and fixed, disclosed presentation choices, not human timing imitation.
 
 No external partner API was provided or integrated. The service remains local-only, standard chess, and requires explicit AI opponent acknowledgment.
 
 ## Data
 
-- paced-runs/: four individual raw lower-strength match records.
-- high-strength-runs/: one unrestricted reference match and one clock-pressure check.
-- paced-match-data.json: full aggregated moves and timing records.
-- paced-timing-summary.json: per-profile timing and clock validation.
-- paced-independent-analysis.json: independent legality and move quality evidence.
-- pacing-verification/smoke-results.json: actual opening-turn results.
-- BASELINE-MATCHES.json and BASELINE-ANALYSIS.json: previous 20-game evidence.
+- benchmarks/pacing/runs/: four individual raw lower-strength match records.
+- benchmarks/pacing/high-strength/: one unrestricted reference match and one clock-pressure check.
+- benchmarks/pacing/matches.json: full aggregated moves and timing records.
+- benchmarks/pacing/timing-summary.json: per-profile timing and clock validation.
+- benchmarks/pacing/analysis.json: independent legality and move quality evidence.
+- benchmarks/pacing/verification/smoke-results.json: actual opening-turn results.
+- benchmarks/baseline/matches.json and benchmarks/baseline/analysis.json: previous 20-game evidence.

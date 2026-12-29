@@ -23,3 +23,5 @@ All six recorded plies were independently legal-checked by Stockfish. Clock acco
 In this position all three strategies chose the same move. Their static evaluations differ elsewhere, but no claim is made that they play distinctive openings or achieve a particular Elo. No full new match series or independent move-quality benchmark was run for these alternate strategies. The existing five real-clock timing games and earlier twenty-game reference benchmark are preserved as historical evidence.
 
 The partner service remains a local disclosed-AI demonstrator; no external site has been integrated.
+
+Raw verification data: [benchmarks/strategy](../../benchmarks/strategy/).

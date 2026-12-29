@@ -8,7 +8,7 @@ import { dirname,resolve } from 'node:path';
 const [portRaw,profile,eloRaw,color,pace,sfPath,output]=process.argv.slice(2);
 const port=Number(portRaw),elo=Number(eloRaw);
 if(!Number.isInteger(port)||port<1||port>65535||!['cheap-steak-novice','cheap-steak-club','cheap-steak'].includes(profile)||!['white','black'].includes(color)||!['off','3s','6s'].includes(pace)||!Number.isInteger(elo)||elo<1320||elo>3190||!sfPath||!output)
- throw Error('Usage: node paced-service-benchmark.mjs PORT BOT_ID SF_TARGET white|black off|3s|6s STOCKFISH OUT_JSON');
+ throw Error('Usage: node scripts/paced-service-benchmark.mjs PORT BOT_ID SF_TARGET white|black off|3s|6s STOCKFISH OUT_JSON');
 const base='http://127.0.0.1:'+port;
 async function api(path,body) {
   const r=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{'content-type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});

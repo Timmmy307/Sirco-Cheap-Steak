@@ -80,9 +80,8 @@ The earlier fast benchmark was completed before the instruction to use ordinary 
 - Standard initial positions; alternating Sirco color, 10 games each color; up to eight independent boards run concurrently. Time is never accelerated. A safety ply cap of 1,000 was not reached. All games ended by checkmate.
 - Independent Stockfish validation and 100,000-node analysis after completion. The archive includes raw per-game time, move and evaluation data.
 
-    g++ -O3 -std=c++17 -pthread Sirco-Cheap-Steak-v0.3.cpp -o sirco-cheap-steak
-    python3 Sirco-20-Blitz-Run.py --stockfish /path/to/stockfish --engine ./sirco-cheap-steak --output blitz-results
-    python3 Sirco-20-Blitz-Aggregate.py --games blitz-results --out Sirco-20-Blitz-Match-Data.json
-    python3 Sirco-20-Blitz-Analyze.py --stockfish /path/to/stockfish --games blitz-results --out Sirco-20-Blitz-Move-Analysis.json
+    make
+    node scripts/calibrate-clock.mjs --stockfish /path/to/stockfish --games 20 --base-minutes 5 --elo 1448 --out data/baseline-reproduction.json
+    python3 scripts/analyze-moves.py --stockfish /path/to/stockfish --match data/baseline-reproduction.json --nodes 100000 --out data/baseline-reproduction-analysis.json
 
-Stockfish is not bundled. Real-clock runtime depends on available CPU resources.
+These commands run an equivalent reference series with the current balanced engine; the archived 0.3 run used the earlier engine and runner. The original match records and analysis are preserved under [benchmarks/baseline](../../benchmarks/baseline/).

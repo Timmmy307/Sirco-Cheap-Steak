@@ -1,13 +1,21 @@
 CXX ?= g++
 CXXFLAGS ?= -O3 -std=c++17 -pthread -Wall -Wextra -Wpedantic
-all: sirco-cheap-steak
-sirco-cheap-steak: engine.cpp
-	$(CXX) $(CXXFLAGS) engine.cpp -o sirco-cheap-steak
-clean:
-	rm -f sirco-cheap-steak sirco-candidate
-.PHONY: all clean
+ENGINE_DIR := src/engine
+BUILD_DIR := build
 
-candidate: sirco-candidate
-sirco-candidate: engine_candidate.cpp learned_weights.hpp
-	$(CXX) $(CXXFLAGS) engine_candidate.cpp -o sirco-candidate
-.PHONY: candidate
+.PHONY: all candidate clean
+all: $(BUILD_DIR)/sirco-cheap-steak
+
+$(BUILD_DIR):
+	mkdir -p $@
+
+$(BUILD_DIR)/sirco-cheap-steak: $(ENGINE_DIR)/engine.cpp | $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) $< -o $@
+
+candidate: $(BUILD_DIR)/sirco-candidate
+
+$(BUILD_DIR)/sirco-candidate: $(ENGINE_DIR)/engine_candidate.cpp $(ENGINE_DIR)/learned_weights.hpp | $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) $< -o $@
+
+clean:
+	rm -f $(BUILD_DIR)/sirco-cheap-steak $(BUILD_DIR)/sirco-candidate

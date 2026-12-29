@@ -25,5 +25,5 @@ for(const style of styles){
  const rev=await req(path+'/review');assert.equal(rev.code,200);assert.equal(rev.data.rows.length,2);assert.equal(rev.data.style,style.id);assert.equal(rev.data.positionsAvailable,true);assert.equal(rev.data.rows[1].fen,m.fen);
  checks.push({style:style.id,move:row.move,turnMs:row.actualTurnMs,searchMs:row.search.actualSearchResponseMs,events:row.events,reviewVerified:true,clockVerified:true});
 }
-await mkdir('strategy-verification',{recursive:true});const output={method:'Three real 5+0 opening-turn smoke checks, one AI move each, with explicit fixed presentation pacing; opponent resigned after the move. No clock acceleration.',invalidStyleRejected:true,uncalibratedRatedStyleRejected:true,completedReviewOnly:true,checks};
-await writeFile('strategy-verification/service-checks.json',JSON.stringify(output,null,2)+'\n');console.log(JSON.stringify(output,null,2));
+await mkdir('data/test-results/strategy',{recursive:true});const output={method:'Three real 5+0 opening-turn smoke checks, one AI move each, with explicit fixed presentation pacing; opponent resigned after the move. No clock acceleration.',invalidStyleRejected:true,uncalibratedRatedStyleRejected:true,completedReviewOnly:true,checks};
+await writeFile('data/test-results/strategy/service-checks.json',JSON.stringify(output,null,2)+'\n');console.log(JSON.stringify(output,null,2));

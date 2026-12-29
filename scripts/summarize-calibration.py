@@ -2,8 +2,8 @@
 """Aggregate completed real-clock game records. Does not play or simulate matches."""
 import json, math, statistics, sys
 from pathlib import Path
-root=Path(__file__).resolve().parent
-runs=root/'calibration-runs'
+root=Path(__file__).resolve().parents[1]/'benchmarks'/'calibration'
+runs=root/'runs'
 for depth in (1,3):
     records=[json.loads(path.read_text()) for path in sorted(runs.glob(f'depth-{depth}-game-*.json'))]
     if not records: continue
@@ -23,5 +23,5 @@ for depth in (1,3):
             'totalPlies':sum(g['plies'] for g in games),'sircoTiming':timing('study'),'stockfishTiming':timing('stockfish'),
             'wallTimePerMatchSeconds':[round(r['summary']['wallTimeMs']/1000,3) for r in records]},
             'limitation':'Only four planned games per depth, not a population rating. Stockfish target is nominal. 0% or 100% scores have no finite logistic performance estimate.'}
-    (root/f'calibration-depth-{depth}.json').write_text(json.dumps(result,indent=2)+'\n')
+    (root/f'depth-{depth}.json').write_text(json.dumps(result,indent=2)+'\n')
     print(depth,json.dumps(result['summary']))

@@ -1,114 +1,45 @@
-# Sirco Cheap Steak — partner bot service
+# Sirco Cheap Steak
 
-Local, disclosed AI opponents for an authorized matchmaking platform. The C++ engine is the original v0.3 UCI engine. No account login, external site automation, or human identity simulation is included. The local demo offers explicit optional fixed presentation pacing; it is disclosed, separately logged, and not a model of human behavior.
+An original C++ chess engine with a local Node.js service and playable web demo for **clearly disclosed AI opponents**.
 
-## Run locally
+## Quick start
 
-Requires a C++17 compiler, make, and Node.js 20+.
+Requirements: a C++17 compiler, Make, and Node.js 20+.
 
-    make
-    npm start
+```bash
+make
+npm start
+```
 
-Open http://127.0.0.1:8766 to try a real 5+0 match. The UI explicitly identifies the opponent as an AI and offers an optional 3-second or 6-second minimum turn, or no pacing. The browser demo defaults to the 3-second option; the API defaults to off for backward compatibility. Data is saved to data/state.json. Set STATE_FILE to use a different local file. The service listens only on loopback; a partner's authenticated backend can proxy authorized calls. Optional BOT_API_KEY protects HTTP calls (the bundled browser demo is intended for unauthenticated loopback use).
+Open [http://127.0.0.1:8766](http://127.0.0.1:8766) to play a real 5+0 match.
 
-## Integration contract
+The engine is also available as a standalone UCI executable at `build/sirco-cheap-steak`.
 
-All bodies are JSON. Setting acceptBotOpponent to true records that the AI was disclosed to the player. The caller must display the bot identity and use the explicit bot match flow. The partner should keep human-only rated matchmaking separate unless its rules explicitly allow bot games.
+## Features
 
-| Endpoint | Purpose |
+- Standard chess with legal-move generation, iterative search and real clocks.
+- Provisional reference-Elo profiles, three explicit strategic preferences, and optional disclosed pacing.
+- Local HTTP API, persistent game history and completed-game replay.
+- Separate experimental evaluation-learning candidate (`make candidate`).
+
+## Project layout
+
+| Directory | Contents |
 |---|---|
-| GET /v1/health | Service status |
-| GET /v1/bots | Identity, rating provenance, strength cap, UTC availability and capacity |
-| GET /v1/matches | Persistent match records |
-| POST /v1/matches | Start a disclosed local match |
-| GET /v1/matches/{id} | Board position, legal moves, current clocks, result |
-| POST /v1/matches/{id}/opponent-move | Submit legal UCI move from opponent |
-| POST /v1/matches/{id}/bot-move | Calculate bot's next move on its real clock |
-| POST /v1/matches/{id}/resign | Opponent resigns |
+| [src/engine](src/engine/) | C++ engine and experimental evaluation candidate |
+| [src/service](src/service/) | Local Node.js API, configuration and UCI adapter |
+| [web](web/) | Playable chess interface |
+| [tests](tests/) | Verification scripts |
+| [scripts](scripts/) | Reference matches, analysis and evaluation fitting |
+| [benchmarks](benchmarks/) | Recorded matches and reproducible analysis data |
+| [docs](docs/) | API, operation guide and optional benchmark notes |
 
-Create a match:
+## Documentation
 
-    curl -s http://127.0.0.1:8766/v1/matches -H 'content-type: application/json' -d '{"botId":"cheap-steak-club","botColor":"black","opponent":{"kind":"human"},"acceptBotOpponent":true,"baseMs":300000,"incrementMs":0}'
+- [Operation and integration guide](docs/guide.md)
+- [Benchmark notes](docs/benchmarks/)
+- [Research and limitations](docs/research.md)
 
-Submit opponent move:
+Run `npm test` for the pacing arithmetic checks. The full reference benchmarks use real match clocks, and Stockfish is a separate optional dependency. Previously measured ratings remain provisional; the alternate strategies are not independently calibrated.
 
-    curl -s http://127.0.0.1:8766/v1/matches/MATCH_ID/opponent-move -H 'content-type: application/json' -d '{"move":"e2e4"}'
-
-Then request the bot turn:
-
-    curl -s http://127.0.0.1:8766/v1/matches/MATCH_ID/bot-move -H 'content-type: application/json' -d '{}'
-
-Use the returned server state as authoritative. Requests must alternate by turn and are serialized per match. Actual turn duration includes waiting for the request and actual calculation. Servers should request the bot move promptly; dropped requests leave the real clock running. The response includes the UCI move, actual turn duration, returned search depth and nodes, optional separately measured presentation wait, and updated clocks. The service validates legal moves before applying them. The service's local draw policy automatically recognizes claimable threefold and 50-move draws, plus stalemate and insufficient material; timeout adjudication is simplified and should be reconciled with the partner's official game rules.
-
-## Rating and availability
-
-The unrestricted Cheap Steak reference estimate is approximately 1960 from the existing 20-game 5+0 benchmark against Stockfish's nominal setting of 1448. It is not a verified human-pool rating. Two restricted-search configurations have preliminary reference estimates of 1129 (1/4 versus Stockfish nominal 1320) and 1448 (2/4 versus nominal 1448). Estimates are based on only four games each and have substantial uncertainty. The public opponent selector displays Elo estimates, not numbered levels. No artificial Elo increases are generated. For local reference-engine matches with a trusted reference rating, set rated: true and opponent.kind: reference-engine with referenceRating. Updates apply K=32 Elo to actual completed results. Human demo matches are unrated.
-
-The service uses explicit UTC availability windows and capacity in profiles.json; no fake personal history or absence is generated. The adapter may pick an available bot by a measured rating and call this service only after the user accepts a bot opponent. Keep an authorized server-side mapping from partner match IDs to local match IDs. The actual partner network contract is not supplied yet; this service does not connect to an external site.
-
-## Limitations
-
-This is a local single-process demonstrator; use an authenticated partner backend and a transactional database/queue for a multi-server production deployment. Availability windows do not interrupt active matches. The rating estimates are not interchangeable with external chess rating pools. This demo supports standard chess and defaults to queen promotion; other promotion choices are supported by the UCI move API. See BASELINE-BENCHMARK.md for the real-clock reference run.
-
-## Evaluation learning
-
-`engine_candidate.cpp` is a separate, buildable learning candidate. The original deployed engine remains unchanged. It uses coefficients fitted on independently analyzed completed reference games, not fabricated progression. The fitted correction is bounded to ±300 centipawns. The whole-game held-out test contains 254 positions; static evaluation MAE improved from 147.06 to 144.16 CP, and RMSE from 200.69 to 186.75 CP. Validation RMSE increased, so results are mixed, and no playing-strength improvement is established. See `learning-report.json`.
-
-Build with:
-
-    make candidate
-
-The trainer uses NumPy for offline fitting. It takes the matching match history and move review, keeps whole games separate, tunes regularization on validation games, and reports a separate test split:
-
-    python3 train-evaluation.py --engine ./sirco-candidate --match BASELINE-MATCHES.json --analysis BASELINE-ANALYSIS.json --header learned_weights.hpp --report learning-report.json
-    make candidate
-
-Use the original baseline and candidate in separate batches with `calibrate-clock.mjs`, identical reference target and clock settings, alternate colors, and compare actual results. Do not deploy the candidate on the basis of static evaluation alone. Additional completed games may be added to the training dataset after independent review; don't reuse the same holdout repeatedly for tuning.
-
-See CALIBRATION-REPORT.md for the previous unpaced match evidence and RESEARCH.md for research context; PACING-REPORT.md covers the new paced service. The included calibration and analysis data are engine-game records, not human-player datasets.
-
-## Explicit AI presentation pacing (new)
-
-Pacing changes presentation only, not the C++ move selection or search limits. This is intentionally a fixed, visible accessibility/gameplay preference, not a human-timing simulator.
-
-- GET /v1/bots returns `presentationPaces` and the clock reserve.
-- POST /v1/matches accepts `paceMode`: `off` (API default), `3s` or `6s`. Selection is immutable for that match. The UI displays the preference and AI identity.
-- A minimum is measured from the beginning of the AI's turn, not added on top of calculation. The wait is limited by the actual remaining clock with a fixed 3-second reserve; if the search is already longer than the minimum, no presentation wait is added. Real time continues running during the wait. No random delays, opponent modeling, artificial mistakes, or human-likeness classifier are used.
-- GET match reports `botPhase` during the active request: calculating, presentation-pacing, or applying. Every bot move records `actualTurnMs`, `search.actualSearchResponseMs`, `search.presentationPacing.plannedWaitMs` and `search.presentationPacing.actualWaitMs`.
-- Paced matches are unrated in this demo. Existing reference estimates are from the unpaced baseline; a future series must separately calibrate the paced settings. The service rejects combining pacing with rated reference updates.
-- The wait cannot prevent a flag caused by computation, a stalled client, OS scheduling, or network overhead. The authoritative clock still applies.
-
-Example with fixed pacing:
-
-    curl -s http://127.0.0.1:8766/v1/matches -H 'content-type: application/json' -d '{"botId":"cheap-steak-club","botColor":"black","opponent":{"kind":"human"},"acceptBotOpponent":true,"baseMs":300000,"incrementMs":0,"paceMode":"3s"}'
-
-Use the actual local reference test with service running:
-
-    node paced-service-benchmark.mjs 8766 cheap-steak-club 1448 white 3s /path/to/stockfish paced-runs/depth-3-white.json
-
-The benchmark uses loopback only, real 5+0 service clocks and independent Stockfish. Run separate games for each color. Each board can last up to approximately ten minutes. The included benchmark records and timing summary contain the actual results.
-
-### Verification commands
-
-With a fresh local test server and free capacity:
-
-    node check-pacing-boundary.mjs
-    node verify-pacing-service.mjs 8766
-    node verify-low-clock.mjs 8766
-
-The first command checks only configuration and arithmetic; the second runs real 5+0 opening-turn smoke checks. The third deliberately permits a real five-minute clock to reach its final seconds before testing a legal move, so allow about five minutes. It is not a rated match. Do not run these commands against production game state. For the full reference matches, run the benchmark runner per profile/color and then use `summarize-paced.py`, `analyze-moves.py`, and `make-pacing-report.py`.
-
-The original release's independent review was executed as two batches (restricted profiles and unrestricted profile), then joined with `merge-independent.py`; a single review of the aggregate is also equivalent in purpose. All analysis is after game completion and does not change match clock speed.
-
-## Strategic preferences and postgame review (service 0.5)
-
-The original balanced evaluation is preserved in the 0.3.1 engine. the local demo lets the player choose an explicitly displayed AI strategy: Balanced, Piece activity, or Pawn structure. The alternative strategies alter genuine static chess evaluation terms, not timing, random mistakes, or human-behavior imitation. Their ratings have not been independently calibrated; they cannot update the existing balanced reference rating.
-
-- GET /v1/bots returns a `styles` list.
-- POST /v1/matches accepts `style`: `balanced` (default), `activity`, or `structure`. The selection is fixed for the duration of a match and visible in the bot record. Non-balanced matches must be unrated. Old API clients default to balanced.
-- In the bundled UCI engine, the fixed option is `setoption name Style value Balanced|Activity|Structure`. Changing it clears search caches.
-- GET /v1/matches/{id}/review returns a completed-game record with actual positions, captures, checks, promotions, castling, real turn times and search depth when available. It rejects active matches. The local demo can step through the recorded positions after the game has ended. The engine's own search scores are not independent error grades.
-- The previous pacing options and 5+0 clock accounting are unchanged.
-- See STRATEGY-REPORT.md and strategy-verification/ for the new static and actual-clock smoke checks. Earlier calibration and pacing reports pertain to the original balanced engine and original test runs, not to the alternative strategies. No full new reference series was run.
-
-The optional learning candidate remains a separate experimental build and does not implement the new Style option. The service uses the original balanced engine by default.
+The service listens on loopback by default and requires explicit AI-opponent acknowledgment. It does not automate external chess accounts.

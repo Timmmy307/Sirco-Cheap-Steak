@@ -31,4 +31,4 @@ for(const mode of ['off','3s','6s']){
  result.modes.push({mode,phaseObserved:phase,move:row.move,actualTurnMs:row.actualTurnMs,searchResponseMs:row.search.actualSearchResponseMs,presentationPacing:timing,requestMs:performance.now()-start,clockLeftMs:row.remainingMs});
  const last=await req(path+'/resign',{});assert.equal(last.data.status,'completed');
 }
-await mkdir('pacing-verification',{recursive:true});await writeFile('pacing-verification/smoke-results.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+await mkdir('data/test-results/pacing',{recursive:true});await writeFile('data/test-results/pacing/smoke-results.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

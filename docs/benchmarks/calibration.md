@@ -62,7 +62,7 @@ The baseline and candidate both compiled with an optimized C++17 build and warni
 
 Build with `make`; use the official compatible Stockfish binary separately. For example:
 
-    node calibrate-clock.mjs --stockfish /path/to/stockfish --study-depth 1 --elo 1320 --base-minutes 5 --games 4 --out calibration-depth-1.json
-    python3 analyze-moves.py --stockfish /path/to/stockfish --match calibration-depth-1.json --nodes 50000 --out calibration-depth-1-analysis.json
+    node scripts/calibrate-clock.mjs --stockfish /path/to/stockfish --study-depth 1 --elo 1320 --base-minutes 5 --games 4 --out data/calibration-depth-1.json
+    python3 scripts/analyze-moves.py --stockfish /path/to/stockfish --match data/calibration-depth-1.json --nodes 50000 --out data/calibration-depth-1-analysis.json
 
-The actual runs used independent single-game processes in parallel, alternating colors. The original per-game records are included in calibration-runs/. The aggregated JSON and independent analysis JSON preserve all move, clock, and evaluation data. Real matches may take several minutes per board. 
+The actual runs used independent single-game processes in parallel, alternating colors. The original per-game records are included in benchmarks/calibration/runs/. The aggregated JSON and independent analysis JSON preserve all move, clock, and evaluation data. Real matches may take several minutes per board. 

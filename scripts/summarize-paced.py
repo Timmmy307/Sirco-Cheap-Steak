@@ -2,7 +2,7 @@
 """Aggregate completed real service matches and verify clock accounting, not human likeness."""
 import json, statistics, math
 from pathlib import Path
-root=Path(__file__).resolve().parent
+root=Path(__file__).resolve().parents[1]/'benchmarks'/'pacing'
 def read(p): return json.loads(p.read_text())
 def quantile(xs,p):
     if not xs: return None
@@ -14,7 +14,7 @@ def distribution(xs):
 records=[]; stats=[]
 for depth in (1,3,None):
     expected=1 if depth is None else 2
-    paths=sorted((root/'high-strength-runs').glob('unrestricted-*.json')) if depth is None else sorted((root/'paced-runs').glob(f'depth-{depth}-*.json'))
+    paths=sorted((p for p in (root/'high-strength').glob('unrestricted-*.json') if not p.name.endswith('-independent-analysis.json'))) if depth is None else sorted((root/'runs').glob(f'depth-{depth}-*.json'))
     runs=[read(p) for p in paths]
     if len(runs)!=expected: raise SystemExit(f'Expected {expected} completed matches at depth {depth}, found {len(runs)}')
     games=[]
@@ -50,6 +50,6 @@ for depth in (1,3,None):
         'note':f'{len(games)} match(es) only; no new rating estimate.'})
 result={'method':'Real 5+0 reference matches through local disclosed bot HTTP API. Clock rows verified exactly; wait and calculation separately measured.',
          'profiles':stats,'totalCompletedGames':len(records),'totalClockVerifiedPlies':sum(s['verifiedClockRows'] for s in stats)}
-(root/'paced-match-data.json').write_text(json.dumps({'games':records,'summary':result},indent=2)+'\n')
-(root/'paced-timing-summary.json').write_text(json.dumps(result,indent=2)+'\n')
+(root/'matches.json').write_text(json.dumps({'games':records,'summary':result},indent=2)+'\n')
+(root/'timing-summary.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps(result,indent=2))

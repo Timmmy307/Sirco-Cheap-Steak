@@ -8,9 +8,10 @@ import { PACE_OPTIONS,getPace,presentationPace,CLOCK_RESERVE_MS } from './pacing
 import {STYLES,getStyle} from './styles.mjs';
 import {eventFor,postgameReview} from './review.mjs';
 const here=dirname(fileURLToPath(import.meta.url));
+const root=resolve(here,'../..');
 const port=Number(process.env.PORT??8766);
-const binary=resolve(process.env.ENGINE_BIN||resolve(here,'sirco-cheap-steak'));
-const stateFile=resolve(process.env.STATE_FILE||resolve(here,'data','state.json'));
+const binary=resolve(process.env.ENGINE_BIN||resolve(root,'build','sirco-cheap-steak'));
+const stateFile=resolve(process.env.STATE_FILE||resolve(root,'data','state.json'));
 const apiKey=process.env.BOT_API_KEY||'';
 const configs=JSON.parse(fs.readFileSync(resolve(here,'profiles.json'),'utf8')).profiles;
 const state=fs.existsSync(stateFile)?JSON.parse(fs.readFileSync(stateFile,'utf8')):{schema:1,matches:{},ratings:{}};
@@ -93,7 +94,7 @@ async function route(req,res){
  const u=new URL(req.url,'http://127.0.0.1');const pathname=u.pathname;
  if(!keyOK(req))error(401,'Missing or invalid API key');
  if(req.method==='GET'&&pathname==='/'){
-  const page=fs.readFileSync(resolve(here,'demo.html'));res.writeHead(200,{'content-type':'text/html; charset=utf-8','cache-control':'no-store'});res.end(page);return;
+  const page=fs.readFileSync(resolve(root,'web','index.html'));res.writeHead(200,{'content-type':'text/html; charset=utf-8','cache-control':'no-store'});res.end(page);return;
  }
  if(req.method==='GET'&&pathname==='/v1/health')return reply(res,200,{status:'ok',engine:'Sirco Cheap Steak',service:'disclosed-bot-service',activeEngineJobs:jobs,localOnly:true});
  if(req.method==='GET'&&pathname==='/v1/bots')return reply(res,200,{bots:bots(),presentationPaces:PACE_OPTIONS,clockReserveMs:CLOCK_RESERVE_MS,styles:STYLES});

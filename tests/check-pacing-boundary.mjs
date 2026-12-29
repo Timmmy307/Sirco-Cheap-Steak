@@ -1,6 +1,6 @@
 /** Pure arithmetic boundary checks; no game clock is mocked or accelerated. */
 import assert from 'node:assert/strict';
-import { getPace,PACE_OPTIONS,planPresentationWait } from './pacing.mjs';
+import { getPace,PACE_OPTIONS,planPresentationWait } from '../src/service/pacing.mjs';
 assert.equal(getPace('off').minimumTurnMs,0);
 assert.equal(getPace('3s').minimumTurnMs,3000);
 assert.equal(getPace('6s').minimumTurnMs,6000);

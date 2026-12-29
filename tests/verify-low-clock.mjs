@@ -16,4 +16,4 @@ const after=await req(path+'/bot-move',{});
 assert.equal(after.moves.length,1);const row=after.moveLog[0];assert.equal(row.search.presentationPacing.actualWaitMs,0);assert(after.clocks.white>0);
 const completed=await req(path+'/resign',{});
 const result={method:'Real 5+0 match; actual clock allowed to run to approximately 2.2 seconds before one unrestricted bot move. Not a complete reference match. No clock acceleration.',clockBeforeMs:before.clocks.white,clockAfterMs:row.remainingMs,actualTurnMs:row.actualTurnMs,searchResponseMs:row.search.actualSearchResponseMs,presentationPacing:row.search.presentationPacing,move:row.move,outcome:completed.reason,passed:true};
-await mkdir('high-strength-runs',{recursive:true});await writeFile('high-strength-runs/low-clock-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+await mkdir('data/test-results/high-strength',{recursive:true});await writeFile('data/test-results/high-strength/low-clock-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
