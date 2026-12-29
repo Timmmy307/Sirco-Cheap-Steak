@@ -1,0 +1,18 @@
+{
+  "method": "Real 5+0 match; actual clock allowed to run to approximately 2.2 seconds before one unrestricted bot move. Not a complete reference match. No clock acceleration.",
+  "clockBeforeMs": 2193,
+  "clockAfterMs": 2035,
+  "actualTurnMs": 297965,
+  "searchResponseMs": 74.57506800000556,
+  "presentationPacing": {
+    "mode": "6s",
+    "minimumTurnMs": 6000,
+    "clockReserveMs": 3000,
+    "plannedWaitMs": 0,
+    "actualWaitMs": 0
+  },
+  "move": "g1f3",
+  "outcome": "opponent-resigned",
+  "passed": true,
+  "independentLegalityVerified": true
+}

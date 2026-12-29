@@ -1,0 +1,42 @@
+{
+  "method": "Three real 5+0 opening-turn smoke checks, one AI move each, with explicit fixed presentation pacing; opponent resigned after the move. No clock acceleration.",
+  "invalidStyleRejected": true,
+  "uncalibratedRatedStyleRejected": true,
+  "completedReviewOnly": true,
+  "checks": [
+    {
+      "style": "balanced",
+      "move": "g8f6",
+      "turnMs": 3001,
+      "searchMs": 3.603340000000003,
+      "events": [
+        "Moved knight"
+      ],
+      "reviewVerified": true,
+      "clockVerified": true
+    },
+    {
+      "style": "activity",
+      "move": "g8f6",
+      "turnMs": 3000,
+      "searchMs": 1.80709300000035,
+      "events": [
+        "Moved knight"
+      ],
+      "reviewVerified": true,
+      "clockVerified": true
+    },
+    {
+      "style": "structure",
+      "move": "g8f6",
+      "turnMs": 3000,
+      "searchMs": 4.0644890000003215,
+      "events": [
+        "Moved knight"
+      ],
+      "reviewVerified": true,
+      "clockVerified": true
+    }
+  ],
+  "independentVerifiedPlies": 6
+}

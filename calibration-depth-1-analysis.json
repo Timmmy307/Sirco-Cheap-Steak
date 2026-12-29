@@ -1,0 +1,3484 @@
+{
+  "method": "Unrestricted Stockfish, 50000 nodes/position, one thread. CP losses are nonnegative evaluation drops; mate evaluations counted separately.",
+  "independentLegalityCheck": {
+    "verifiedPlies": 209,
+    "method": "Stockfish perft 1 before every recorded move"
+  },
+  "limitations": "Shallow, finite-search estimates; not official move labels or a human-origin classifier. Scores depend on search and position.",
+  "games": [
+    {
+      "game": 1,
+      "moves": [
+        {
+          "ply": 1,
+          "engine": "study",
+          "move": "b1c3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 29
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -6
+          },
+          "cpLoss": 23,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 2,
+          "engine": "stockfish",
+          "move": "d7d6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -6
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 47
+          },
+          "cpLoss": 41,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 3,
+          "engine": "study",
+          "move": "g1f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 47
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -27
+          },
+          "cpLoss": 20,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 4,
+          "engine": "stockfish",
+          "move": "g7g6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -27
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 53
+          },
+          "cpLoss": 26,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 5,
+          "engine": "study",
+          "move": "d2d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 53
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -54
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 6,
+          "engine": "stockfish",
+          "move": "g8f6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -54
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 51
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 7,
+          "engine": "study",
+          "move": "c1f4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 51
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -30
+          },
+          "cpLoss": 21,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 8,
+          "engine": "stockfish",
+          "move": "c8f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -30
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "cpLoss": 31,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 9,
+          "engine": "study",
+          "move": "h2h4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 0
+          },
+          "cpLoss": 61,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 10,
+          "engine": "stockfish",
+          "move": "h7h6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 0
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "cpLoss": 42,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 11,
+          "engine": "study",
+          "move": "a2a4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 13
+          },
+          "cpLoss": 55,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 12,
+          "engine": "stockfish",
+          "move": "c7c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 13
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 45
+          },
+          "cpLoss": 58,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 13,
+          "engine": "study",
+          "move": "b2b4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 45
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 96
+          },
+          "cpLoss": 141,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 14,
+          "engine": "stockfish",
+          "move": "b8a6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 96
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -33
+          },
+          "cpLoss": 63,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 15,
+          "engine": "study",
+          "move": "b4b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -33
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 137
+          },
+          "cpLoss": 104,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 16,
+          "engine": "stockfish",
+          "move": "a6c7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 137
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -51
+          },
+          "cpLoss": 86,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 17,
+          "engine": "study",
+          "move": "e2e3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -51
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 64
+          },
+          "cpLoss": 13,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 18,
+          "engine": "stockfish",
+          "move": "f8g7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 64
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -48
+          },
+          "cpLoss": 16,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 19,
+          "engine": "study",
+          "move": "f1c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -48
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 100
+          },
+          "cpLoss": 52,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 20,
+          "engine": "stockfish",
+          "move": "c7d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 100
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -114
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 21,
+          "engine": "study",
+          "move": "c3d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -114
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 121
+          },
+          "cpLoss": 7,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 22,
+          "engine": "stockfish",
+          "move": "f6d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 121
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -41
+          },
+          "cpLoss": 80,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 23,
+          "engine": "study",
+          "move": "e1g1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -41
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 39
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 24,
+          "engine": "stockfish",
+          "move": "e8g8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 39
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -40
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 25,
+          "engine": "study",
+          "move": "f4g3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -40
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "cpLoss": 21,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 26,
+          "engine": "stockfish",
+          "move": "a8c8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -58
+          },
+          "cpLoss": 3,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 27,
+          "engine": "study",
+          "move": "d1d2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -58
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "cpLoss": 3,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 28,
+          "engine": "stockfish",
+          "move": "d8d7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -33
+          },
+          "cpLoss": 28,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 29,
+          "engine": "study",
+          "move": "a4a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -33
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 95
+          },
+          "cpLoss": 62,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 30,
+          "engine": "stockfish",
+          "move": "f5e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 95
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -20
+          },
+          "cpLoss": 75,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 31,
+          "engine": "study",
+          "move": "e3e4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -20
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 25
+          },
+          "cpLoss": 5,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 32,
+          "engine": "stockfish",
+          "move": "d5c7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 25
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 47
+          },
+          "cpLoss": 72,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 33,
+          "engine": "study",
+          "move": "c4e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 47
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -19
+          },
+          "cpLoss": 28,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 34,
+          "engine": "stockfish",
+          "move": "f7e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -19
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 150
+          },
+          "cpLoss": 131,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 35,
+          "engine": "study",
+          "move": "b5b6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 150
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -155
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 36,
+          "engine": "stockfish",
+          "move": "c7b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -155
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 176
+          },
+          "cpLoss": 21,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 37,
+          "engine": "study",
+          "move": "c2c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 176
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -163
+          },
+          "cpLoss": 13,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 38,
+          "engine": "stockfish",
+          "move": "f8f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -163
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 163
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 39,
+          "engine": "study",
+          "move": "g2f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 163
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 25
+          },
+          "cpLoss": 188,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 40,
+          "engine": "stockfish",
+          "move": "b5d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 25
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 10
+          },
+          "cpLoss": 35,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 41,
+          "engine": "study",
+          "move": "a1a3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 10
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 22
+          },
+          "cpLoss": 32,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 42,
+          "engine": "stockfish",
+          "move": "a7b6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 22
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -32
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 43,
+          "engine": "study",
+          "move": "a5b6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -32
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 32
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 44,
+          "engine": "stockfish",
+          "move": "c6c5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 32
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -23
+          },
+          "cpLoss": 9,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 45,
+          "engine": "study",
+          "move": "g3f4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -23
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 138
+          },
+          "cpLoss": 115,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 46,
+          "engine": "stockfish",
+          "move": "g8h7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 138
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -96
+          },
+          "cpLoss": 42,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 47,
+          "engine": "study",
+          "move": "f1b1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -96
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 200
+          },
+          "cpLoss": 104,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 48,
+          "engine": "stockfish",
+          "move": "g6g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 200
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -104
+          },
+          "cpLoss": 96,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 49,
+          "engine": "study",
+          "move": "h4g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -104
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 105
+          },
+          "cpLoss": 1,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 50,
+          "engine": "stockfish",
+          "move": "e6e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 105
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -123
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 51,
+          "engine": "study",
+          "move": "g5h6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -123
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 559
+          },
+          "cpLoss": 436,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 52,
+          "engine": "stockfish",
+          "move": "e5f4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 559
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -680
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 53,
+          "engine": "study",
+          "move": "h6g7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -680
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 850
+          },
+          "cpLoss": 170,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 54,
+          "engine": "stockfish",
+          "move": "e7e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 850
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -739
+          },
+          "cpLoss": 111,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 55,
+          "engine": "study",
+          "move": "d2d3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -739
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 970
+          },
+          "cpLoss": 231,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 56,
+          "engine": "stockfish",
+          "move": "d7h3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 970
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -2238
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 57,
+          "engine": "study",
+          "move": "b1b2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -2238
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 3
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 58,
+          "engine": "stockfish",
+          "move": "c8g8",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 3
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -2
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 59,
+          "engine": "study",
+          "move": "d3f1",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -2
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 60,
+          "engine": "stockfish",
+          "move": "g8g7",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 61,
+          "engine": "study",
+          "move": "f1g2",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 62,
+          "engine": "stockfish",
+          "move": "h3g2",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 0
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        }
+      ],
+      "study": {
+        "moves": 31,
+        "cpComparableMoves": 28,
+        "meanCpLoss": 68.1,
+        "medianCpLoss": 25.5,
+        "loss50Plus": 12,
+        "loss100Plus": 8,
+        "loss200Plus": 2,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 1
+      },
+      "stockfish": {
+        "moves": 31,
+        "cpComparableMoves": 28,
+        "meanCpLoss": 38.1,
+        "medianCpLoss": 29.5,
+        "loss50Plus": 9,
+        "loss100Plus": 2,
+        "loss200Plus": 0,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 0
+      }
+    },
+    {
+      "game": 2,
+      "moves": [
+        {
+          "ply": 1,
+          "engine": "stockfish",
+          "move": "c2c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 29
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "cpLoss": 17,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 2,
+          "engine": "study",
+          "move": "b8c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 46
+          },
+          "cpLoss": 34,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 3,
+          "engine": "stockfish",
+          "move": "e2e3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 46
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "cpLoss": 28,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 4,
+          "engine": "study",
+          "move": "g8f6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "cpLoss": 24,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 5,
+          "engine": "stockfish",
+          "move": "d2d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -39
+          },
+          "cpLoss": 3,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 6,
+          "engine": "study",
+          "move": "d7d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -39
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "cpLoss": 22,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 7,
+          "engine": "stockfish",
+          "move": "g1f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -52
+          },
+          "cpLoss": 9,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 8,
+          "engine": "study",
+          "move": "c8f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -52
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 101
+          },
+          "cpLoss": 49,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 9,
+          "engine": "stockfish",
+          "move": "c4d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 101
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -101
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 10,
+          "engine": "study",
+          "move": "f6d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -101
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 114
+          },
+          "cpLoss": 13,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 11,
+          "engine": "stockfish",
+          "move": "f1b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 114
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -98
+          },
+          "cpLoss": 16,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 12,
+          "engine": "study",
+          "move": "h7h5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -98
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 186
+          },
+          "cpLoss": 88,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 13,
+          "engine": "stockfish",
+          "move": "b1d2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 186
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -184
+          },
+          "cpLoss": 2,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 14,
+          "engine": "study",
+          "move": "a7a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -184
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 616
+          },
+          "cpLoss": 432,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 15,
+          "engine": "stockfish",
+          "move": "e1g1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 616
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -299
+          },
+          "cpLoss": 317,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 16,
+          "engine": "study",
+          "move": "e7e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -299
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 622
+          },
+          "cpLoss": 323,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 17,
+          "engine": "stockfish",
+          "move": "f3e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 622
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -332
+          },
+          "cpLoss": 290,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 18,
+          "engine": "study",
+          "move": "d5b4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -332
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 447
+          },
+          "cpLoss": 115,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 19,
+          "engine": "stockfish",
+          "move": "d2f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 447
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -153
+          },
+          "cpLoss": 294,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 20,
+          "engine": "study",
+          "move": "f8e7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -153
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 506
+          },
+          "cpLoss": 353,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 21,
+          "engine": "stockfish",
+          "move": "a2a3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 506
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -515
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 22,
+          "engine": "study",
+          "move": "d8d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -515
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 710
+          },
+          "cpLoss": 195,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 23,
+          "engine": "stockfish",
+          "move": "b5c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 710
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -722
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 24,
+          "engine": "study",
+          "move": "d5d6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -722
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 741
+          },
+          "cpLoss": 19,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 25,
+          "engine": "stockfish",
+          "move": "e3e4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 741
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -563
+          },
+          "cpLoss": 178,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 26,
+          "engine": "study",
+          "move": "c6e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -563
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 518
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 27,
+          "engine": "stockfish",
+          "move": "f3e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 518
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -547
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 28,
+          "engine": "study",
+          "move": "f5g4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -547
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 578
+          },
+          "cpLoss": 31,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 29,
+          "engine": "stockfish",
+          "move": "d1a4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 578
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -502
+          },
+          "cpLoss": 76,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 30,
+          "engine": "study",
+          "move": "b4c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -502
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 493
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 31,
+          "engine": "stockfish",
+          "move": "c4b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 493
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -581
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 32,
+          "engine": "study",
+          "move": "e8c8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -581
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 790
+          },
+          "cpLoss": 209,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 33,
+          "engine": "stockfish",
+          "move": "b5c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 790
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -760
+          },
+          "cpLoss": 30,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 34,
+          "engine": "study",
+          "move": "b7c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -760
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 763
+          },
+          "cpLoss": 3,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 35,
+          "engine": "stockfish",
+          "move": "a4c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 763
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -623
+          },
+          "cpLoss": 140,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 36,
+          "engine": "study",
+          "move": "d6d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -623
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 37,
+          "engine": "stockfish",
+          "move": "c4a6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 38,
+          "engine": "study",
+          "move": "c8b8",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 39,
+          "engine": "stockfish",
+          "move": "e5c6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 0
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        }
+      ],
+      "study": {
+        "moves": 19,
+        "cpComparableMoves": 17,
+        "meanCpLoss": 112.4,
+        "medianCpLoss": 34,
+        "loss50Plus": 7,
+        "loss100Plus": 6,
+        "loss200Plus": 4,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 1
+      },
+      "stockfish": {
+        "moves": 20,
+        "cpComparableMoves": 18,
+        "meanCpLoss": 77.8,
+        "medianCpLoss": 16.5,
+        "loss50Plus": 6,
+        "loss100Plus": 5,
+        "loss200Plus": 3,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 0
+      }
+    },
+    {
+      "game": 3,
+      "moves": [
+        {
+          "ply": 1,
+          "engine": "study",
+          "move": "b1c3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 29
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -6
+          },
+          "cpLoss": 23,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 2,
+          "engine": "stockfish",
+          "move": "c7c5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -6
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 20
+          },
+          "cpLoss": 14,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 3,
+          "engine": "study",
+          "move": "g1f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 20
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 11
+          },
+          "cpLoss": 31,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 4,
+          "engine": "stockfish",
+          "move": "b8c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 11
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 22
+          },
+          "cpLoss": 33,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 5,
+          "engine": "study",
+          "move": "e2e4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 22
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "cpLoss": 4,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 6,
+          "engine": "stockfish",
+          "move": "c6d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 34
+          },
+          "cpLoss": 16,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 7,
+          "engine": "study",
+          "move": "f1c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 34
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -43
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 8,
+          "engine": "stockfish",
+          "move": "d7d6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -43
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 105
+          },
+          "cpLoss": 62,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 9,
+          "engine": "study",
+          "move": "e1g1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 105
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -17
+          },
+          "cpLoss": 88,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 10,
+          "engine": "stockfish",
+          "move": "a7a6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -17
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 146
+          },
+          "cpLoss": 129,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 11,
+          "engine": "study",
+          "move": "a2a4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 146
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -30
+          },
+          "cpLoss": 116,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 12,
+          "engine": "stockfish",
+          "move": "e7e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -30
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 96
+          },
+          "cpLoss": 66,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 13,
+          "engine": "study",
+          "move": "f3d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 96
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -100
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 14,
+          "engine": "stockfish",
+          "move": "d6d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -100
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 696
+          },
+          "cpLoss": 596,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 15,
+          "engine": "study",
+          "move": "d4e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 696
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -635
+          },
+          "cpLoss": 61,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 16,
+          "engine": "stockfish",
+          "move": "d5c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -635
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 906
+          },
+          "cpLoss": 271,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 17,
+          "engine": "study",
+          "move": "e6d8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 906
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -930
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 18,
+          "engine": "stockfish",
+          "move": "g8h6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -930
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 965
+          },
+          "cpLoss": 35,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 19,
+          "engine": "study",
+          "move": "d1e2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 965
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -909
+          },
+          "cpLoss": 56,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 20,
+          "engine": "stockfish",
+          "move": "f8d6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -909
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 944
+          },
+          "cpLoss": 35,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 21,
+          "engine": "study",
+          "move": "e4e5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 944
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -924
+          },
+          "cpLoss": 20,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 22,
+          "engine": "stockfish",
+          "move": "d6f8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -924
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 995
+          },
+          "cpLoss": 71,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 23,
+          "engine": "study",
+          "move": "d2d3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 995
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -930
+          },
+          "cpLoss": 65,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 24,
+          "engine": "stockfish",
+          "move": "c8g4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -930
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1059
+          },
+          "cpLoss": 129,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 25,
+          "engine": "study",
+          "move": "f2f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1059
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1086
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 26,
+          "engine": "stockfish",
+          "move": "g4c8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1086
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1068
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 27,
+          "engine": "study",
+          "move": "c1g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1068
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1058
+          },
+          "cpLoss": 10,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 28,
+          "engine": "stockfish",
+          "move": "b7b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1058
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1192
+          },
+          "cpLoss": 134,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 29,
+          "engine": "study",
+          "move": "a4b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1192
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1255
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 30,
+          "engine": "stockfish",
+          "move": "c8f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1255
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1225
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 31,
+          "engine": "study",
+          "move": "d3c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1225
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1353
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 32,
+          "engine": "stockfish",
+          "move": "f8e7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1353
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1391
+          },
+          "cpLoss": 38,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 33,
+          "engine": "study",
+          "move": "g5e7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1391
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1373
+          },
+          "cpLoss": 18,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 34,
+          "engine": "stockfish",
+          "move": "g7g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1373
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1486
+          },
+          "cpLoss": 113,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 35,
+          "engine": "study",
+          "move": "e7g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1486
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1517
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 36,
+          "engine": "stockfish",
+          "move": "f5d3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1517
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 1979
+          },
+          "cpLoss": 462,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 37,
+          "engine": "study",
+          "move": "e2d3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 1979
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -2056
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 38,
+          "engine": "stockfish",
+          "move": "f7f6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -2056
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 5601
+          },
+          "cpLoss": 3545,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 39,
+          "engine": "study",
+          "move": "g5f6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 5601
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -2019
+          },
+          "cpLoss": 3582,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 40,
+          "engine": "stockfish",
+          "move": "h6g8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -2019
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 2666
+          },
+          "cpLoss": 647,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 41,
+          "engine": "study",
+          "move": "f6h8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 2666
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -2428
+          },
+          "cpLoss": 238,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 42,
+          "engine": "stockfish",
+          "move": "a6b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -2428
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 4
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 43,
+          "engine": "study",
+          "move": "a1a8",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 4
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -3
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 44,
+          "engine": "stockfish",
+          "move": "h7h6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -3
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 3
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 45,
+          "engine": "study",
+          "move": "d8c6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 3
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -2
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 46,
+          "engine": "stockfish",
+          "move": "e8f7",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -2
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 47,
+          "engine": "study",
+          "move": "d3f5",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 2
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 48,
+          "engine": "stockfish",
+          "move": "g8f6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 49,
+          "engine": "study",
+          "move": "f5f6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 0
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        }
+      ],
+      "study": {
+        "moves": 25,
+        "cpComparableMoves": 21,
+        "meanCpLoss": 205.3,
+        "medianCpLoss": 18,
+        "loss50Plus": 7,
+        "loss100Plus": 3,
+        "loss200Plus": 2,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 0
+      },
+      "stockfish": {
+        "moves": 24,
+        "cpComparableMoves": 20,
+        "meanCpLoss": 319.8,
+        "medianCpLoss": 68.5,
+        "loss50Plus": 12,
+        "loss100Plus": 9,
+        "loss200Plus": 5,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 1
+      }
+    },
+    {
+      "game": 4,
+      "moves": [
+        {
+          "ply": 1,
+          "engine": "stockfish",
+          "move": "c2c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 29
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "cpLoss": 17,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 2,
+          "engine": "study",
+          "move": "b8c6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 46
+          },
+          "cpLoss": 34,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 3,
+          "engine": "stockfish",
+          "move": "e2e3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 46
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "cpLoss": 28,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 4,
+          "engine": "study",
+          "move": "g8f6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -18
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "cpLoss": 24,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 5,
+          "engine": "stockfish",
+          "move": "a2a3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 42
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -14
+          },
+          "cpLoss": 28,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 6,
+          "engine": "study",
+          "move": "d7d5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -14
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 7
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 7,
+          "engine": "stockfish",
+          "move": "d2d4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 7
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 8,
+          "engine": "study",
+          "move": "c8f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "cpLoss": 49,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 9,
+          "engine": "stockfish",
+          "move": "d1b3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 61
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 2
+          },
+          "cpLoss": 63,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 10,
+          "engine": "study",
+          "move": "b7b6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 2
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 121
+          },
+          "cpLoss": 123,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 11,
+          "engine": "stockfish",
+          "move": "g1f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 121
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "cpLoss": 109,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 12,
+          "engine": "study",
+          "move": "h7h5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -12
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 375
+          },
+          "cpLoss": 363,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 13,
+          "engine": "stockfish",
+          "move": "c1d2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 375
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -200
+          },
+          "cpLoss": 175,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 14,
+          "engine": "study",
+          "move": "a7a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -200
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 378
+          },
+          "cpLoss": 178,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 15,
+          "engine": "stockfish",
+          "move": "b1c3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 378
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -334
+          },
+          "cpLoss": 44,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 16,
+          "engine": "study",
+          "move": "e7e6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -334
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 518
+          },
+          "cpLoss": 184,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 17,
+          "engine": "stockfish",
+          "move": "b3b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 518
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -258
+          },
+          "cpLoss": 260,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 18,
+          "engine": "study",
+          "move": "d8d7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -258
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 197
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 19,
+          "engine": "stockfish",
+          "move": "f1e2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 197
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -137
+          },
+          "cpLoss": 60,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 20,
+          "engine": "study",
+          "move": "f8e7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -137
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 171
+          },
+          "cpLoss": 34,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 21,
+          "engine": "stockfish",
+          "move": "a1c1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 171
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -190
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 22,
+          "engine": "study",
+          "move": "h8h6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -190
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 402
+          },
+          "cpLoss": 212,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 23,
+          "engine": "stockfish",
+          "move": "f3h4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 402
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -216
+          },
+          "cpLoss": 186,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 24,
+          "engine": "study",
+          "move": "f5g4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -216
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 235
+          },
+          "cpLoss": 19,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 25,
+          "engine": "stockfish",
+          "move": "h4f3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 235
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -200
+          },
+          "cpLoss": 35,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 26,
+          "engine": "study",
+          "move": "e8c8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -200
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 440
+          },
+          "cpLoss": 240,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 27,
+          "engine": "stockfish",
+          "move": "h2h3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 440
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -307
+          },
+          "cpLoss": 133,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 28,
+          "engine": "study",
+          "move": "g4f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -307
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 559
+          },
+          "cpLoss": 252,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 29,
+          "engine": "stockfish",
+          "move": "c4c5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 559
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -600
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 30,
+          "engine": "study",
+          "move": "b6c5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -600
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 701
+          },
+          "cpLoss": 101,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 31,
+          "engine": "stockfish",
+          "move": "c3a4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 701
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -249
+          },
+          "cpLoss": 452,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 32,
+          "engine": "study",
+          "move": "c5c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -249
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 374
+          },
+          "cpLoss": 125,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 33,
+          "engine": "stockfish",
+          "move": "b5a6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 374
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -323
+          },
+          "cpLoss": 51,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 34,
+          "engine": "study",
+          "move": "c8b8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -323
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 366
+          },
+          "cpLoss": 43,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 35,
+          "engine": "stockfish",
+          "move": "b2b3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 366
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -416
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 36,
+          "engine": "study",
+          "move": "e7a3",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -416
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 433
+          },
+          "cpLoss": 17,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 37,
+          "engine": "stockfish",
+          "move": "a6b5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 433
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -437
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 38,
+          "engine": "study",
+          "move": "b8c8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -437
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 493
+          },
+          "cpLoss": 56,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 39,
+          "engine": "stockfish",
+          "move": "c1a1",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 493
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -534
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 40,
+          "engine": "study",
+          "move": "a3d6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -534
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 632
+          },
+          "cpLoss": 98,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 41,
+          "engine": "stockfish",
+          "move": "b3c4",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 632
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -364
+          },
+          "cpLoss": 268,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 42,
+          "engine": "study",
+          "move": "h6g6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -364
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 894
+          },
+          "cpLoss": 530,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 43,
+          "engine": "stockfish",
+          "move": "b5a6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 894
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -898
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 44,
+          "engine": "study",
+          "move": "c8b8",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -898
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 921
+          },
+          "cpLoss": 23,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 45,
+          "engine": "stockfish",
+          "move": "d2a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 921
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -702
+          },
+          "cpLoss": 219,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 46,
+          "engine": "study",
+          "move": "c6a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -702
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": 861
+          },
+          "cpLoss": 159,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 47,
+          "engine": "stockfish",
+          "move": "a6a5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": 861
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -883
+          },
+          "cpLoss": 0,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 48,
+          "engine": "study",
+          "move": "g6g2",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -883
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 49,
+          "engine": "stockfish",
+          "move": "e1f1",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -794
+          },
+          "cpLoss": null,
+          "missedMateSignal": true,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 50,
+          "engine": "study",
+          "move": "g2g6",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -794
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 6
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 51,
+          "engine": "stockfish",
+          "move": "c4c5",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 6
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1029
+          },
+          "cpLoss": null,
+          "missedMateSignal": true,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 52,
+          "engine": "study",
+          "move": "d6e7",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1029
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 53,
+          "engine": "stockfish",
+          "move": "f3h4",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -962
+          },
+          "cpLoss": null,
+          "missedMateSignal": true,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 54,
+          "engine": "study",
+          "move": "g6g5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -962
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 55,
+          "engine": "stockfish",
+          "move": "h4f5",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 5
+          },
+          "afterSideToMove": {
+            "kind": "cp",
+            "value": -1904
+          },
+          "cpLoss": null,
+          "missedMateSignal": true,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 56,
+          "engine": "study",
+          "move": "g5f5",
+          "beforeSideToMove": {
+            "kind": "cp",
+            "value": -1904
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 4
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": true
+        },
+        {
+          "ply": 57,
+          "engine": "stockfish",
+          "move": "a1b1",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 4
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": -3
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 58,
+          "engine": "study",
+          "move": "b8c8",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": -3
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        },
+        {
+          "ply": 59,
+          "engine": "stockfish",
+          "move": "a5a6",
+          "beforeSideToMove": {
+            "kind": "mate",
+            "value": 1
+          },
+          "afterSideToMove": {
+            "kind": "mate",
+            "value": 0
+          },
+          "cpLoss": null,
+          "missedMateSignal": false,
+          "enteredMateLossSignal": false
+        }
+      ],
+      "study": {
+        "moves": 29,
+        "cpComparableMoves": 23,
+        "meanCpLoss": 124.5,
+        "medianCpLoss": 98,
+        "loss50Plus": 13,
+        "loss100Plus": 11,
+        "loss200Plus": 5,
+        "missedMateSignal": 0,
+        "enteredMateLossSignal": 5
+      },
+      "stockfish": {
+        "moves": 30,
+        "cpComparableMoves": 24,
+        "meanCpLoss": 88.7,
+        "medianCpLoss": 39.5,
+        "loss50Plus": 11,
+        "loss100Plus": 8,
+        "loss200Plus": 4,
+        "missedMateSignal": 4,
+        "enteredMateLossSignal": 0
+      }
+    }
+  ],
+  "study": {
+    "moves": 104,
+    "cpComparableMoves": 89,
+    "meanCpLoss": 123.5,
+    "medianCpLoss": 34,
+    "loss50Plus": 39,
+    "loss100Plus": 28,
+    "loss200Plus": 13,
+    "missedMateSignal": 0,
+    "enteredMateLossSignal": 7
+  },
+  "stockfish": {
+    "moves": 105,
+    "cpComparableMoves": 90,
+    "meanCpLoss": 122.1,
+    "medianCpLoss": 35.0,
+    "loss50Plus": 38,
+    "loss100Plus": 24,
+    "loss200Plus": 12,
+    "missedMateSignal": 4,
+    "enteredMateLossSignal": 1
+  }
+}

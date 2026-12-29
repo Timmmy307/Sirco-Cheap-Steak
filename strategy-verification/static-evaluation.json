@@ -1,0 +1,42 @@
+{
+  "method": "Static evaluation checks only; no chess game or clock simulation. Scores from side to move.",
+  "positions": [
+    {
+      "position": "startpos",
+      "oldBaseline": 0,
+      "balanced": 0,
+      "activity": 0,
+      "structure": 0
+    },
+    {
+      "position": "startpos moves e2e4 e7e5 g1f3 b8c6 f1c4",
+      "oldBaseline": -51,
+      "balanced": -51,
+      "activity": -65,
+      "structure": -51
+    },
+    {
+      "position": "startpos moves e2e4 d7d5 e4d5 d8d5",
+      "oldBaseline": 19,
+      "balanced": 19,
+      "activity": 19,
+      "structure": 19
+    },
+    {
+      "position": "startpos moves d2d4 d7d5 c2c4 d5c4 e2e3",
+      "oldBaseline": 99,
+      "balanced": 99,
+      "activity": 102,
+      "structure": 89
+    },
+    {
+      "position": "startpos moves e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6",
+      "oldBaseline": -45,
+      "balanced": -45,
+      "activity": -63,
+      "structure": -35
+    }
+  ],
+  "balancedMatchesOriginal": true,
+  "distinctEvaluationRules": true
+}

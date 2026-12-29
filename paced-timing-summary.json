@@ -1,0 +1,182 @@
+{
+  "method": "Real 5+0 reference matches through local disclosed bot HTTP API. Clock rows verified exactly; wait and calculation separately measured.",
+  "profiles": [
+    {
+      "depthCap": 1,
+      "referenceTarget": 1320,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "games": [
+        {
+          "game": 1,
+          "color": "black",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 73,
+          "wallTimeMs": 329171
+        },
+        {
+          "game": 2,
+          "color": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 77,
+          "wallTimeMs": 351930
+        }
+      ],
+      "verifiedClockRows": 150,
+      "botTurnMs": {
+        "count": 75,
+        "minMs": 2999,
+        "medianMs": 3001,
+        "meanMs": 3000.72,
+        "p90Ms": 3002,
+        "maxMs": 3004
+      },
+      "botSearchMs": {
+        "count": 75,
+        "minMs": 0.31,
+        "medianMs": 0.73,
+        "meanMs": 1.17,
+        "p90Ms": 2.95,
+        "maxMs": 4.68
+      },
+      "botPresentationWaitMs": {
+        "count": 75,
+        "minMs": 2769.55,
+        "medianMs": 2967.69,
+        "meanMs": 2948.33,
+        "p90Ms": 2981.17,
+        "maxMs": 2982.7
+      },
+      "stockfishTurnMs": {
+        "count": 75,
+        "minMs": 1009,
+        "medianMs": 3850,
+        "meanMs": 5982.39,
+        "p90Ms": 11825,
+        "maxMs": 34378
+      },
+      "botTurnsUnder1s": 0,
+      "botTurnsUnder2_95s": 0,
+      "note": "2 match(es) only; no new rating estimate."
+    },
+    {
+      "depthCap": 3,
+      "referenceTarget": 1448,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "games": [
+        {
+          "game": 3,
+          "color": "black",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 69,
+          "wallTimeMs": 301673
+        },
+        {
+          "game": 4,
+          "color": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 77,
+          "wallTimeMs": 351189
+        }
+      ],
+      "verifiedClockRows": 146,
+      "botTurnMs": {
+        "count": 73,
+        "minMs": 2999,
+        "medianMs": 3001,
+        "meanMs": 3000.56,
+        "p90Ms": 3001,
+        "maxMs": 3003
+      },
+      "botSearchMs": {
+        "count": 73,
+        "minMs": 0.54,
+        "medianMs": 6.32,
+        "meanMs": 11.38,
+        "p90Ms": 26.23,
+        "maxMs": 104.24
+      },
+      "botPresentationWaitMs": {
+        "count": 73,
+        "minMs": 2819.62,
+        "medianMs": 2955.81,
+        "meanMs": 2946.78,
+        "p90Ms": 2975.3,
+        "maxMs": 2979.27
+      },
+      "stockfishTurnMs": {
+        "count": 73,
+        "minMs": 6,
+        "medianMs": 3242,
+        "meanMs": 5845.53,
+        "p90Ms": 12308,
+        "maxMs": 38906
+      },
+      "botTurnsUnder1s": 0,
+      "botTurnsUnder2_95s": 0,
+      "note": "2 match(es) only; no new rating estimate."
+    },
+    {
+      "depthCap": null,
+      "referenceTarget": 1960,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "games": [
+        {
+          "game": 5,
+          "color": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 67,
+          "wallTimeMs": 465785
+        }
+      ],
+      "verifiedClockRows": 67,
+      "botTurnMs": {
+        "count": 34,
+        "minMs": 3000,
+        "medianMs": 5756.5,
+        "meanMs": 6019.32,
+        "p90Ms": 9062,
+        "maxMs": 10054
+      },
+      "botSearchMs": {
+        "count": 34,
+        "minMs": 0.55,
+        "medianMs": 5695.79,
+        "meanMs": 5623.89,
+        "p90Ms": 9029.8,
+        "maxMs": 9999.68
+      },
+      "botPresentationWaitMs": {
+        "count": 34,
+        "minMs": 0,
+        "medianMs": 0.0,
+        "meanMs": 340.5,
+        "p90Ms": 2763.55,
+        "maxMs": 2969.21
+      },
+      "stockfishTurnMs": {
+        "count": 33,
+        "minMs": 4,
+        "medianMs": 4828,
+        "meanMs": 7824.82,
+        "p90Ms": 19252,
+        "maxMs": 45447
+      },
+      "botTurnsUnder1s": 0,
+      "botTurnsUnder2_95s": 0,
+      "note": "1 match(es) only; no new rating estimate."
+    }
+  ],
+  "totalCompletedGames": 5,
+  "totalClockVerifiedPlies": 363
+}

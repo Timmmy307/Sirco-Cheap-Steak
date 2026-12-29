@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "matches": {
+    "dba1aad7-7c6c-4369-8405-6b7f1cc05dbc": {
+      "id": "dba1aad7-7c6c-4369-8405-6b7f1cc05dbc",
+      "bot": {
+        "id": "cheap-steak-novice",
+        "name": "Cheap Steak (AI)",
+        "isBot": true,
+        "kind": "bot",
+        "color": "white",
+        "disclosed": true,
+        "searchDepth": 1
+      },
+      "opponent": {
+        "kind": "human",
+        "referenceRating": null
+      },
+      "rated": false,
+      "status": "completed",
+      "result": "1-0",
+      "paceMode": "off",
+      "presentationPacing": {
+        "id": "off",
+        "minimumTurnMs": 0,
+        "label": "No presentation pacing",
+        "clockReserveMs": 3000,
+        "disclosed": true
+      },
+      "baseMs": 300000,
+      "incrementMs": 0,
+      "clocks": {
+        "white": 299871,
+        "black": 299994
+      },
+      "turnStartedAt": 1798531498045,
+      "createdAt": 1798531497694,
+      "fen": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1",
+      "legal": [
+        "b8a6",
+        "b8c6",
+        "g8f6",
+        "g8h6",
+        "a7a6",
+        "a7a5",
+        "b7b6",
+        "b7b5",
+        "c7c6",
+        "c7c5",
+        "d7d6",
+        "d7d5",
+        "e7e6",
+        "e7e5",
+        "f7f6",
+        "f7f5",
+        "g7g6",
+        "g7g5",
+        "h7h6",
+        "h7h5"
+      ],
+      "side": "black",
+      "check": false,
+      "moves": [
+        "b1c3"
+      ],
+      "moveLog": [
+        {
+          "ply": 1,
+          "side": "white",
+          "move": "b1c3",
+          "actualTurnMs": 129,
+          "remainingMs": 299871,
+          "search": {
+            "move": "b1c3",
+            "actualSearchResponseMs": 0.5177529999999706,
+            "depth": 1,
+            "nodes": 40,
+            "scoreCp": 44,
+            "mateIn": null,
+            "presentationPacing": {
+              "mode": "off",
+              "minimumTurnMs": 0,
+              "clockReserveMs": 3000,
+              "plannedWaitMs": 0,
+              "actualWaitMs": 0
+            }
+          }
+        }
+      ],
+      "repetitions": {
+        "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": 1,
+        "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq -": 1
+      },
+      "winner": "white",
+      "reason": "opponent-resigned",
+      "endedAt": 1798531498051
+    },
+    "45d0031a-e015-48cc-a97d-b393cef984e0": {
+      "id": "45d0031a-e015-48cc-a97d-b393cef984e0",
+      "bot": {
+        "id": "cheap-steak-novice",
+        "name": "Cheap Steak (AI)",
+        "isBot": true,
+        "kind": "bot",
+        "color": "white",
+        "disclosed": true,
+        "searchDepth": 1
+      },
+      "opponent": {
+        "kind": "human",
+        "referenceRating": null
+      },
+      "rated": false,
+      "status": "completed",
+      "result": "1-0",
+      "paceMode": "3s",
+      "presentationPacing": {
+        "id": "3s",
+        "minimumTurnMs": 3000,
+        "label": "3-second minimum AI turn",
+        "clockReserveMs": 3000,
+        "disclosed": true
+      },
+      "baseMs": 300000,
+      "incrementMs": 0,
+      "clocks": {
+        "white": 296997,
+        "black": 299996
+      },
+      "turnStartedAt": 1798531501097,
+      "createdAt": 1798531498073,
+      "fen": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1",
+      "legal": [
+        "b8a6",
+        "b8c6",
+        "g8f6",
+        "g8h6",
+        "a7a6",
+        "a7a5",
+        "b7b6",
+        "b7b5",
+        "c7c6",
+        "c7c5",
+        "d7d6",
+        "d7d5",
+        "e7e6",
+        "e7e5",
+        "f7f6",
+        "f7f5",
+        "g7g6",
+        "g7g5",
+        "h7h6",
+        "h7h5"
+      ],
+      "side": "black",
+      "check": false,
+      "moves": [
+        "b1c3"
+      ],
+      "moveLog": [
+        {
+          "ply": 1,
+          "side": "white",
+          "move": "b1c3",
+          "actualTurnMs": 3003,
+          "remainingMs": 296997,
+          "search": {
+            "move": "b1c3",
+            "actualSearchResponseMs": 1.9210160000000087,
+            "depth": 1,
+            "nodes": 40,
+            "scoreCp": 44,
+            "mateIn": null,
+            "presentationPacing": {
+              "mode": "3s",
+              "minimumTurnMs": 3000,
+              "clockReserveMs": 3000,
+              "plannedWaitMs": 2971,
+              "actualWaitMs": 2974.45
+            }
+          }
+        }
+      ],
+      "repetitions": {
+        "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": 1,
+        "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq -": 1
+      },
+      "winner": "white",
+      "reason": "opponent-resigned",
+      "endedAt": 1798531501101
+    },
+    "1e483373-d6b0-4be3-9870-7d3f71e44bb7": {
+      "id": "1e483373-d6b0-4be3-9870-7d3f71e44bb7",
+      "bot": {
+        "id": "cheap-steak-novice",
+        "name": "Cheap Steak (AI)",
+        "isBot": true,
+        "kind": "bot",
+        "color": "white",
+        "disclosed": true,
+        "searchDepth": 1
+      },
+      "opponent": {
+        "kind": "human",
+        "referenceRating": null
+      },
+      "rated": false,
+      "status": "completed",
+      "result": "1-0",
+      "paceMode": "6s",
+      "presentationPacing": {
+        "id": "6s",
+        "minimumTurnMs": 6000,
+        "label": "6-second minimum AI turn",
+        "clockReserveMs": 3000,
+        "disclosed": true
+      },
+      "baseMs": 300000,
+      "incrementMs": 0,
+      "clocks": {
+        "white": 293998,
+        "black": 299996
+      },
+      "turnStartedAt": 1798531507161,
+      "createdAt": 1798531501132,
+      "fen": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1",
+      "legal": [
+        "b8a6",
+        "b8c6",
+        "g8f6",
+        "g8h6",
+        "a7a6",
+        "a7a5",
+        "b7b6",
+        "b7b5",
+        "c7c6",
+        "c7c5",
+        "d7d6",
+        "d7d5",
+        "e7e6",
+        "e7e5",
+        "f7f6",
+        "f7f5",
+        "g7g6",
+        "g7g5",
+        "h7h6",
+        "h7h5"
+      ],
+      "side": "black",
+      "check": false,
+      "moves": [
+        "b1c3"
+      ],
+      "moveLog": [
+        {
+          "ply": 1,
+          "side": "white",
+          "move": "b1c3",
+          "actualTurnMs": 6002,
+          "remainingMs": 293998,
+          "search": {
+            "move": "b1c3",
+            "actualSearchResponseMs": 0.6429960000000392,
+            "depth": 1,
+            "nodes": 40,
+            "scoreCp": 44,
+            "mateIn": null,
+            "presentationPacing": {
+              "mode": "6s",
+              "minimumTurnMs": 6000,
+              "clockReserveMs": 3000,
+              "plannedWaitMs": 5891,
+              "actualWaitMs": 5892.6
+            }
+          }
+        }
+      ],
+      "repetitions": {
+        "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": 1,
+        "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq -": 1
+      },
+      "winner": "white",
+      "reason": "opponent-resigned",
+      "endedAt": 1798531507165
+    }
+  },
+  "ratings": {}
+}

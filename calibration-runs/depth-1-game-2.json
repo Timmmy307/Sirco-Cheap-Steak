@@ -1,0 +1,878 @@
+{
+  "generatedAt": "2026-12-28T17:36:35.415Z",
+  "engine": "Sirco Cheap Steak 0.3",
+  "stockfish": {
+    "minimum": 1320,
+    "maximum": 3190,
+    "id": "Stockfish dev-20261226-2ff5946d"
+  },
+  "stockfishStrengthNote": "UCI_Elo is a target calibrated by Stockfish, not a guarantee of this match rating. These estimates are specific to this benchmark and time control.",
+  "timeControl": {
+    "baseMs": 300000,
+    "incrementMs": 0,
+    "clockMode": "actual UCI clocks",
+    "threads": 1,
+    "studyDepthCap": 1
+  },
+  "rating": {
+    "initial": 1320,
+    "final": 1304,
+    "kFactor": 32,
+    "method": "Elo logistic expected score; fixed reference target; ply-cap draws excluded"
+  },
+  "games": [
+    {
+      "game": 1,
+      "studyColor": "black",
+      "result": "1-0",
+      "termination": "checkmate",
+      "plies": 39,
+      "moves": [
+        "c2c4",
+        "b8c6",
+        "e2e3",
+        "g8f6",
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c8f5",
+        "c4d5",
+        "f6d5",
+        "f1b5",
+        "h7h5",
+        "b1d2",
+        "a7a5",
+        "e1g1",
+        "e7e6",
+        "f3e5",
+        "d5b4",
+        "d2f3",
+        "f8e7",
+        "a2a3",
+        "d8d5",
+        "b5c4",
+        "d5d6",
+        "e3e4",
+        "c6e5",
+        "f3e5",
+        "f5g4",
+        "d1a4",
+        "b4c6",
+        "c4b5",
+        "e8c8",
+        "b5c6",
+        "b7c6",
+        "a4c4",
+        "d6d4",
+        "c4a6",
+        "c8b8",
+        "e5c6"
+      ],
+      "studyMoves": 19,
+      "stockfishMoves": 20,
+      "moveData": [
+        {
+          "ply": 1,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c2c4",
+          "scoreCp": 14,
+          "mateIn": null,
+          "depth": 34,
+          "nodes": 31092867,
+          "engineTimeMs": 42628,
+          "actualWallMs": 42628.4,
+          "clockBeforeMs": {
+            "white": 300000,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 257371.596106,
+            "black": 300000
+          }
+        },
+        {
+          "ply": 2,
+          "side": "black",
+          "engine": "study",
+          "move": "b8c6",
+          "scoreCp": 26,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 40,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.44,
+          "clockBeforeMs": {
+            "white": 257371.596106,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 257371.596106,
+            "black": 299999.560093
+          }
+        },
+        {
+          "ply": 3,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2e3",
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1586193,
+          "engineTimeMs": 2164,
+          "actualWallMs": 2166.44,
+          "clockBeforeMs": {
+            "white": 257371.596106,
+            "black": 299999.560093
+          },
+          "clockAfterMs": {
+            "white": 255205.152089,
+            "black": 299999.560093
+          }
+        },
+        {
+          "ply": 4,
+          "side": "black",
+          "engine": "study",
+          "move": "g8f6",
+          "scoreCp": 53,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 44,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.44,
+          "clockBeforeMs": {
+            "white": 255205.152089,
+            "black": 299999.560093
+          },
+          "clockAfterMs": {
+            "white": 255205.152089,
+            "black": 299999.122954
+          }
+        },
+        {
+          "ply": 5,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2d4",
+          "scoreCp": 42,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 2314110,
+          "engineTimeMs": 3834,
+          "actualWallMs": 3833.66,
+          "clockBeforeMs": {
+            "white": 255205.152089,
+            "black": 299999.122954
+          },
+          "clockAfterMs": {
+            "white": 251371.495773,
+            "black": 299999.122954
+          }
+        },
+        {
+          "ply": 6,
+          "side": "black",
+          "engine": "study",
+          "move": "d7d5",
+          "scoreCp": 69,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 58,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.46,
+          "clockBeforeMs": {
+            "white": 251371.495773,
+            "black": 299999.122954
+          },
+          "clockAfterMs": {
+            "white": 251371.495773,
+            "black": 299998.664348
+          }
+        },
+        {
+          "ply": 7,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g1f3",
+          "scoreCp": 41,
+          "mateIn": null,
+          "depth": 23,
+          "nodes": 6103496,
+          "engineTimeMs": 10227,
+          "actualWallMs": 10227.1,
+          "clockBeforeMs": {
+            "white": 251371.495773,
+            "black": 299998.664348
+          },
+          "clockAfterMs": {
+            "white": 241144.39521699998,
+            "black": 299998.664348
+          }
+        },
+        {
+          "ply": 8,
+          "side": "black",
+          "engine": "study",
+          "move": "c8f5",
+          "scoreCp": 80,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 106,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.75,
+          "clockBeforeMs": {
+            "white": 241144.39521699998,
+            "black": 299998.664348
+          },
+          "clockAfterMs": {
+            "white": 241144.39521699998,
+            "black": 299997.91869900003
+          }
+        },
+        {
+          "ply": 9,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c4d5",
+          "scoreCp": 82,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1485110,
+          "engineTimeMs": 2628,
+          "actualWallMs": 2628.56,
+          "clockBeforeMs": {
+            "white": 241144.39521699998,
+            "black": 299997.91869900003
+          },
+          "clockAfterMs": {
+            "white": 238515.83565499997,
+            "black": 299997.91869900003
+          }
+        },
+        {
+          "ply": 10,
+          "side": "black",
+          "engine": "study",
+          "move": "f6d5",
+          "scoreCp": 82,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 126,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.65,
+          "clockBeforeMs": {
+            "white": 238515.83565499997,
+            "black": 299997.91869900003
+          },
+          "clockAfterMs": {
+            "white": 238515.83565499997,
+            "black": 299997.27105100005
+          }
+        },
+        {
+          "ply": 11,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1b5",
+          "scoreCp": 92,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 2805558,
+          "engineTimeMs": 5359,
+          "actualWallMs": 5364.29,
+          "clockBeforeMs": {
+            "white": 238515.83565499997,
+            "black": 299997.27105100005
+          },
+          "clockAfterMs": {
+            "white": 233151.55013699998,
+            "black": 299997.27105100005
+          }
+        },
+        {
+          "ply": 12,
+          "side": "black",
+          "engine": "study",
+          "move": "h7h5",
+          "scoreCp": 70,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 122,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.78,
+          "clockBeforeMs": {
+            "white": 233151.55013699998,
+            "black": 299997.27105100005
+          },
+          "clockAfterMs": {
+            "white": 233151.55013699998,
+            "black": 299996.49571000005
+          }
+        },
+        {
+          "ply": 13,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1d2",
+          "scoreCp": 197,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 3559301,
+          "engineTimeMs": 6793,
+          "actualWallMs": 6793.45,
+          "clockBeforeMs": {
+            "white": 233151.55013699998,
+            "black": 299996.49571000005
+          },
+          "clockAfterMs": {
+            "white": 226358.09799599997,
+            "black": 299996.49571000005
+          }
+        },
+        {
+          "ply": 14,
+          "side": "black",
+          "engine": "study",
+          "move": "a7a5",
+          "scoreCp": 52,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 104,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.74,
+          "clockBeforeMs": {
+            "white": 226358.09799599997,
+            "black": 299996.49571000005
+          },
+          "clockAfterMs": {
+            "white": 226358.09799599997,
+            "black": 299995.7565690001
+          }
+        },
+        {
+          "ply": 15,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e1g1",
+          "scoreCp": 283,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 1516647,
+          "engineTimeMs": 2758,
+          "actualWallMs": 2758.49,
+          "clockBeforeMs": {
+            "white": 226358.09799599997,
+            "black": 299995.7565690001
+          },
+          "clockAfterMs": {
+            "white": 223599.61199999996,
+            "black": 299995.7565690001
+          }
+        },
+        {
+          "ply": 16,
+          "side": "black",
+          "engine": "study",
+          "move": "e7e6",
+          "scoreCp": 18,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 109,
+          "engineTimeMs": 0,
+          "actualWallMs": 0.74,
+          "clockBeforeMs": {
+            "white": 223599.61199999996,
+            "black": 299995.7565690001
+          },
+          "clockAfterMs": {
+            "white": 223599.61199999996,
+            "black": 299995.0212640001
+          }
+        },
+        {
+          "ply": 17,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3e5",
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 25,
+          "nodes": 4779577,
+          "engineTimeMs": 8434,
+          "actualWallMs": 8434.5,
+          "clockBeforeMs": {
+            "white": 223599.61199999996,
+            "black": 299995.0212640001
+          },
+          "clockAfterMs": {
+            "white": 215165.11118899996,
+            "black": 299995.0212640001
+          }
+        },
+        {
+          "ply": 18,
+          "side": "black",
+          "engine": "study",
+          "move": "d5b4",
+          "scoreCp": -22,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 446,
+          "engineTimeMs": 1,
+          "actualWallMs": 1.79,
+          "clockBeforeMs": {
+            "white": 215165.11118899996,
+            "black": 299995.0212640001
+          },
+          "clockAfterMs": {
+            "white": 215165.11118899996,
+            "black": 299993.22784900013
+          }
+        },
+        {
+          "ply": 19,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2f3",
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 2261127,
+          "engineTimeMs": 3853,
+          "actualWallMs": 3853.32,
+          "clockBeforeMs": {
+            "white": 215165.11118899996,
+            "black": 299993.22784900013
+          },
+          "clockAfterMs": {
+            "white": 211311.79123399995,
+            "black": 299993.22784900013
+          }
+        },
+        {
+          "ply": 20,
+          "side": "black",
+          "engine": "study",
+          "move": "f8e7",
+          "scoreCp": 16,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 188,
+          "engineTimeMs": 0,
+          "actualWallMs": 1.02,
+          "clockBeforeMs": {
+            "white": 211311.79123399995,
+            "black": 299993.22784900013
+          },
+          "clockAfterMs": {
+            "white": 211311.79123399995,
+            "black": 299992.20676000015
+          }
+        },
+        {
+          "ply": 21,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a2a3",
+          "scoreCp": 531,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 1900720,
+          "engineTimeMs": 3174,
+          "actualWallMs": 3174.73,
+          "clockBeforeMs": {
+            "white": 211311.79123399995,
+            "black": 299992.20676000015
+          },
+          "clockAfterMs": {
+            "white": 208137.05986599997,
+            "black": 299992.20676000015
+          }
+        },
+        {
+          "ply": 22,
+          "side": "black",
+          "engine": "study",
+          "move": "d8d5",
+          "scoreCp": 17,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 651,
+          "engineTimeMs": 1,
+          "actualWallMs": 2.36,
+          "clockBeforeMs": {
+            "white": 208137.05986599997,
+            "black": 299992.20676000015
+          },
+          "clockAfterMs": {
+            "white": 208137.05986599997,
+            "black": 299989.8515180001
+          }
+        },
+        {
+          "ply": 23,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b5c4",
+          "scoreCp": 735,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 2140951,
+          "engineTimeMs": 3617,
+          "actualWallMs": 3618.34,
+          "clockBeforeMs": {
+            "white": 208137.05986599997,
+            "black": 299989.8515180001
+          },
+          "clockAfterMs": {
+            "white": 204518.72390399995,
+            "black": 299989.8515180001
+          }
+        },
+        {
+          "ply": 24,
+          "side": "black",
+          "engine": "study",
+          "move": "d5d6",
+          "scoreCp": -227,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 1288,
+          "engineTimeMs": 3,
+          "actualWallMs": 3.84,
+          "clockBeforeMs": {
+            "white": 204518.72390399995,
+            "black": 299989.8515180001
+          },
+          "clockAfterMs": {
+            "white": 204518.72390399995,
+            "black": 299986.01088800014
+          }
+        },
+        {
+          "ply": 25,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e3e4",
+          "scoreCp": 607,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1987628,
+          "engineTimeMs": 3581,
+          "actualWallMs": 3581.86,
+          "clockBeforeMs": {
+            "white": 204518.72390399995,
+            "black": 299986.01088800014
+          },
+          "clockAfterMs": {
+            "white": 200936.85949199996,
+            "black": 299986.01088800014
+          }
+        },
+        {
+          "ply": 26,
+          "side": "black",
+          "engine": "study",
+          "move": "c6e5",
+          "scoreCp": -43,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 760,
+          "engineTimeMs": 1,
+          "actualWallMs": 2.45,
+          "clockBeforeMs": {
+            "white": 200936.85949199996,
+            "black": 299986.01088800014
+          },
+          "clockAfterMs": {
+            "white": 200936.85949199996,
+            "black": 299983.5568520001
+          }
+        },
+        {
+          "ply": 27,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3e5",
+          "scoreCp": 645,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 1947697,
+          "engineTimeMs": 3310,
+          "actualWallMs": 3311.1,
+          "clockBeforeMs": {
+            "white": 200936.85949199996,
+            "black": 299983.5568520001
+          },
+          "clockAfterMs": {
+            "white": 197625.76284999994,
+            "black": 299983.5568520001
+          }
+        },
+        {
+          "ply": 28,
+          "side": "black",
+          "engine": "study",
+          "move": "f5g4",
+          "scoreCp": -80,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 742,
+          "engineTimeMs": 2,
+          "actualWallMs": 2.82,
+          "clockBeforeMs": {
+            "white": 197625.76284999994,
+            "black": 299983.5568520001
+          },
+          "clockAfterMs": {
+            "white": 197625.76284999994,
+            "black": 299980.7392130001
+          }
+        },
+        {
+          "ply": 29,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d1a4",
+          "scoreCp": 478,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1872167,
+          "engineTimeMs": 3115,
+          "actualWallMs": 3114.82,
+          "clockBeforeMs": {
+            "white": 197625.76284999994,
+            "black": 299980.7392130001
+          },
+          "clockAfterMs": {
+            "white": 194510.94135699995,
+            "black": 299980.7392130001
+          }
+        },
+        {
+          "ply": 30,
+          "side": "black",
+          "engine": "study",
+          "move": "b4c6",
+          "scoreCp": -82,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 1047,
+          "engineTimeMs": 3,
+          "actualWallMs": 3.9,
+          "clockBeforeMs": {
+            "white": 194510.94135699995,
+            "black": 299980.7392130001
+          },
+          "clockAfterMs": {
+            "white": 194510.94135699995,
+            "black": 299976.83814100013
+          }
+        },
+        {
+          "ply": 31,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c4b5",
+          "scoreCp": 612,
+          "mateIn": null,
+          "depth": 26,
+          "nodes": 6281452,
+          "engineTimeMs": 10636,
+          "actualWallMs": 10636.24,
+          "clockBeforeMs": {
+            "white": 194510.94135699995,
+            "black": 299976.83814100013
+          },
+          "clockAfterMs": {
+            "white": 183874.70441499996,
+            "black": 299976.83814100013
+          }
+        },
+        {
+          "ply": 32,
+          "side": "black",
+          "engine": "study",
+          "move": "e8c8",
+          "scoreCp": -99,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 1310,
+          "engineTimeMs": 4,
+          "actualWallMs": 4.68,
+          "clockBeforeMs": {
+            "white": 183874.70441499996,
+            "black": 299976.83814100013
+          },
+          "clockAfterMs": {
+            "white": 183874.70441499996,
+            "black": 299972.15402800014
+          }
+        },
+        {
+          "ply": 33,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b5c6",
+          "scoreCp": 825,
+          "mateIn": null,
+          "depth": 23,
+          "nodes": 4086768,
+          "engineTimeMs": 6811,
+          "actualWallMs": 6811.36,
+          "clockBeforeMs": {
+            "white": 183874.70441499996,
+            "black": 299972.15402800014
+          },
+          "clockAfterMs": {
+            "white": 177063.34746399993,
+            "black": 299972.15402800014
+          }
+        },
+        {
+          "ply": 34,
+          "side": "black",
+          "engine": "study",
+          "move": "b7c6",
+          "scoreCp": -92,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 215,
+          "engineTimeMs": 0,
+          "actualWallMs": 1.38,
+          "clockBeforeMs": {
+            "white": 177063.34746399993,
+            "black": 299972.15402800014
+          },
+          "clockAfterMs": {
+            "white": 177063.34746399993,
+            "black": 299970.77487000014
+          }
+        },
+        {
+          "ply": 35,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a4c4",
+          "scoreCp": 769,
+          "mateIn": null,
+          "depth": 26,
+          "nodes": 10072508,
+          "engineTimeMs": 16422,
+          "actualWallMs": 16422.77,
+          "clockBeforeMs": {
+            "white": 177063.34746399993,
+            "black": 299970.77487000014
+          },
+          "clockAfterMs": {
+            "white": 160640.57725799992,
+            "black": 299970.77487000014
+          }
+        },
+        {
+          "ply": 36,
+          "side": "black",
+          "engine": "study",
+          "move": "d6d4",
+          "scoreCp": 76,
+          "mateIn": null,
+          "depth": 1,
+          "nodes": 228,
+          "engineTimeMs": 0,
+          "actualWallMs": 1.28,
+          "clockBeforeMs": {
+            "white": 160640.57725799992,
+            "black": 299970.77487000014
+          },
+          "clockAfterMs": {
+            "white": 160640.57725799992,
+            "black": 299969.4919960002
+          }
+        },
+        {
+          "ply": 37,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c4a6",
+          "scoreCp": null,
+          "mateIn": 2,
+          "depth": 18,
+          "nodes": 2061950,
+          "engineTimeMs": 2991,
+          "actualWallMs": 2991.1,
+          "clockBeforeMs": {
+            "white": 160640.57725799992,
+            "black": 299969.4919960002
+          },
+          "clockAfterMs": {
+            "white": 157649.47255099993,
+            "black": 299969.4919960002
+          }
+        },
+        {
+          "ply": 38,
+          "side": "black",
+          "engine": "study",
+          "move": "c8b8",
+          "scoreCp": null,
+          "mateIn": -1,
+          "depth": 1,
+          "nodes": 77,
+          "engineTimeMs": 0,
+          "actualWallMs": 1.46,
+          "clockBeforeMs": {
+            "white": 157649.47255099993,
+            "black": 299969.4919960002
+          },
+          "clockAfterMs": {
+            "white": 157649.47255099993,
+            "black": 299968.03124800016
+          }
+        },
+        {
+          "ply": 39,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e5c6",
+          "scoreCp": null,
+          "mateIn": 1,
+          "depth": 27,
+          "nodes": 1935809,
+          "engineTimeMs": 2816,
+          "actualWallMs": 2816.3,
+          "clockBeforeMs": {
+            "white": 157649.47255099993,
+            "black": 299968.03124800016
+          },
+          "clockAfterMs": {
+            "white": 154833.16832499992,
+            "black": 299968.03124800016
+          }
+        }
+      ],
+      "finalClocksMs": {
+        "white": 154833.16832499992,
+        "black": 299968.03124800016
+      },
+      "flag": null,
+      "wallTimeMs": 145292,
+      "rating": {
+        "before": 1320,
+        "stockfishTarget": 1320,
+        "expectedScore": 0.5,
+        "actualScore": 0,
+        "after": 1304,
+        "rated": true
+      }
+    }
+  ],
+  "summary": {
+    "studyWins": 0,
+    "stockfishWins": 1,
+    "draws": 0,
+    "totalPlies": 39,
+    "wallTimeMs": 145309
+  }
+}

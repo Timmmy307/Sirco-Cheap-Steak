@@ -1,0 +1,77 @@
+{
+  "method": "Ridge regression against reference centipawn scores; correction bounded to 300 CP; separate whole-game train, validation and test splits. Only finite CP positions within \u00b11000 included.",
+  "trainingGames": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14,
+    17,
+    18
+  ],
+  "validationGames": [
+    3,
+    7,
+    11,
+    15,
+    19
+  ],
+  "testGames": [
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "ridge": 3,
+  "weights": [
+    0.5141037798701559,
+    0.02231932684078538,
+    -0.8024468167841523,
+    -0.8387136458007014,
+    -1.339646872660968,
+    2.3713145860460285,
+    0.8901353967297931,
+    0.04167239948272847,
+    -0.7147357064010993,
+    0.5514902133369888
+  ],
+  "baseline": {
+    "train": {
+      "positions": 503,
+      "maeCp": 204.74353876739565,
+      "rmseCp": 293.2188605782499
+    },
+    "validation": {
+      "positions": 235,
+      "maeCp": 154.42978723404255,
+      "rmseCp": 210.76835121132493
+    },
+    "test": {
+      "positions": 254,
+      "maeCp": 147.06299212598427,
+      "rmseCp": 200.6891865704259
+    }
+  },
+  "candidate": {
+    "train": {
+      "positions": 503,
+      "maeCp": 164.74857662607073,
+      "rmseCp": 230.14065821258038
+    },
+    "validation": {
+      "positions": 235,
+      "maeCp": 148.015207039965,
+      "rmseCp": 218.1829189146671
+    },
+    "test": {
+      "positions": 254,
+      "maeCp": 144.1648910057072,
+      "rmseCp": 186.7526949498569
+    }
+  },
+  "limitation": "Static prediction improvement does not prove playing-strength improvement. Games share initial positions and one reference engine; candidate is not deployed without a real-clock comparison."
+}

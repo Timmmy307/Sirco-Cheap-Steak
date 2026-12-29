@@ -1,0 +1,70 @@
+{
+  "method": "Real 5+0 service smoke tests; first move only then opponent resignation. No clock acceleration.",
+  "checks": [
+    {
+      "name": "Missing AI acknowledgment",
+      "passed": true,
+      "httpStatus": 400
+    },
+    {
+      "name": "Invalid pace",
+      "passed": true,
+      "httpStatus": 400
+    },
+    {
+      "name": "Paced reference match cannot update unpaced rating",
+      "passed": true,
+      "httpStatus": 400
+    }
+  ],
+  "modes": [
+    {
+      "mode": "off",
+      "phaseObserved": null,
+      "move": "b1c3",
+      "actualTurnMs": 129,
+      "searchResponseMs": 0.5177529999999706,
+      "presentationPacing": {
+        "mode": "off",
+        "minimumTurnMs": 0,
+        "clockReserveMs": 3000,
+        "plannedWaitMs": 0,
+        "actualWaitMs": 0
+      },
+      "requestMs": 352.05279500000006,
+      "clockLeftMs": 299871
+    },
+    {
+      "mode": "3s",
+      "phaseObserved": "presentation-pacing",
+      "move": "b1c3",
+      "actualTurnMs": 3003,
+      "searchResponseMs": 1.9210160000000087,
+      "presentationPacing": {
+        "mode": "3s",
+        "minimumTurnMs": 3000,
+        "clockReserveMs": 3000,
+        "plannedWaitMs": 2971,
+        "actualWaitMs": 2974.45
+      },
+      "requestMs": 3024.7659400000002,
+      "clockLeftMs": 296997
+    },
+    {
+      "mode": "6s",
+      "phaseObserved": "presentation-pacing",
+      "move": "b1c3",
+      "actualTurnMs": 6002,
+      "searchResponseMs": 0.6429960000000392,
+      "presentationPacing": {
+        "mode": "6s",
+        "minimumTurnMs": 6000,
+        "clockReserveMs": 3000,
+        "plannedWaitMs": 5891,
+        "actualWaitMs": 5892.6
+      },
+      "requestMs": 6028.783122999999,
+      "clockLeftMs": 293998
+    }
+  ]
+}
