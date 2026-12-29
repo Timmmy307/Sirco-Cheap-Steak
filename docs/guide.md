@@ -1,6 +1,6 @@
 # Operation and integration guide
 
-Local, disclosed AI opponents for an authorized matchmaking platform. The C++ engine is the original v0.3 UCI engine. No account login, external site automation, or human identity simulation is included. The local demo offers explicit optional fixed presentation pacing; it is disclosed, separately logged, and not a model of human behavior.
+Local, disclosed AI opponents for an authorized matchmaking platform. The C++ engine is the 0.3.2 UCI engine, an update to the original v0.3 line. No account login, external site automation, or human identity simulation is included. The local demo offers explicit optional fixed presentation pacing; it is disclosed, separately logged, and not a model of human behavior.
 
 ## Run locally
 
@@ -9,7 +9,7 @@ Requires a C++17 compiler, make, and Node.js 20+.
     make
     npm start
 
-Open http://127.0.0.1:8766 to try a real 5+0 match. The UI explicitly identifies the opponent as an AI and offers an optional 3-second or 6-second minimum turn, or no pacing. The browser demo defaults to the 3-second option; the API defaults to off for backward compatibility. Data is saved to data/state.json. Set STATE_FILE to use a different local file. The service listens only on loopback; a partner's authenticated backend can proxy authorized calls. Optional BOT_API_KEY protects HTTP calls (the bundled browser demo is intended for unauthenticated loopback use).
+Open http://127.0.0.1:8766 to try a real 5+0 match. The UI explicitly identifies the opponent as an AI and offers an optional 3-second or 6-second presentation target, or no pacing. The browser demo defaults to the 3-second option; the API defaults to off for backward compatibility. Data is saved to data/state.json. Set STATE_FILE to use a different local file. The service listens only on loopback; a partner's authenticated backend can proxy authorized calls. Optional BOT_API_KEY protects HTTP calls (the bundled browser demo is intended for unauthenticated loopback use).
 
 ## Integration contract
 
@@ -75,7 +75,7 @@ Pacing changes presentation only, not the C++ move selection or search limits. T
 
 - GET /v1/bots returns `presentationPaces` and the clock reserve.
 - POST /v1/matches accepts `paceMode`: `off` (API default), `3s` or `6s`. Selection is immutable for that match. The UI displays the preference and AI identity.
-- A minimum is measured from the beginning of the AI's turn, not added on top of calculation. The wait is limited by the actual remaining clock with a fixed 3-second reserve; if the search is already longer than the minimum, no presentation wait is added. Real time continues running during the wait. No random delays, opponent modeling, artificial mistakes, or human-likeness classifier are used.
+- The target is measured from the beginning of the AI's turn, not added on top of calculation. In 0.3.2 the wait is limited by the actual remaining clock with a fixed 3-second reserve and a maximum of one-sixteenth of the remaining clock; if calculation already exceeds the target, no presentation wait is added. Real time continues running during the wait. No random delays, opponent modeling, artificial mistakes, or human-likeness classifier are used.
 - GET match reports `botPhase` during the active request: calculating, presentation-pacing, or applying. Every bot move records `actualTurnMs`, `search.actualSearchResponseMs`, `search.presentationPacing.plannedWaitMs` and `search.presentationPacing.actualWaitMs`.
 - Paced matches are unrated in this demo. Existing reference estimates are from the unpaced baseline; a future series must separately calibrate the paced settings. The service rejects combining pacing with rated reference updates.
 - The wait cannot prevent a flag caused by computation, a stalled client, OS scheduling, or network overhead. The authoritative clock still applies.
@@ -104,20 +104,20 @@ The original release's independent review was executed as two batches (restricte
 
 ## Strategic preferences and postgame review (service 0.5)
 
-The original balanced evaluation is preserved in the 0.3.1 engine. The local demo lets the player choose an explicitly displayed AI strategy: Balanced, Piece activity, or Pawn structure. The alternative strategies alter genuine static chess evaluation terms, not timing, random mistakes, or human-behavior imitation. Their ratings have not been independently calibrated; they cannot update the existing balanced reference rating.
+The original balanced static evaluation is preserved in the 0.3.2 engine. The local demo lets the player choose an explicitly displayed AI strategy: Balanced, Piece activity, Pawn structure, King safety, or Endgame technique. The alternative strategies alter genuine static chess evaluation terms, not timing, random mistakes, or human-behavior imitation. Their ratings have not been independently calibrated; they cannot update the existing balanced reference rating.
 
 - GET /v1/bots returns a `styles` list.
-- POST /v1/matches accepts `style`: `balanced` (default), `activity`, or `structure`. The selection is fixed for the duration of a match and visible in the bot record. Non-balanced matches must be unrated. Old API clients default to balanced.
-- In the bundled UCI engine, the fixed option is `setoption name Style value Balanced|Activity|Structure`. Changing it clears search caches.
+- POST /v1/matches accepts `style`: `balanced` (default), `activity`, `structure`, `king-safety`, or `endgame`. The selection is fixed for the duration of a match and visible in the bot record. Non-balanced matches must be unrated. Old API clients default to balanced.
+- In the bundled UCI engine, the fixed option is `setoption name Style value Balanced|Activity|Structure|KingSafety|Endgame`. Changing it clears search caches.
 - GET /v1/matches/{id}/review returns a completed-game record with actual positions, captures, checks, promotions, castling, real turn times and search depth when available. It rejects active matches. The local demo can step through the recorded positions after the game has ended. The engine's own search scores are not independent error grades.
-- The previous pacing options and 5+0 clock accounting are unchanged.
+- The existing pacing options and actual 5+0 clock accounting remain; the 0.3.2 update bounds optional presentation delay more conservatively.
 - See [strategy verification](benchmarks/strategies.md) and [raw checks](../benchmarks/strategy/) for the new static and actual-clock smoke checks. Earlier calibration and pacing reports pertain to the original balanced engine and original test runs, not to the alternative strategies. The subsequent [six-game real-clock strategy reference test](benchmarks/strategy-reference.md) records independent game analysis and a clock-management failure; alternate strategies remain uncalibrated.
 
-The optional learning candidate remains a separate experimental build and does not implement the new Style option. The service uses the original balanced engine by default.
+The optional learning candidate remains a separate experimental build and does not implement the new Style option. The service uses the balanced configuration of the current engine by default.
 
 ### Reproduce a strategy reference match
 
-Run the service locally, then use an official compatible Stockfish binary and select one explicit strategy. The final optional argument is `balanced`, `activity`, or `structure`:
+Run the service locally, then use an official compatible Stockfish binary and select one explicit strategy. The final optional argument is one of the five documented style IDs:
 
     node scripts/paced-service-benchmark.mjs 8766 cheap-steak 1960 white 3s /path/to/stockfish data/reference/activity-white.json activity
 
@@ -155,3 +155,49 @@ After completion, independently review each run:
     python3 scripts/report-ratings.py --data data/new-rating-test/aggregate --reviews data/new-rating-test/review --out data/new-rating-test/report.md
 
 The review evaluates completed positions only; it does not accelerate or replay games.
+
+
+## 0.3.2 chess personalities and clock protection
+
+King safety adds a pawn-shelter and open-file evaluation term scaled by opposing
+attacking material. Endgame technique emphasizes king centralization and king
+support of friendly pawns in low-material positions. These are deterministic
+chess evaluation preferences, not injected errors. The balanced static
+evaluation remains unchanged on the tested positions. Existing reference
+ratings were measured on earlier engine versions and remain historical,
+provisional estimates. Both new strategies are unrated.
+
+Calculation receives a clock budget reduced by measured adapter startup time
+and a small overhead reserve; the actual game clock is not adjusted. The engine
+checks its deadline at root move boundaries and immediately resolves positions
+with only one legal move. Optional presentation pacing is time charged to the
+real AI clock and is bounded by the remaining clock. It is not an Elo-dependent
+human timing model.
+
+See [implementation and test results](benchmarks/personality-update.md).
+
+The new full-game test can be reproduced with two games against the same
+nominal Stockfish target and the same explicit presentation setting:
+
+    node scripts/paced-service-benchmark.mjs 8766 cheap-steak 1960 white 3s /path/to/stockfish data/personality-update/king-safety-white.json king-safety
+    node scripts/paced-service-benchmark.mjs 8766 cheap-steak 1960 black 3s /path/to/stockfish data/personality-update/endgame-black.json endgame
+
+These are actual 5+0 games. In a separate shell, run
+`python3 tests/verify-evaluation-styles.py`, `npm test`, and the existing
+`tests/verify-strategies.mjs` and `tests/verify-low-clock.mjs` scripts
+against a fresh local test service. The last script permits an actual five-minute
+clock to run down before issuing the move request.
+
+After saving the two complete match records and checks, prepare the aggregate:
+
+    python3 scripts/report-personality-update.py --runs data/personality-update --checks data/personality-update/aggregate --prepare
+    python3 scripts/analyze-moves.py --stockfish /path/to/stockfish --match data/personality-update/aggregate/matches.json --nodes 100000 --out data/personality-update/aggregate/analysis.json
+    python3 tests/verify-legality.py --stockfish /path/to/stockfish --extra-match benchmarks/strategy/reference-5plus0/matches.json --extra-match benchmarks/rating-reference/matches.json --extra-match data/personality-update/aggregate/matches.json --out data/personality-update/aggregate/legality-results.json
+
+Put the static evaluation and service smoke results in the aggregate folder
+as evaluation-checks.json and service-checks.json, and supply the low-clock
+result when generating the final Markdown report:
+
+    python3 scripts/report-personality-update.py --runs data/personality-update --checks data/personality-update/aggregate --low-clock data/test-results/high-strength/low-clock-result.json --out data/personality-update/report.md
+
+The numeric analysis is postgame evaluation, not an accelerated chess game.

@@ -10,7 +10,10 @@ const plan=(mode,turnElapsedMs,remainingMs)=>planPresentationWait({mode,turnElap
 assert.equal(plan('3s',200,300000),2800);
 assert.equal(plan('3s',3500,100000),0);
 assert.equal(plan('off',0,300000),0);
-assert.equal(plan('6s',25,5000),2000);
+assert.equal(plan('6s',25,5000),312);
+assert.equal(plan('3s',0,16000),1000);
+assert.equal(plan('6s',0,16000),1000);
+assert.equal(plan('6s',0,96000),6000);
 assert.equal(plan('6s',25,1500),0);
 assert.equal(plan('6s',25,0),0);
-console.log('11 pacing configuration and arithmetic boundary checks passed.');
+console.log('14 pacing configuration and arithmetic boundary checks passed.');

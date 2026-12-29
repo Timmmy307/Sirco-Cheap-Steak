@@ -18,7 +18,7 @@ The engine is also available as a standalone UCI executable at `build/sirco-chea
 ## Features
 
 - Standard chess with legal-move generation, iterative search and real clocks.
-- Provisional reference-Elo profiles, three explicit strategic preferences, and optional disclosed pacing.
+- Provisional reference-Elo profiles, five explicit strategic preferences, and optional disclosed pacing with clock protection.
 - Local HTTP API, persistent game history and completed-game replay.
 - Separate experimental evaluation-learning candidate (`make candidate`).
 
@@ -40,6 +40,6 @@ The engine is also available as a standalone UCI executable at `build/sirco-chea
 - [Benchmark notes](docs/benchmarks/)
 - [Research and limitations](docs/research.md)
 
-Run `npm test` for the pacing arithmetic checks. The full reference benchmarks use real match clocks, and Stockfish is a separate optional dependency. Previously measured ratings remain provisional; the alternate strategies are not independently calibrated.
+Run `npm test` for the presentation-budget arithmetic checks and `python3 tests/verify-evaluation-styles.py` after building for the chess-evaluation regression checks. The full reference benchmarks use real match clocks, and Stockfish is a separate optional dependency. Previously measured ratings remain provisional; the alternate strategies are not independently calibrated.
 
 The service listens on loopback by default and requires explicit AI-opponent acknowledgment. It does not automate external chess accounts.

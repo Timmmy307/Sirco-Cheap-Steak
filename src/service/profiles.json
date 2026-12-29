@@ -6,7 +6,7 @@
       "kind": "bot",
       "searchDepth": 1,
       "rating": 1129,
-      "ratingSource": "Provisional real 5+0 reference performance: 1W/0D/3L against Stockfish nominal 1320; four-game sample; not human-pool Elo",
+      "ratingSource": "Historical prior-version real 5+0 reference performance: 1W/0D/3L against Stockfish nominal 1320; four-game sample; not human-pool Elo",
       "scheduleUtc": [
         {
           "days": [
@@ -30,7 +30,7 @@
       "kind": "bot",
       "searchDepth": 3,
       "rating": 1448,
-      "ratingSource": "Provisional real 5+0 reference performance: 2W/0D/2L against Stockfish nominal 1448; four-game sample; not human-pool Elo",
+      "ratingSource": "Historical prior-version real 5+0 reference performance: 2W/0D/2L against Stockfish nominal 1448; four-game sample; not human-pool Elo",
       "scheduleUtc": [
         {
           "days": [
@@ -54,7 +54,7 @@
       "kind": "bot",
       "searchDepth": null,
       "rating": 1960,
-      "ratingSource": "provisional 5+0 reference performance: 19/20 vs Stockfish nominal 1448; not a human-pool rating",
+      "ratingSource": "Historical prior-version 5+0 reference performance: 19/20 vs Stockfish nominal 1448; not a human-pool rating",
       "scheduleUtc": [
         {
           "days": [

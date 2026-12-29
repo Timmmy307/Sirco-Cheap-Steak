@@ -2,13 +2,14 @@
  * The service owns the clock, legal positions and optional presentation pacing.
  */
 import { UciProcess,configureStockfish,scoreFromInfo,movesPosition } from './calibrate-clock.mjs';
+import { getStyle } from '../src/service/styles.mjs';
 import { performance } from 'node:perf_hooks';
 import { writeFile,mkdir } from 'node:fs/promises';
 import { dirname,resolve } from 'node:path';
 const [portRaw,profile,eloRaw,color,pace,sfPath,output,style='balanced']=process.argv.slice(2);
 const port=Number(portRaw),elo=Number(eloRaw);
-if(!Number.isInteger(port)||port<1||port>65535||!['cheap-steak-novice','cheap-steak-club','cheap-steak'].includes(profile)||!['white','black'].includes(color)||!['off','3s','6s'].includes(pace)||!Number.isInteger(elo)||elo<1320||elo>3190||!sfPath||!output||!['balanced','activity','structure'].includes(style))
- throw Error('Usage: node scripts/paced-service-benchmark.mjs PORT BOT_ID SF_TARGET white|black off|3s|6s STOCKFISH OUT_JSON [balanced|activity|structure]');
+if(!Number.isInteger(port)||port<1||port>65535||!['cheap-steak-novice','cheap-steak-club','cheap-steak'].includes(profile)||!['white','black'].includes(color)||!['off','3s','6s'].includes(pace)||!Number.isInteger(elo)||elo<1320||elo>3190||!sfPath||!output||!getStyle(style))
+ throw Error('Usage: node scripts/paced-service-benchmark.mjs PORT BOT_ID SF_TARGET white|black off|3s|6s STOCKFISH OUT_JSON [STYLE]');
 const base='http://127.0.0.1:'+port;
 async function api(path,body) {
   const r=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{'content-type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});
@@ -50,7 +51,7 @@ try{
      ...(isBot?{presentationPacing:row.search?.presentationPacing}:{}),};
  });
  const game={game:1,studyColor:color,result:match.result,termination:match.reason,plies:rows.length,moves:match.moves,moveData:rows,finalClocksMs:match.clocks,wallTimeMs:Math.round(performance.now()-started)};
- const out={engine:'Sirco Cheap Steak 0.3.1 (local disclosed AI service)',stockfish:sfInfo,referenceTarget:elo,botId:profile,style,
+ const out={engine:'Sirco Cheap Steak 0.3.2 (local disclosed AI service)',stockfish:sfInfo,referenceTarget:elo,botId:profile,style,
    timeControl:{baseMs:300000,incrementMs:0,clockMode:'real service clocks, no acceleration',studyDepthCap:match.bot.searchDepth,paceMode:pace,presentationPacing:match.presentationPacing},games:[game],matchId:match.id};
  await mkdir(dirname(resolve(output)),{recursive:true});await writeFile(output,JSON.stringify(out,null,2)+'\n');
  console.log('Completed',game.result,game.termination,game.plies,'plies',Math.round(game.wallTimeMs/1000)+'s',output);

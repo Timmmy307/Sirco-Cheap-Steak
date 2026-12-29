@@ -11,7 +11,7 @@ const opts={botId:'cheap-steak-club',botColor:'black',opponent:{kind:'human'},ac
 let checks=[];
 const bad=await req('/v1/matches',{...opts,style:'unrecognized'});assert.equal(bad.code,400);
 const rated=await req('/v1/matches',{...opts,paceMode:'off',style:'activity',opponent:{kind:'reference-engine',referenceRating:1448},rated:true});assert.equal(rated.code,400);
-const styles=(await req('/v1/bots')).data.styles;assert.equal(styles.length,3);
+const styles=(await req('/v1/bots')).data.styles;assert.equal(styles.length,5);
 for(const style of styles){
  const made=await req('/v1/matches',{...opts,style:style.id});assert.equal(made.code,201);
  const game=made.data,path='/v1/matches/'+game.id;
@@ -25,5 +25,5 @@ for(const style of styles){
  const rev=await req(path+'/review');assert.equal(rev.code,200);assert.equal(rev.data.rows.length,2);assert.equal(rev.data.style,style.id);assert.equal(rev.data.positionsAvailable,true);assert.equal(rev.data.rows[1].fen,m.fen);
  checks.push({style:style.id,move:row.move,turnMs:row.actualTurnMs,searchMs:row.search.actualSearchResponseMs,events:row.events,reviewVerified:true,clockVerified:true});
 }
-await mkdir('data/test-results/strategy',{recursive:true});const output={method:'Three real 5+0 opening-turn smoke checks, one AI move each, with explicit fixed presentation pacing; opponent resigned after the move. No clock acceleration.',invalidStyleRejected:true,uncalibratedRatedStyleRejected:true,completedReviewOnly:true,checks};
+await mkdir('data/test-results/strategy',{recursive:true});const output={method:'Five real 5+0 opening-turn smoke checks, one AI move each, with explicit fixed presentation pacing; opponent resigned after the move. No clock acceleration.',invalidStyleRejected:true,uncalibratedRatedStyleRejected:true,completedReviewOnly:true,checks};
 await writeFile('data/test-results/strategy/service-checks.json',JSON.stringify(output,null,2)+'\n');console.log(JSON.stringify(output,null,2));

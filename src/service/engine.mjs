@@ -36,6 +36,7 @@ class UCI {
 }
 export async function inspect(binary,moves,opts=null){
   if(!Array.isArray(moves)||moves.length>1000||moves.some(m=>!isMove(m)))throw new Error('Invalid move list');
+  const started=performance.now();
   const u=new UCI(binary);
   try{
     await u.start();
@@ -53,7 +54,11 @@ export async function inspect(binary,moves,opts=null){
     const legal=(await u.ask('legalmoves',x=>x.startsWith('info string legalmoves'))).slice('info string legalmoves'.length).trim().split(/\s+/).filter(Boolean);
     const result={fen,side:status.side,check:status.check==='1',halfmove:Number(status.halfmove),insufficient:status.insufficient==='1',legal};
     if(opts&&legal.length){
-      const {white,black,increment,depth}=opts;
+      const {increment,depth}=opts;
+      const budgetClocks={white:opts.white,black:opts.black};
+      const startupElapsedMs=Math.ceil(performance.now()-started);
+      budgetClocks[status.side]=Math.max(1,budgetClocks[status.side]-startupElapsedMs-35);
+      const {white,black}=budgetClocks;
       const t=performance.now();const mark=u.lines.length;
       const remaining=status.side==='white'?white:black;
       let command='go wtime '+Math.max(1,Math.floor(white))+' btime '+Math.max(1,Math.floor(black))+' winc '+increment+' binc '+increment;
@@ -62,7 +67,7 @@ export async function inspect(binary,moves,opts=null){
       if(!legal.includes(best))throw new Error('Engine returned illegal move');
       const info=u.lines.slice(mark).filter(x=>x.startsWith('info depth ')).at(-1)||'';
       const n=k=>{const m=info.match(new RegExp('(?:^|\\s)'+k+' (-?\\d+)'));return m?Number(m[1]):null;};
-      result.search={move:best,style:style.id,actualSearchResponseMs:performance.now()-t,depth:n('depth'),nodes:n('nodes'),scoreCp:n('score cp'),mateIn:n('score mate')};
+      result.search={move:best,style:style.id,startupElapsedMs,clockSentMs:remaining,actualSearchResponseMs:performance.now()-t,depth:n('depth'),nodes:n('nodes'),scoreCp:n('score cp'),mateIn:n('score mate')};
     }
     return result;
   }finally{u.close();}

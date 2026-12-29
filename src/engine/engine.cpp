@@ -450,12 +450,32 @@ int mobility(const Board& b, int from) {
     return count;
 }
 
-enum class EvaluationStyle { Balanced, Activity, Structure };
+enum class EvaluationStyle { Balanced, Activity, Structure, KingSafety, Endgame };
 EvaluationStyle evaluationStyle=EvaluationStyle::Balanced;
+
+// Extra strategic evaluation terms. These change chess preferences, not
+// intentional error rates, personal identity, or presentation timing.
+int kingSafetyBonus(const Board& b, const int pawns[2][8], int side, int enemyForce) {
+    int king=findKing(b,side);
+    if(king<0 || enemyForce<700) return 0;
+    const int own=side==1?0:1, forward=side==1?-16:16;
+    int score=0;
+    for(int df=-1;df<=1;++df) {
+        int file=fileOf(king)+df;
+        if(file<0 || file>7) continue;
+        int near=king+forward+df, far=king+2*forward+df;
+        if(onBoard(near) && b.sq[near]==side*PAWN) score+=14;
+        else if(onBoard(far) && b.sq[far]==side*PAWN) score+=6;
+        else score-=10;
+        if(pawns[own][file]==0) score-=12;
+    }
+    // Taper king-shelter emphasis as the opposing attacking force disappears.
+    return score*std::min(2800,enemyForce)/2800;
+}
 
 int evaluate(const Board& b) {
     int score = 0, materialNoPawns = 0, bishops[2] = {0,0};
-    int pawns[2][8]{};
+    int pawns[2][8]{}, force[2]{};
     for (int s = 0; s < 128; ++s) {
         if (s & 0x88) { s += 7; continue; }
         int p = b.sq[s]; if (!p) continue;
@@ -470,6 +490,7 @@ int evaluate(const Board& b) {
         else if (type == QUEEN) { positional = center * 2; materialNoPawns += 980; }
         else if (type == KING) { positional = 0; }
         if (type == KNIGHT) materialNoPawns += 320;
+        if (type != PAWN && type != KING) force[side==1?0:1] += pieceValue(p);
         if (type == BISHOP) positional += mobility(b,s) * (evaluationStyle==EvaluationStyle::Activity?7:4);
         else if (type == ROOK) positional += mobility(b,s) * (evaluationStyle==EvaluationStyle::Activity?4:2);
         if (evaluationStyle==EvaluationStyle::Activity && type==KNIGHT) positional += center*3;
@@ -498,6 +519,9 @@ int evaluate(const Board& b) {
         if (passed) { int advancement = side == 1 ? 7-row : row; score += side * (advancement * advancement * (evaluationStyle==EvaluationStyle::Structure?4:3)); }
     }
     if (materialNoPawns >= 3200) score += fundamentals(b);
+    if (evaluationStyle==EvaluationStyle::KingSafety) {
+        for(int side:{1,-1}) score+=side*kingSafetyBonus(b,pawns,side,force[side==1?1:0]);
+    }
     // In low-material positions, let the king approach the center.
     if (materialNoPawns < 1800) {
         for (int side : {1,-1}) {
@@ -505,7 +529,17 @@ int evaluate(const Board& b) {
             if (k >= 0) {
                 int f = fileOf(k), rank = side == 1 ? 7-rowOf(k) : rowOf(k);
                 int center = 7 - (std::abs(f*2-7) + std::abs(rank*2-7)) / 2;
-                score += side * center * 8;
+                score += side * center * (evaluationStyle==EvaluationStyle::Endgame?13:8);
+                if(evaluationStyle==EvaluationStyle::Endgame) {
+                    int bestDistance=8;
+                    for(int s=0;s<128;++s) {
+                        if(s&0x88){s+=7;continue;}
+                        if(b.sq[s]==side*PAWN)
+                            bestDistance=std::min(bestDistance,std::max(std::abs(fileOf(k)-fileOf(s)),std::abs(rowOf(k)-rowOf(s))));
+                    }
+                    // Encourage king assistance only when friendly pawns remain.
+                    if(bestDistance<8) score+=side*(8-bestDistance)*3;
+                }
             }
         }
     }
@@ -724,12 +758,18 @@ void startGo(Board root, const std::string& command) {
         s.nodeLimit=nodeLimit;
         if (budget>0) { s.timed=true; s.deadline=std::chrono::steady_clock::now()+std::chrono::milliseconds(budget); }
         auto rootMoves=legalMoves(root);
+        if(rootMoves.size()<=1) {
+            std::lock_guard<std::mutex> lock(outputMutex);
+            std::cout<<"bestmove "<<(rootMoves.empty()?"0000":moveName(rootMoves.front()))<<"\n"<<std::flush;
+            return;
+        }
         Move best=rootMoves.empty()?Move{}:rootMoves.front();
         for (int d=1;d<=depth && !stopSearch.load();++d) {
             int alpha=-INF,beta=INF;
             int localBest=-INF; Move localMove=best;
             auto moves=legalMoves(root); s.orderMoves(root,moves,best,0);
             for (const Move& m:moves) {
+                if(s.timed && std::chrono::steady_clock::now()>=s.deadline) {stopSearch.store(true);break;}
                 int side=root.side; Undo u=makeMove(root,m);
                 if (inCheck(root,side)) {unmakeMove(root,m,u);continue;}
                 int val=-s.search(root,d-1,-beta,-alpha,1);
@@ -764,13 +804,15 @@ int main() {
     std::string line;
     while (std::getline(std::cin,line)) {
         if (line=="uci") {
-            std::cout<<"id name Sirco Cheap Steak 0.3.1\nid author Sirco\noption name Style type combo default Balanced var Balanced var Activity var Structure\nuciok\n"<<std::flush;
+            std::cout<<"id name Sirco Cheap Steak 0.3.2\nid author Sirco\noption name Style type combo default Balanced var Balanced var Activity var Structure var KingSafety var Endgame\nuciok\n"<<std::flush;
         } else if (line.rfind("setoption name Style value ",0)==0) {
             const std::string requested=line.substr(std::string("setoption name Style value ").size());
             EvaluationStyle next;
             if(requested=="Balanced") next=EvaluationStyle::Balanced;
             else if(requested=="Activity") next=EvaluationStyle::Activity;
             else if(requested=="Structure") next=EvaluationStyle::Structure;
+            else if(requested=="KingSafety") next=EvaluationStyle::KingSafety;
+            else if(requested=="Endgame") next=EvaluationStyle::Endgame;
             else { std::cout<<"info string unsupported Style\n"<<std::flush; continue; }
             stopWorker();
             evaluationStyle=next;
