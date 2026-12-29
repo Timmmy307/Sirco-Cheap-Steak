@@ -1,0 +1,157 @@
+{
+  "method": "Actual local 5+0 chess clocks, disclosed uniform 3-second presentation preference, two colors per nominal Stockfish reference. No clock acceleration.",
+  "referenceEngine": "Stockfish dev-20261226-2ff5946d",
+  "profiles": [
+    {
+      "referenceTarget": 1320,
+      "botId": "cheap-steak-novice",
+      "searchDepthCap": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "verifiedClockPlies": 149,
+      "meanActualAiTurnMs": 3001.43,
+      "meanAiCalculationMs": 2.09,
+      "games": [
+        {
+          "game": 1,
+          "studyColor": "white",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 126,
+          "wallTimeMs": 471589,
+          "finalClocksMs": {
+            "white": 110914,
+            "black": 32392
+          }
+        },
+        {
+          "game": 2,
+          "studyColor": "black",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 23,
+          "wallTimeMs": 121016,
+          "finalClocksMs": {
+            "white": 216719,
+            "black": 266980
+          }
+        }
+      ]
+    },
+    {
+      "referenceTarget": 1448,
+      "botId": "cheap-steak-club",
+      "searchDepthCap": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "verifiedClockPlies": 126,
+      "meanActualAiTurnMs": 3001.49,
+      "meanAiCalculationMs": 28.0,
+      "games": [
+        {
+          "game": 3,
+          "studyColor": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 77,
+          "wallTimeMs": 394032,
+          "finalClocksMs": {
+            "white": 182935,
+            "black": 32976
+          }
+        },
+        {
+          "game": 4,
+          "studyColor": "black",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 49,
+          "wallTimeMs": 247585,
+          "finalClocksMs": {
+            "white": 131403,
+            "black": 227971
+          }
+        }
+      ]
+    },
+    {
+      "referenceTarget": 2200,
+      "botId": "cheap-steak",
+      "searchDepthCap": null,
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "verifiedClockPlies": 237,
+      "meanActualAiTurnMs": 4527.29,
+      "meanAiCalculationMs": 3993.12,
+      "games": [
+        {
+          "game": 5,
+          "studyColor": "white",
+          "result": "1-0",
+          "termination": "checkmate",
+          "plies": 89,
+          "wallTimeMs": 518710,
+          "finalClocksMs": {
+            "white": 59169,
+            "black": 29678
+          }
+        },
+        {
+          "game": 6,
+          "studyColor": "black",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 148,
+          "wallTimeMs": 598132,
+          "finalClocksMs": {
+            "white": 9444,
+            "black": 2084
+          }
+        }
+      ]
+    },
+    {
+      "referenceTarget": 2600,
+      "botId": "cheap-steak",
+      "searchDepthCap": null,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "verifiedClockPlies": 228,
+      "meanActualAiTurnMs": 4851.02,
+      "meanAiCalculationMs": 4289.28,
+      "games": [
+        {
+          "game": 7,
+          "studyColor": "white",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 118,
+          "wallTimeMs": 563691,
+          "finalClocksMs": {
+            "white": 17570,
+            "black": 28385
+          }
+        },
+        {
+          "game": 8,
+          "studyColor": "black",
+          "result": "0-1",
+          "termination": "checkmate",
+          "plies": 110,
+          "wallTimeMs": 560868,
+          "finalClocksMs": {
+            "white": 18730,
+            "black": 29414
+          }
+        }
+      ]
+    }
+  ],
+  "completedGames": 8,
+  "verifiedClockPlies": 740,
+  "limitations": "Two games per setting; nominal engine settings are not human-pool ratings; no human-origin test or model."
+}

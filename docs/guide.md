@@ -129,3 +129,29 @@ Full rule comparisons against independent Stockfish are also available:
 
 This compares complete legal move sets in archived positions and perft counts in special rule positions; it does not play or accelerate a game.
 
+
+## Rating-reference benchmark
+
+See the [research review](benchmarks/chess-skill-research.md) and [rating-reference report](benchmarks/rating-reference.md).
+To reproduce the eight local games, provide a compatible Stockfish binary and a new output folder:
+
+    bash scripts/run-rating-reference.sh /path/to/stockfish data/new-rating-test
+
+This uses the existing explicit AI strength configurations, balanced strategy,
+the same disclosed presentation preference, and real 5+0 clocks for every
+board. It does not connect to an external chess account. The four target
+ratings are nominal Stockfish settings, not human-pool ratings. The current
+binary's limit-strength setting does not support a nominal 600 target.
+
+After completion, independently review each run:
+
+    mkdir -p data/new-rating-test/review
+    for rating in 1320 1448 2200 2600; do
+      for color in white black; do
+        python3 scripts/analyze-moves.py --stockfish /path/to/stockfish --match "data/new-rating-test/$rating-$color.json" --nodes 100000 --out "data/new-rating-test/review/$rating-$color.json"
+      done
+    done
+    python3 tests/verify-legality.py --stockfish /path/to/stockfish --extra-match benchmarks/strategy/reference-5plus0/matches.json --extra-match data/new-rating-test/aggregate/matches.json --out data/new-rating-test/aggregate/legality-results.json
+    python3 scripts/report-ratings.py --data data/new-rating-test/aggregate --reviews data/new-rating-test/review --out data/new-rating-test/report.md
+
+The review evaluates completed positions only; it does not accelerate or replay games.

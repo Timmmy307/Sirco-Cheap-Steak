@@ -1,0 +1,3818 @@
+{
+  "engine": "Sirco Cheap Steak 0.3.1 (local disclosed AI service)",
+  "stockfish": {
+    "minimum": 1320,
+    "maximum": 3190,
+    "id": "Stockfish dev-20261226-2ff5946d"
+  },
+  "referenceTarget": 2200,
+  "botId": "cheap-steak",
+  "style": "balanced",
+  "timeControl": {
+    "baseMs": 300000,
+    "incrementMs": 0,
+    "clockMode": "real service clocks, no acceleration",
+    "studyDepthCap": null,
+    "paceMode": "3s",
+    "presentationPacing": {
+      "id": "3s",
+      "minimumTurnMs": 3000,
+      "label": "3-second minimum AI turn",
+      "clockReserveMs": 3000,
+      "disclosed": true
+    }
+  },
+  "games": [
+    {
+      "game": 1,
+      "studyColor": "black",
+      "result": "0-1",
+      "termination": "checkmate",
+      "plies": 148,
+      "moves": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "g1f3",
+        "c5d4",
+        "d1d4",
+        "b8c6",
+        "d4d1",
+        "e7e5",
+        "c1g5",
+        "h7h6",
+        "g5f6",
+        "d8f6",
+        "b1c3",
+        "f8c5",
+        "a2a3",
+        "e8g8",
+        "b2b4",
+        "c6b4",
+        "a3b4",
+        "c5b4",
+        "d1d2",
+        "d7d6",
+        "e2e3",
+        "c8e6",
+        "f1e2",
+        "f8c8",
+        "a1b1",
+        "a7a5",
+        "b1c1",
+        "e6c4",
+        "e3e4",
+        "c4e2",
+        "e1e2",
+        "f6g6",
+        "d2d3",
+        "b4c3",
+        "c1c3",
+        "c8c3",
+        "d3c3",
+        "g6e4",
+        "c3e3",
+        "e4c4",
+        "e2d2",
+        "c4a2",
+        "d2d3",
+        "f7f5",
+        "f3d2",
+        "a2d5",
+        "d3e2",
+        "d5g2",
+        "h1b1",
+        "g2h2",
+        "b1b7",
+        "h2h5",
+        "e2d3",
+        "a8c8",
+        "e3g3",
+        "g7g5",
+        "f2f3",
+        "a5a4",
+        "g3g1",
+        "h5h4",
+        "g1b1",
+        "d6d5",
+        "b7g7",
+        "g8g7",
+        "b1b7",
+        "g7f6",
+        "b7a6",
+        "f6f7",
+        "a6c8",
+        "h4d4",
+        "d3c2",
+        "f5f4",
+        "c8f5",
+        "f7g7",
+        "f5d7",
+        "g7f6",
+        "d7c6",
+        "f6f5",
+        "c6c8",
+        "f5g6",
+        "c8e6",
+        "g6h7",
+        "e6f5",
+        "h7h8",
+        "f5g6",
+        "d4c5",
+        "c2d3",
+        "c5f8",
+        "d3e2",
+        "a4a3",
+        "e2d1",
+        "e5e4",
+        "g6e6",
+        "e4e3",
+        "e6e5",
+        "h8h7",
+        "d2b3",
+        "f8f7",
+        "b3c1",
+        "f7d7",
+        "e5f6",
+        "d5d4",
+        "d1e2",
+        "a3a2",
+        "f6a6",
+        "h6h5",
+        "a6a2",
+        "h5h4",
+        "a2b1",
+        "h7g7",
+        "b1e4",
+        "d7b5",
+        "e2e1",
+        "b5b4",
+        "e1f1",
+        "b4d6",
+        "e4f5",
+        "d6d8",
+        "f5e5",
+        "d8f6",
+        "e5c7",
+        "g7h6",
+        "c7c8",
+        "f6d6",
+        "f1e1",
+        "d6b4",
+        "e1f1",
+        "b4b5",
+        "c1e2",
+        "d4d3",
+        "f1g2",
+        "d3e2",
+        "c8e6",
+        "h6g7",
+        "e6e4",
+        "e2e1q",
+        "e4d4",
+        "g7f7",
+        "d4a7",
+        "f7g6",
+        "a7g7",
+        "g6g7",
+        "g2h3",
+        "e1g3"
+      ],
+      "moveData": [
+        {
+          "ply": 1,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2d4",
+          "actualWallMs": 9444,
+          "clockBeforeMs": {
+            "white": 300000,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 290556,
+            "black": 300000
+          },
+          "scoreCp": 19,
+          "mateIn": null,
+          "depth": 23,
+          "nodes": 2672860,
+          "engineTimeMs": 9379,
+          "actualSearchResponseMs": 9384.05
+        },
+        {
+          "ply": 2,
+          "side": "black",
+          "engine": "study",
+          "move": "g8f6",
+          "actualWallMs": 10324,
+          "clockBeforeMs": {
+            "white": 290556,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 290556,
+            "black": 289676
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 10006.776634999998,
+          "depth": 9,
+          "nodes": 1033636,
+          "scoreCp": -20,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 3,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c2c4",
+          "actualWallMs": 9586,
+          "clockBeforeMs": {
+            "white": 290556,
+            "black": 289676
+          },
+          "clockAfterMs": {
+            "white": 280970,
+            "black": 289676
+          },
+          "scoreCp": 17,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 3074889,
+          "engineTimeMs": 9494,
+          "actualSearchResponseMs": 9507.28
+        },
+        {
+          "ply": 4,
+          "side": "black",
+          "engine": "study",
+          "move": "c7c5",
+          "actualWallMs": 9756,
+          "clockBeforeMs": {
+            "white": 280970,
+            "black": 289676
+          },
+          "clockAfterMs": {
+            "white": 280970,
+            "black": 279920
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 9657.033621000002,
+          "depth": 8,
+          "nodes": 748931,
+          "scoreCp": -7,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 5,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g1f3",
+          "actualWallMs": 3062,
+          "clockBeforeMs": {
+            "white": 280970,
+            "black": 279920
+          },
+          "clockAfterMs": {
+            "white": 277908,
+            "black": 279920
+          },
+          "scoreCp": 8,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 1119642,
+          "engineTimeMs": 3038,
+          "actualSearchResponseMs": 3038.62
+        },
+        {
+          "ply": 6,
+          "side": "black",
+          "engine": "study",
+          "move": "c5d4",
+          "actualWallMs": 9410,
+          "clockBeforeMs": {
+            "white": 277908,
+            "black": 279920
+          },
+          "clockAfterMs": {
+            "white": 277908,
+            "black": 270510
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 9335.363408000005,
+          "depth": 10,
+          "nodes": 2117591,
+          "scoreCp": 24,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 7,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d1d4",
+          "actualWallMs": 4589,
+          "clockBeforeMs": {
+            "white": 277908,
+            "black": 270510
+          },
+          "clockAfterMs": {
+            "white": 273319,
+            "black": 270510
+          },
+          "scoreCp": -16,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1467415,
+          "engineTimeMs": 4541,
+          "actualSearchResponseMs": 4541.58
+        },
+        {
+          "ply": 8,
+          "side": "black",
+          "engine": "study",
+          "move": "b8c6",
+          "actualWallMs": 9094,
+          "clockBeforeMs": {
+            "white": 273319,
+            "black": 270510
+          },
+          "clockAfterMs": {
+            "white": 273319,
+            "black": 261416
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 9020.436322999994,
+          "depth": 9,
+          "nodes": 1351477,
+          "scoreCp": 40,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 9,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d4d1",
+          "actualWallMs": 15399,
+          "clockBeforeMs": {
+            "white": 273319,
+            "black": 261416
+          },
+          "clockAfterMs": {
+            "white": 257920,
+            "black": 261416
+          },
+          "scoreCp": -21,
+          "mateIn": null,
+          "depth": 23,
+          "nodes": 5381911,
+          "engineTimeMs": 15377,
+          "actualSearchResponseMs": 15378.56
+        },
+        {
+          "ply": 10,
+          "side": "black",
+          "engine": "study",
+          "move": "e7e5",
+          "actualWallMs": 8776,
+          "clockBeforeMs": {
+            "white": 257920,
+            "black": 261416
+          },
+          "clockAfterMs": {
+            "white": 257920,
+            "black": 252640
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 8720.895768999995,
+          "depth": 9,
+          "nodes": 1484649,
+          "scoreCp": 51,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 11,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c1g5",
+          "actualWallMs": 4537,
+          "clockBeforeMs": {
+            "white": 257920,
+            "black": 252640
+          },
+          "clockAfterMs": {
+            "white": 253383,
+            "black": 252640
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1246339,
+          "engineTimeMs": 4517,
+          "actualSearchResponseMs": 4518.7
+        },
+        {
+          "ply": 12,
+          "side": "black",
+          "engine": "study",
+          "move": "h7h6",
+          "actualWallMs": 8534,
+          "clockBeforeMs": {
+            "white": 253383,
+            "black": 252640
+          },
+          "clockAfterMs": {
+            "white": 253383,
+            "black": 244106
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 8430.087085000006,
+          "depth": 8,
+          "nodes": 975854,
+          "scoreCp": 76,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 13,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g5f6",
+          "actualWallMs": 4855,
+          "clockBeforeMs": {
+            "white": 253383,
+            "black": 244106
+          },
+          "clockAfterMs": {
+            "white": 248528,
+            "black": 244106
+          },
+          "scoreCp": -3,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1321803,
+          "engineTimeMs": 4833,
+          "actualSearchResponseMs": 4836.96
+        },
+        {
+          "ply": 14,
+          "side": "black",
+          "engine": "study",
+          "move": "d8f6",
+          "actualWallMs": 8232,
+          "clockBeforeMs": {
+            "white": 248528,
+            "black": 244106
+          },
+          "clockAfterMs": {
+            "white": 248528,
+            "black": 235874
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 8139.410770000002,
+          "depth": 9,
+          "nodes": 1193139,
+          "scoreCp": 54,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 15,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1c3",
+          "actualWallMs": 4669,
+          "clockBeforeMs": {
+            "white": 248528,
+            "black": 235874
+          },
+          "clockAfterMs": {
+            "white": 243859,
+            "black": 235874
+          },
+          "scoreCp": -20,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1446613,
+          "engineTimeMs": 4646,
+          "actualSearchResponseMs": 4647.19
+        },
+        {
+          "ply": 16,
+          "side": "black",
+          "engine": "study",
+          "move": "f8c5",
+          "actualWallMs": 7978,
+          "clockBeforeMs": {
+            "white": 243859,
+            "black": 235874
+          },
+          "clockAfterMs": {
+            "white": 243859,
+            "black": 227896
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 7864.158175999997,
+          "depth": 7,
+          "nodes": 429426,
+          "scoreCp": 51,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 17,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a2a3",
+          "actualWallMs": 4490,
+          "clockBeforeMs": {
+            "white": 243859,
+            "black": 227896
+          },
+          "clockAfterMs": {
+            "white": 239369,
+            "black": 227896
+          },
+          "scoreCp": 37,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1072841,
+          "engineTimeMs": 4480,
+          "actualSearchResponseMs": 4480.96
+        },
+        {
+          "ply": 18,
+          "side": "black",
+          "engine": "study",
+          "move": "e8g8",
+          "actualWallMs": 7839,
+          "clockBeforeMs": {
+            "white": 239369,
+            "black": 227896
+          },
+          "clockAfterMs": {
+            "white": 239369,
+            "black": 220057
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 7598.646074999997,
+          "depth": 7,
+          "nodes": 895595,
+          "scoreCp": 22,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 19,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b2b4",
+          "actualWallMs": 8363,
+          "clockBeforeMs": {
+            "white": 239369,
+            "black": 220057
+          },
+          "clockAfterMs": {
+            "white": 231006,
+            "black": 220057
+          },
+          "scoreCp": 51,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1695570,
+          "engineTimeMs": 8344,
+          "actualSearchResponseMs": 8344.42
+        },
+        {
+          "ply": 20,
+          "side": "black",
+          "engine": "study",
+          "move": "c6b4",
+          "actualWallMs": 7412,
+          "clockBeforeMs": {
+            "white": 231006,
+            "black": 220057
+          },
+          "clockAfterMs": {
+            "white": 231006,
+            "black": 212645
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 7335.9832129999995,
+          "depth": 9,
+          "nodes": 1194991,
+          "scoreCp": 5,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 21,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a3b4",
+          "actualWallMs": 4156,
+          "clockBeforeMs": {
+            "white": 231006,
+            "black": 212645
+          },
+          "clockAfterMs": {
+            "white": 226850,
+            "black": 212645
+          },
+          "scoreCp": 63,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1088336,
+          "engineTimeMs": 4135,
+          "actualSearchResponseMs": 4138.15
+        },
+        {
+          "ply": 22,
+          "side": "black",
+          "engine": "study",
+          "move": "c5b4",
+          "actualWallMs": 7178,
+          "clockBeforeMs": {
+            "white": 226850,
+            "black": 212645
+          },
+          "clockAfterMs": {
+            "white": 226850,
+            "black": 205467
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 7090.140881999978,
+          "depth": 10,
+          "nodes": 1167280,
+          "scoreCp": -23,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 23,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d1d2",
+          "actualWallMs": 4621,
+          "clockBeforeMs": {
+            "white": 226850,
+            "black": 205467
+          },
+          "clockAfterMs": {
+            "white": 222229,
+            "black": 205467
+          },
+          "scoreCp": -211,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1091250,
+          "engineTimeMs": 4603,
+          "actualSearchResponseMs": 4609.76
+        },
+        {
+          "ply": 24,
+          "side": "black",
+          "engine": "study",
+          "move": "d7d6",
+          "actualWallMs": 6933,
+          "clockBeforeMs": {
+            "white": 222229,
+            "black": 205467
+          },
+          "clockAfterMs": {
+            "white": 222229,
+            "black": 198534
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 6865.358991999994,
+          "depth": 8,
+          "nodes": 1116737,
+          "scoreCp": 18,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 25,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2e3",
+          "actualWallMs": 6717,
+          "clockBeforeMs": {
+            "white": 222229,
+            "black": 198534
+          },
+          "clockAfterMs": {
+            "white": 215512,
+            "black": 198534
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1825113,
+          "engineTimeMs": 6699,
+          "actualSearchResponseMs": 6701.06
+        },
+        {
+          "ply": 26,
+          "side": "black",
+          "engine": "study",
+          "move": "c8e6",
+          "actualWallMs": 6721,
+          "clockBeforeMs": {
+            "white": 215512,
+            "black": 198534
+          },
+          "clockAfterMs": {
+            "white": 215512,
+            "black": 191813
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 6621.631736999989,
+          "depth": 8,
+          "nodes": 1042384,
+          "scoreCp": 48,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 27,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1e2",
+          "actualWallMs": 3811,
+          "clockBeforeMs": {
+            "white": 215512,
+            "black": 191813
+          },
+          "clockAfterMs": {
+            "white": 211701,
+            "black": 191813
+          },
+          "scoreCp": 121,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1140198,
+          "engineTimeMs": 3793,
+          "actualSearchResponseMs": 3795.11
+        },
+        {
+          "ply": 28,
+          "side": "black",
+          "engine": "study",
+          "move": "f8c8",
+          "actualWallMs": 6460,
+          "clockBeforeMs": {
+            "white": 211701,
+            "black": 191813
+          },
+          "clockAfterMs": {
+            "white": 211701,
+            "black": 185353
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 6394.574056999991,
+          "depth": 7,
+          "nodes": 379901,
+          "scoreCp": 25,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 29,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a1b1",
+          "actualWallMs": 7405,
+          "clockBeforeMs": {
+            "white": 211701,
+            "black": 185353
+          },
+          "clockAfterMs": {
+            "white": 204296,
+            "black": 185353
+          },
+          "scoreCp": 61,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 2217041,
+          "engineTimeMs": 7391,
+          "actualSearchResponseMs": 7394.56
+        },
+        {
+          "ply": 30,
+          "side": "black",
+          "engine": "study",
+          "move": "a7a5",
+          "actualWallMs": 6228,
+          "clockBeforeMs": {
+            "white": 204296,
+            "black": 185353
+          },
+          "clockAfterMs": {
+            "white": 204296,
+            "black": 179125
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 6183.317204999999,
+          "depth": 9,
+          "nodes": 1483704,
+          "scoreCp": 71,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 31,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1c1",
+          "actualWallMs": 3268,
+          "clockBeforeMs": {
+            "white": 204296,
+            "black": 179125
+          },
+          "clockAfterMs": {
+            "white": 201028,
+            "black": 179125
+          },
+          "scoreCp": -116,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1191834,
+          "engineTimeMs": 3262,
+          "actualSearchResponseMs": 3263.61
+        },
+        {
+          "ply": 32,
+          "side": "black",
+          "engine": "study",
+          "move": "e6c4",
+          "actualWallMs": 6012,
+          "clockBeforeMs": {
+            "white": 201028,
+            "black": 179125
+          },
+          "clockAfterMs": {
+            "white": 201028,
+            "black": 173113
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5973.8473519999825,
+          "depth": 8,
+          "nodes": 974751,
+          "scoreCp": 113,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 33,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e3e4",
+          "actualWallMs": 4431,
+          "clockBeforeMs": {
+            "white": 201028,
+            "black": 173113
+          },
+          "clockAfterMs": {
+            "white": 196597,
+            "black": 173113
+          },
+          "scoreCp": -485,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1486595,
+          "engineTimeMs": 4426,
+          "actualSearchResponseMs": 4426.14
+        },
+        {
+          "ply": 34,
+          "side": "black",
+          "engine": "study",
+          "move": "c4e2",
+          "actualWallMs": 6036,
+          "clockBeforeMs": {
+            "white": 196597,
+            "black": 173113
+          },
+          "clockAfterMs": {
+            "white": 196597,
+            "black": 167077
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5771.649267000001,
+          "depth": 8,
+          "nodes": 493829,
+          "scoreCp": 273,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 35,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e1e2",
+          "actualWallMs": 3864,
+          "clockBeforeMs": {
+            "white": 196597,
+            "black": 167077
+          },
+          "clockAfterMs": {
+            "white": 192733,
+            "black": 167077
+          },
+          "scoreCp": -162,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1178329,
+          "engineTimeMs": 3857,
+          "actualSearchResponseMs": 3857.71
+        },
+        {
+          "ply": 36,
+          "side": "black",
+          "engine": "study",
+          "move": "f6g6",
+          "actualWallMs": 5635,
+          "clockBeforeMs": {
+            "white": 192733,
+            "black": 167077
+          },
+          "clockAfterMs": {
+            "white": 192733,
+            "black": 161442
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5570.173035999993,
+          "depth": 8,
+          "nodes": 540081,
+          "scoreCp": 276,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 37,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2d3",
+          "actualWallMs": 9089,
+          "clockBeforeMs": {
+            "white": 192733,
+            "black": 161442
+          },
+          "clockAfterMs": {
+            "white": 183644,
+            "black": 161442
+          },
+          "scoreCp": -289,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 2779838,
+          "engineTimeMs": 9079,
+          "actualSearchResponseMs": 9079.42
+        },
+        {
+          "ply": 38,
+          "side": "black",
+          "engine": "study",
+          "move": "b4c3",
+          "actualWallMs": 5445,
+          "clockBeforeMs": {
+            "white": 183644,
+            "black": 161442
+          },
+          "clockAfterMs": {
+            "white": 183644,
+            "black": 155997
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5381.9438380000065,
+          "depth": 9,
+          "nodes": 1315407,
+          "scoreCp": 270,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 39,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c1c3",
+          "actualWallMs": 14632,
+          "clockBeforeMs": {
+            "white": 183644,
+            "black": 155997
+          },
+          "clockAfterMs": {
+            "white": 169012,
+            "black": 155997
+          },
+          "scoreCp": -331,
+          "mateIn": null,
+          "depth": 24,
+          "nodes": 4746427,
+          "engineTimeMs": 14616,
+          "actualSearchResponseMs": 14618.81
+        },
+        {
+          "ply": 40,
+          "side": "black",
+          "engine": "study",
+          "move": "c8c3",
+          "actualWallMs": 5257,
+          "clockBeforeMs": {
+            "white": 169012,
+            "black": 155997
+          },
+          "clockAfterMs": {
+            "white": 169012,
+            "black": 150740
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5201.771200999967,
+          "depth": 10,
+          "nodes": 940469,
+          "scoreCp": 260,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 41,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d3c3",
+          "actualWallMs": 4288,
+          "clockBeforeMs": {
+            "white": 169012,
+            "black": 150740
+          },
+          "clockAfterMs": {
+            "white": 164724,
+            "black": 150740
+          },
+          "scoreCp": -315,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 1515199,
+          "engineTimeMs": 4280,
+          "actualSearchResponseMs": 4279.95
+        },
+        {
+          "ply": 42,
+          "side": "black",
+          "engine": "study",
+          "move": "g6e4",
+          "actualWallMs": 5246,
+          "clockBeforeMs": {
+            "white": 164724,
+            "black": 150740
+          },
+          "clockAfterMs": {
+            "white": 164724,
+            "black": 145494
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 5024.474908000033,
+          "depth": 9,
+          "nodes": 1189640,
+          "scoreCp": 280,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 43,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c3e3",
+          "actualWallMs": 15390,
+          "clockBeforeMs": {
+            "white": 164724,
+            "black": 145494
+          },
+          "clockAfterMs": {
+            "white": 149334,
+            "black": 145494
+          },
+          "scoreCp": -346,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 4503794,
+          "engineTimeMs": 15384,
+          "actualSearchResponseMs": 15384.79
+        },
+        {
+          "ply": 44,
+          "side": "black",
+          "engine": "study",
+          "move": "e4c4",
+          "actualWallMs": 5127,
+          "clockBeforeMs": {
+            "white": 149334,
+            "black": 145494
+          },
+          "clockAfterMs": {
+            "white": 149334,
+            "black": 140367
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4853.1518069999875,
+          "depth": 9,
+          "nodes": 1143962,
+          "scoreCp": 304,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 45,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2d2",
+          "actualWallMs": 2704,
+          "clockBeforeMs": {
+            "white": 149334,
+            "black": 140367
+          },
+          "clockAfterMs": {
+            "white": 146630,
+            "black": 140367
+          },
+          "scoreCp": -582,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 990472,
+          "engineTimeMs": 2699,
+          "actualSearchResponseMs": 2699.95
+        },
+        {
+          "ply": 46,
+          "side": "black",
+          "engine": "study",
+          "move": "c4a2",
+          "actualWallMs": 4753,
+          "clockBeforeMs": {
+            "white": 146630,
+            "black": 140367
+          },
+          "clockAfterMs": {
+            "white": 146630,
+            "black": 135614
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4679.267832999991,
+          "depth": 9,
+          "nodes": 1645558,
+          "scoreCp": 338,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 47,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2d3",
+          "actualWallMs": 3363,
+          "clockBeforeMs": {
+            "white": 146630,
+            "black": 135614
+          },
+          "clockAfterMs": {
+            "white": 143267,
+            "black": 135614
+          },
+          "scoreCp": -543,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 1408585,
+          "engineTimeMs": 3355,
+          "actualSearchResponseMs": 3356
+        },
+        {
+          "ply": 48,
+          "side": "black",
+          "engine": "study",
+          "move": "f7f5",
+          "actualWallMs": 4579,
+          "clockBeforeMs": {
+            "white": 143267,
+            "black": 135614
+          },
+          "clockAfterMs": {
+            "white": 143267,
+            "black": 131035
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4521.137646999967,
+          "depth": 8,
+          "nodes": 1236561,
+          "scoreCp": 345,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 49,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3d2",
+          "actualWallMs": 3778,
+          "clockBeforeMs": {
+            "white": 143267,
+            "black": 131035
+          },
+          "clockAfterMs": {
+            "white": 139489,
+            "black": 131035
+          },
+          "scoreCp": -197,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 1285666,
+          "engineTimeMs": 3773,
+          "actualSearchResponseMs": 3774.35
+        },
+        {
+          "ply": 50,
+          "side": "black",
+          "engine": "study",
+          "move": "a2d5",
+          "actualWallMs": 4432,
+          "clockBeforeMs": {
+            "white": 139489,
+            "black": 131035
+          },
+          "clockAfterMs": {
+            "white": 139489,
+            "black": 126603
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4373.341391000024,
+          "depth": 9,
+          "nodes": 1257480,
+          "scoreCp": 345,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 51,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d3e2",
+          "actualWallMs": 3531,
+          "clockBeforeMs": {
+            "white": 139489,
+            "black": 126603
+          },
+          "clockAfterMs": {
+            "white": 135958,
+            "black": 126603
+          },
+          "scoreCp": -189,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 1409133,
+          "engineTimeMs": 3524,
+          "actualSearchResponseMs": 3525.72
+        },
+        {
+          "ply": 52,
+          "side": "black",
+          "engine": "study",
+          "move": "d5g2",
+          "actualWallMs": 4272,
+          "clockBeforeMs": {
+            "white": 135958,
+            "black": 126603
+          },
+          "clockAfterMs": {
+            "white": 135958,
+            "black": 122331
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4223.280935999996,
+          "depth": 9,
+          "nodes": 799589,
+          "scoreCp": 354,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 53,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "h1b1",
+          "actualWallMs": 8747,
+          "clockBeforeMs": {
+            "white": 135958,
+            "black": 122331
+          },
+          "clockAfterMs": {
+            "white": 127211,
+            "black": 122331
+          },
+          "scoreCp": -206,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 3573532,
+          "engineTimeMs": 8733,
+          "actualSearchResponseMs": 8733.18
+        },
+        {
+          "ply": 54,
+          "side": "black",
+          "engine": "study",
+          "move": "g2h2",
+          "actualWallMs": 4173,
+          "clockBeforeMs": {
+            "white": 127211,
+            "black": 122331
+          },
+          "clockAfterMs": {
+            "white": 127211,
+            "black": 118158
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4079.8272029999644,
+          "depth": 8,
+          "nodes": 1116117,
+          "scoreCp": 303,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 55,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1b7",
+          "actualWallMs": 8536,
+          "clockBeforeMs": {
+            "white": 127211,
+            "black": 118158
+          },
+          "clockAfterMs": {
+            "white": 118675,
+            "black": 118158
+          },
+          "scoreCp": -245,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 4232680,
+          "engineTimeMs": 8526,
+          "actualSearchResponseMs": 8528.56
+        },
+        {
+          "ply": 56,
+          "side": "black",
+          "engine": "study",
+          "move": "h2h5",
+          "actualWallMs": 3977,
+          "clockBeforeMs": {
+            "white": 118675,
+            "black": 118158
+          },
+          "clockAfterMs": {
+            "white": 118675,
+            "black": 114181
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3939.051991000015,
+          "depth": 8,
+          "nodes": 622698,
+          "scoreCp": 302,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 57,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2d3",
+          "actualWallMs": 5400,
+          "clockBeforeMs": {
+            "white": 118675,
+            "black": 114181
+          },
+          "clockAfterMs": {
+            "white": 113275,
+            "black": 114181
+          },
+          "scoreCp": -387,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 2269480,
+          "engineTimeMs": 5389,
+          "actualSearchResponseMs": 5389.04
+        },
+        {
+          "ply": 58,
+          "side": "black",
+          "engine": "study",
+          "move": "a8c8",
+          "actualWallMs": 3872,
+          "clockBeforeMs": {
+            "white": 113275,
+            "black": 114181
+          },
+          "clockAfterMs": {
+            "white": 113275,
+            "black": 110309
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3806.9377339999774,
+          "depth": 7,
+          "nodes": 529607,
+          "scoreCp": 376,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 59,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e3g3",
+          "actualWallMs": 5135,
+          "clockBeforeMs": {
+            "white": 113275,
+            "black": 110309
+          },
+          "clockAfterMs": {
+            "white": 108140,
+            "black": 110309
+          },
+          "scoreCp": -199,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 2072445,
+          "engineTimeMs": 5125,
+          "actualSearchResponseMs": 5126
+        },
+        {
+          "ply": 60,
+          "side": "black",
+          "engine": "study",
+          "move": "g7g5",
+          "actualWallMs": 3740,
+          "clockBeforeMs": {
+            "white": 108140,
+            "black": 110309
+          },
+          "clockAfterMs": {
+            "white": 108140,
+            "black": 106569
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3680.120033999963,
+          "depth": 8,
+          "nodes": 390210,
+          "scoreCp": 418,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 61,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f2f3",
+          "actualWallMs": 2540,
+          "clockBeforeMs": {
+            "white": 108140,
+            "black": 106569
+          },
+          "clockAfterMs": {
+            "white": 105600,
+            "black": 106569
+          },
+          "scoreCp": -202,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 822707,
+          "engineTimeMs": 2522,
+          "actualSearchResponseMs": 2524.07
+        },
+        {
+          "ply": 62,
+          "side": "black",
+          "engine": "study",
+          "move": "a5a4",
+          "actualWallMs": 3623,
+          "clockBeforeMs": {
+            "white": 105600,
+            "black": 106569
+          },
+          "clockAfterMs": {
+            "white": 105600,
+            "black": 102946
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3552.4956829999574,
+          "depth": 8,
+          "nodes": 385100,
+          "scoreCp": 433,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 63,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g3g1",
+          "actualWallMs": 12546,
+          "clockBeforeMs": {
+            "white": 105600,
+            "black": 102946
+          },
+          "clockAfterMs": {
+            "white": 93054,
+            "black": 102946
+          },
+          "scoreCp": -147,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 4509411,
+          "engineTimeMs": 12538,
+          "actualSearchResponseMs": 12538.85
+        },
+        {
+          "ply": 64,
+          "side": "black",
+          "engine": "study",
+          "move": "h5h4",
+          "actualWallMs": 3491,
+          "clockBeforeMs": {
+            "white": 93054,
+            "black": 102946
+          },
+          "clockAfterMs": {
+            "white": 93054,
+            "black": 99455
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3432.104997999966,
+          "depth": 7,
+          "nodes": 615933,
+          "scoreCp": 401,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 65,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g1b1",
+          "actualWallMs": 3940,
+          "clockBeforeMs": {
+            "white": 93054,
+            "black": 99455
+          },
+          "clockAfterMs": {
+            "white": 89114,
+            "black": 99455
+          },
+          "scoreCp": -75,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1547471,
+          "engineTimeMs": 3927,
+          "actualSearchResponseMs": 3928.89
+        },
+        {
+          "ply": 66,
+          "side": "black",
+          "engine": "study",
+          "move": "d6d5",
+          "actualWallMs": 3361,
+          "clockBeforeMs": {
+            "white": 89114,
+            "black": 99455
+          },
+          "clockAfterMs": {
+            "white": 89114,
+            "black": 96094
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3315.544167999993,
+          "depth": 8,
+          "nodes": 693952,
+          "scoreCp": 404,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 67,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b7g7",
+          "actualWallMs": 3678,
+          "clockBeforeMs": {
+            "white": 89114,
+            "black": 96094
+          },
+          "clockAfterMs": {
+            "white": 85436,
+            "black": 96094
+          },
+          "scoreCp": -225,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 2013451,
+          "engineTimeMs": 3664,
+          "actualSearchResponseMs": 3666.02
+        },
+        {
+          "ply": 68,
+          "side": "black",
+          "engine": "study",
+          "move": "g8g7",
+          "actualWallMs": 3256,
+          "clockBeforeMs": {
+            "white": 85436,
+            "black": 96094
+          },
+          "clockAfterMs": {
+            "white": 85436,
+            "black": 92838
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3203.2720970000373,
+          "depth": 10,
+          "nodes": 579071,
+          "scoreCp": 400,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 69,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1b7",
+          "actualWallMs": 5428,
+          "clockBeforeMs": {
+            "white": 85436,
+            "black": 92838
+          },
+          "clockAfterMs": {
+            "white": 80008,
+            "black": 92838
+          },
+          "scoreCp": -248,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 2061303,
+          "engineTimeMs": 5415,
+          "actualSearchResponseMs": 5417.49
+        },
+        {
+          "ply": 70,
+          "side": "black",
+          "engine": "study",
+          "move": "g7f6",
+          "actualWallMs": 3148,
+          "clockBeforeMs": {
+            "white": 80008,
+            "black": 92838
+          },
+          "clockAfterMs": {
+            "white": 80008,
+            "black": 89690
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 3094.573473000026,
+          "depth": 10,
+          "nodes": 691117,
+          "scoreCp": 400,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 71,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b7a6",
+          "actualWallMs": 2954,
+          "clockBeforeMs": {
+            "white": 80008,
+            "black": 89690
+          },
+          "clockAfterMs": {
+            "white": 77054,
+            "black": 89690
+          },
+          "scoreCp": -49,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1582980,
+          "engineTimeMs": 2944,
+          "actualSearchResponseMs": 2944.29
+        },
+        {
+          "ply": 72,
+          "side": "black",
+          "engine": "study",
+          "move": "f6f7",
+          "actualWallMs": 3026,
+          "clockBeforeMs": {
+            "white": 77054,
+            "black": 89690
+          },
+          "clockAfterMs": {
+            "white": 77054,
+            "black": 86664
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2989.7366299999994,
+          "depth": 10,
+          "nodes": 1051787,
+          "scoreCp": 400,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 73,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a6c8",
+          "actualWallMs": 2947,
+          "clockBeforeMs": {
+            "white": 77054,
+            "black": 86664
+          },
+          "clockAfterMs": {
+            "white": 74107,
+            "black": 86664
+          },
+          "scoreCp": -30,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 1307634,
+          "engineTimeMs": 2936,
+          "actualSearchResponseMs": 2936.3
+        },
+        {
+          "ply": 74,
+          "side": "black",
+          "engine": "study",
+          "move": "h4d4",
+          "actualWallMs": 3000,
+          "clockBeforeMs": {
+            "white": 74107,
+            "black": 86664
+          },
+          "clockAfterMs": {
+            "white": 74107,
+            "black": 83664
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2891.194128000003,
+          "depth": 8,
+          "nodes": 531977,
+          "scoreCp": 272,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 60,
+            "actualWaitMs": 60.22
+          }
+        },
+        {
+          "ply": 75,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d3c2",
+          "actualWallMs": 1712,
+          "clockBeforeMs": {
+            "white": 74107,
+            "black": 83664
+          },
+          "clockAfterMs": {
+            "white": 72395,
+            "black": 83664
+          },
+          "scoreCp": -15,
+          "mateIn": null,
+          "depth": 23,
+          "nodes": 949315,
+          "engineTimeMs": 1704,
+          "actualSearchResponseMs": 1705.8
+        },
+        {
+          "ply": 76,
+          "side": "black",
+          "engine": "study",
+          "move": "f5f4",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 72395,
+            "black": 83664
+          },
+          "clockAfterMs": {
+            "white": 72395,
+            "black": 80663
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2788.493503000005,
+          "depth": 9,
+          "nodes": 650460,
+          "scoreCp": 268,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 163,
+            "actualWaitMs": 164.61
+          }
+        },
+        {
+          "ply": 77,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c8f5",
+          "actualWallMs": 2356,
+          "clockBeforeMs": {
+            "white": 72395,
+            "black": 80663
+          },
+          "clockAfterMs": {
+            "white": 70039,
+            "black": 80663
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 920040,
+          "engineTimeMs": 2348,
+          "actualSearchResponseMs": 2348.93
+        },
+        {
+          "ply": 78,
+          "side": "black",
+          "engine": "study",
+          "move": "f7g7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 70039,
+            "black": 80663
+          },
+          "clockAfterMs": {
+            "white": 70039,
+            "black": 77662
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2690.8056880000513,
+          "depth": 8,
+          "nodes": 101376,
+          "scoreCp": 268,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 256,
+            "actualWaitMs": 256.91
+          }
+        },
+        {
+          "ply": 79,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f5d7",
+          "actualWallMs": 1466,
+          "clockBeforeMs": {
+            "white": 70039,
+            "black": 77662
+          },
+          "clockAfterMs": {
+            "white": 68573,
+            "black": 77662
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 941079,
+          "engineTimeMs": 1457,
+          "actualSearchResponseMs": 1459.33
+        },
+        {
+          "ply": 80,
+          "side": "black",
+          "engine": "study",
+          "move": "g7f6",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 68573,
+            "black": 77662
+          },
+          "clockAfterMs": {
+            "white": 68573,
+            "black": 74661
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2590.0278730000136,
+          "depth": 12,
+          "nodes": 468401,
+          "scoreCp": 0,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 366,
+            "actualWaitMs": 367
+          }
+        },
+        {
+          "ply": 81,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d7c6",
+          "actualWallMs": 5033,
+          "clockBeforeMs": {
+            "white": 68573,
+            "black": 74661
+          },
+          "clockAfterMs": {
+            "white": 63540,
+            "black": 74661
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 31,
+          "nodes": 2453221,
+          "engineTimeMs": 5020,
+          "actualSearchResponseMs": 5022.16
+        },
+        {
+          "ply": 82,
+          "side": "black",
+          "engine": "study",
+          "move": "f6f5",
+          "actualWallMs": 3002,
+          "clockBeforeMs": {
+            "white": 63540,
+            "black": 74661
+          },
+          "clockAfterMs": {
+            "white": 63540,
+            "black": 71659
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2488.568697999988,
+          "depth": 9,
+          "nodes": 279522,
+          "scoreCp": 0,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 462,
+            "actualWaitMs": 463.23
+          }
+        },
+        {
+          "ply": 83,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c6c8",
+          "actualWallMs": 2564,
+          "clockBeforeMs": {
+            "white": 63540,
+            "black": 71659
+          },
+          "clockAfterMs": {
+            "white": 60976,
+            "black": 71659
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 33,
+          "nodes": 1371753,
+          "engineTimeMs": 2554,
+          "actualSearchResponseMs": 2555.68
+        },
+        {
+          "ply": 84,
+          "side": "black",
+          "engine": "study",
+          "move": "f5g6",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 60976,
+            "black": 71659
+          },
+          "clockAfterMs": {
+            "white": 60976,
+            "black": 68658
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2389.1490829999675,
+          "depth": 13,
+          "nodes": 554878,
+          "scoreCp": 0,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 564,
+            "actualWaitMs": 564.71
+          }
+        },
+        {
+          "ply": 85,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c8e6",
+          "actualWallMs": 2760,
+          "clockBeforeMs": {
+            "white": 60976,
+            "black": 68658
+          },
+          "clockAfterMs": {
+            "white": 58216,
+            "black": 68658
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 27,
+          "nodes": 1152278,
+          "engineTimeMs": 2751,
+          "actualSearchResponseMs": 2750.98
+        },
+        {
+          "ply": 86,
+          "side": "black",
+          "engine": "study",
+          "move": "g6h7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 58216,
+            "black": 68658
+          },
+          "clockAfterMs": {
+            "white": 58216,
+            "black": 65657
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2291.2163609999698,
+          "depth": 13,
+          "nodes": 486336,
+          "scoreCp": 0,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 515,
+            "actualWaitMs": 515.62
+          }
+        },
+        {
+          "ply": 87,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e6f5",
+          "actualWallMs": 977,
+          "clockBeforeMs": {
+            "white": 58216,
+            "black": 65657
+          },
+          "clockAfterMs": {
+            "white": 57239,
+            "black": 65657
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 30,
+          "nodes": 350879,
+          "engineTimeMs": 968,
+          "actualSearchResponseMs": 970.51
+        },
+        {
+          "ply": 88,
+          "side": "black",
+          "engine": "study",
+          "move": "h7h8",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 57239,
+            "black": 65657
+          },
+          "clockAfterMs": {
+            "white": 57239,
+            "black": 62656
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2188.968674999953,
+          "depth": 13,
+          "nodes": 470033,
+          "scoreCp": 0,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 718,
+            "actualWaitMs": 718.74
+          }
+        },
+        {
+          "ply": 89,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f5g6",
+          "actualWallMs": 1414,
+          "clockBeforeMs": {
+            "white": 57239,
+            "black": 62656
+          },
+          "clockAfterMs": {
+            "white": 55825,
+            "black": 62656
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 35,
+          "nodes": 652987,
+          "engineTimeMs": 1400,
+          "actualSearchResponseMs": 1400.7
+        },
+        {
+          "ply": 90,
+          "side": "black",
+          "engine": "study",
+          "move": "d4c5",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 55825,
+            "black": 62656
+          },
+          "clockAfterMs": {
+            "white": 55825,
+            "black": 59655
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 2089.686010000005,
+          "depth": 10,
+          "nodes": 699467,
+          "scoreCp": 273,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 866,
+            "actualWaitMs": 866.32
+          }
+        },
+        {
+          "ply": 91,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c2d3",
+          "actualWallMs": 1605,
+          "clockBeforeMs": {
+            "white": 55825,
+            "black": 59655
+          },
+          "clockAfterMs": {
+            "white": 54220,
+            "black": 59655
+          },
+          "scoreCp": -25,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 837286,
+          "engineTimeMs": 1591,
+          "actualSearchResponseMs": 1596.38
+        },
+        {
+          "ply": 92,
+          "side": "black",
+          "engine": "study",
+          "move": "c5f8",
+          "actualWallMs": 3000,
+          "clockBeforeMs": {
+            "white": 54220,
+            "black": 59655
+          },
+          "clockAfterMs": {
+            "white": 54220,
+            "black": 56655
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1988.656182000006,
+          "depth": 9,
+          "nodes": 385691,
+          "scoreCp": 297,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 968,
+            "actualWaitMs": 968.29
+          }
+        },
+        {
+          "ply": 93,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d3e2",
+          "actualWallMs": 6063,
+          "clockBeforeMs": {
+            "white": 54220,
+            "black": 56655
+          },
+          "clockAfterMs": {
+            "white": 48157,
+            "black": 56655
+          },
+          "scoreCp": -24,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 3655144,
+          "engineTimeMs": 6051,
+          "actualSearchResponseMs": 6051.58
+        },
+        {
+          "ply": 94,
+          "side": "black",
+          "engine": "study",
+          "move": "a4a3",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 48157,
+            "black": 56655
+          },
+          "clockAfterMs": {
+            "white": 48157,
+            "black": 53654
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1889.280952000001,
+          "depth": 11,
+          "nodes": 988077,
+          "scoreCp": 297,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1074,
+            "actualWaitMs": 1075.03
+          }
+        },
+        {
+          "ply": 95,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2d1",
+          "actualWallMs": 2768,
+          "clockBeforeMs": {
+            "white": 48157,
+            "black": 53654
+          },
+          "clockAfterMs": {
+            "white": 45389,
+            "black": 53654
+          },
+          "scoreCp": -57,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 1902535,
+          "engineTimeMs": 2760,
+          "actualSearchResponseMs": 2760.55
+        },
+        {
+          "ply": 96,
+          "side": "black",
+          "engine": "study",
+          "move": "e5e4",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 45389,
+            "black": 53654
+          },
+          "clockAfterMs": {
+            "white": 45389,
+            "black": 50653
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1792.0688910000026,
+          "depth": 10,
+          "nodes": 604047,
+          "scoreCp": 329,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1174,
+            "actualWaitMs": 1174.98
+          }
+        },
+        {
+          "ply": 97,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g6e6",
+          "actualWallMs": 1447,
+          "clockBeforeMs": {
+            "white": 45389,
+            "black": 50653
+          },
+          "clockAfterMs": {
+            "white": 43942,
+            "black": 50653
+          },
+          "scoreCp": -233,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1200840,
+          "engineTimeMs": 1442,
+          "actualSearchResponseMs": 1442.53
+        },
+        {
+          "ply": 98,
+          "side": "black",
+          "engine": "study",
+          "move": "e4e3",
+          "actualWallMs": 3000,
+          "clockBeforeMs": {
+            "white": 43942,
+            "black": 50653
+          },
+          "clockAfterMs": {
+            "white": 43942,
+            "black": 47653
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1689.6345299999812,
+          "depth": 10,
+          "nodes": 883987,
+          "scoreCp": 373,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1277,
+            "actualWaitMs": 1277.7
+          }
+        },
+        {
+          "ply": 99,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e6e5",
+          "actualWallMs": 1992,
+          "clockBeforeMs": {
+            "white": 43942,
+            "black": 47653
+          },
+          "clockAfterMs": {
+            "white": 41950,
+            "black": 47653
+          },
+          "scoreCp": -361,
+          "mateIn": null,
+          "depth": 14,
+          "nodes": 1382332,
+          "engineTimeMs": 1984,
+          "actualSearchResponseMs": 1984.66
+        },
+        {
+          "ply": 100,
+          "side": "black",
+          "engine": "study",
+          "move": "h8h7",
+          "actualWallMs": 3000,
+          "clockBeforeMs": {
+            "white": 41950,
+            "black": 47653
+          },
+          "clockAfterMs": {
+            "white": 41950,
+            "black": 44653
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1588.5994900000514,
+          "depth": 11,
+          "nodes": 792330,
+          "scoreCp": 493,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1349,
+            "actualWaitMs": 1349
+          }
+        },
+        {
+          "ply": 101,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2b3",
+          "actualWallMs": 6088,
+          "clockBeforeMs": {
+            "white": 41950,
+            "black": 44653
+          },
+          "clockAfterMs": {
+            "white": 35862,
+            "black": 44653
+          },
+          "scoreCp": -536,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 3810317,
+          "engineTimeMs": 6081,
+          "actualSearchResponseMs": 6082.26
+        },
+        {
+          "ply": 102,
+          "side": "black",
+          "engine": "study",
+          "move": "f8f7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 35862,
+            "black": 44653
+          },
+          "clockAfterMs": {
+            "white": 35862,
+            "black": 41652
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1491.547819999978,
+          "depth": 9,
+          "nodes": 657695,
+          "scoreCp": 401,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1412,
+            "actualWaitMs": 1412.83
+          }
+        },
+        {
+          "ply": 103,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b3c1",
+          "actualWallMs": 4551,
+          "clockBeforeMs": {
+            "white": 35862,
+            "black": 41652
+          },
+          "clockAfterMs": {
+            "white": 31311,
+            "black": 41652
+          },
+          "scoreCp": -588,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 2667716,
+          "engineTimeMs": 4544,
+          "actualSearchResponseMs": 4545.44
+        },
+        {
+          "ply": 104,
+          "side": "black",
+          "engine": "study",
+          "move": "f7d7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 31311,
+            "black": 41652
+          },
+          "clockAfterMs": {
+            "white": 31311,
+            "black": 38651
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1388.9357079999754,
+          "depth": 10,
+          "nodes": 730606,
+          "scoreCp": 512,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1590,
+            "actualWaitMs": 1591
+          }
+        },
+        {
+          "ply": 105,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e5f6",
+          "actualWallMs": 1752,
+          "clockBeforeMs": {
+            "white": 31311,
+            "black": 38651
+          },
+          "clockAfterMs": {
+            "white": 29559,
+            "black": 38651
+          },
+          "scoreCp": -428,
+          "mateIn": null,
+          "depth": 13,
+          "nodes": 1262719,
+          "engineTimeMs": 1742,
+          "actualSearchResponseMs": 1742.78
+        },
+        {
+          "ply": 106,
+          "side": "black",
+          "engine": "study",
+          "move": "d5d4",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 29559,
+            "black": 38651
+          },
+          "clockAfterMs": {
+            "white": 29559,
+            "black": 35650
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1289.966296999948,
+          "depth": 9,
+          "nodes": 582345,
+          "scoreCp": 529,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1673,
+            "actualWaitMs": 1674.57
+          }
+        },
+        {
+          "ply": 107,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d1e2",
+          "actualWallMs": 5875,
+          "clockBeforeMs": {
+            "white": 29559,
+            "black": 35650
+          },
+          "clockAfterMs": {
+            "white": 23684,
+            "black": 35650
+          },
+          "scoreCp": -589,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 5457421,
+          "engineTimeMs": 5869,
+          "actualSearchResponseMs": 5869.52
+        },
+        {
+          "ply": 108,
+          "side": "black",
+          "engine": "study",
+          "move": "a3a2",
+          "actualWallMs": 3002,
+          "clockBeforeMs": {
+            "white": 23684,
+            "black": 35650
+          },
+          "clockAfterMs": {
+            "white": 23684,
+            "black": 32648
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1187.7703069999116,
+          "depth": 9,
+          "nodes": 625591,
+          "scoreCp": 427,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1772,
+            "actualWaitMs": 1774.07
+          }
+        },
+        {
+          "ply": 109,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f6a6",
+          "actualWallMs": 502,
+          "clockBeforeMs": {
+            "white": 23684,
+            "black": 32648
+          },
+          "clockAfterMs": {
+            "white": 23182,
+            "black": 32648
+          },
+          "scoreCp": -589,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 497176,
+          "engineTimeMs": 496,
+          "actualSearchResponseMs": 495.79
+        },
+        {
+          "ply": 110,
+          "side": "black",
+          "engine": "study",
+          "move": "h6h5",
+          "actualWallMs": 3003,
+          "clockBeforeMs": {
+            "white": 23182,
+            "black": 32648
+          },
+          "clockAfterMs": {
+            "white": 23182,
+            "black": 29645
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 1089.3475179999368,
+          "depth": 8,
+          "nodes": 446236,
+          "scoreCp": 388,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1869,
+            "actualWaitMs": 1872.65
+          }
+        },
+        {
+          "ply": 111,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a6a2",
+          "actualWallMs": 694,
+          "clockBeforeMs": {
+            "white": 23182,
+            "black": 29645
+          },
+          "clockAfterMs": {
+            "white": 22488,
+            "black": 29645
+          },
+          "scoreCp": -121,
+          "mateIn": null,
+          "depth": 14,
+          "nodes": 546833,
+          "engineTimeMs": 687,
+          "actualSearchResponseMs": 687.8
+        },
+        {
+          "ply": 112,
+          "side": "black",
+          "engine": "study",
+          "move": "h5h4",
+          "actualWallMs": 3002,
+          "clockBeforeMs": {
+            "white": 22488,
+            "black": 29645
+          },
+          "clockAfterMs": {
+            "white": 22488,
+            "black": 26643
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 987.5528369999956,
+          "depth": 7,
+          "nodes": 155278,
+          "scoreCp": 390,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 1978,
+            "actualWaitMs": 1979.63
+          }
+        },
+        {
+          "ply": 113,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a2b1",
+          "actualWallMs": 1592,
+          "clockBeforeMs": {
+            "white": 22488,
+            "black": 26643
+          },
+          "clockAfterMs": {
+            "white": 20896,
+            "black": 26643
+          },
+          "scoreCp": -40,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1370301,
+          "engineTimeMs": 1577,
+          "actualSearchResponseMs": 1578.72
+        },
+        {
+          "ply": 114,
+          "side": "black",
+          "engine": "study",
+          "move": "h7g7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 20896,
+            "black": 26643
+          },
+          "clockAfterMs": {
+            "white": 20896,
+            "black": 23642
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 887.5230589999119,
+          "depth": 9,
+          "nodes": 507437,
+          "scoreCp": 368,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2051,
+            "actualWaitMs": 2052.1
+          }
+        },
+        {
+          "ply": 115,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1e4",
+          "actualWallMs": 834,
+          "clockBeforeMs": {
+            "white": 20896,
+            "black": 23642
+          },
+          "clockAfterMs": {
+            "white": 20062,
+            "black": 23642
+          },
+          "scoreCp": -35,
+          "mateIn": null,
+          "depth": 14,
+          "nodes": 712446,
+          "engineTimeMs": 825,
+          "actualSearchResponseMs": 825.65
+        },
+        {
+          "ply": 116,
+          "side": "black",
+          "engine": "study",
+          "move": "d7b5",
+          "actualWallMs": 3003,
+          "clockBeforeMs": {
+            "white": 20062,
+            "black": 23642
+          },
+          "clockAfterMs": {
+            "white": 20062,
+            "black": 20639
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 790.4825879998971,
+          "depth": 6,
+          "nodes": 130652,
+          "scoreCp": 380,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2158,
+            "actualWaitMs": 2161.21
+          }
+        },
+        {
+          "ply": 117,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2e1",
+          "actualWallMs": 505,
+          "clockBeforeMs": {
+            "white": 20062,
+            "black": 20639
+          },
+          "clockAfterMs": {
+            "white": 19557,
+            "black": 20639
+          },
+          "scoreCp": -28,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 450401,
+          "engineTimeMs": 496,
+          "actualSearchResponseMs": 496.16
+        },
+        {
+          "ply": 118,
+          "side": "black",
+          "engine": "study",
+          "move": "b5b4",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 19557,
+            "black": 20639
+          },
+          "clockAfterMs": {
+            "white": 19557,
+            "black": 17638
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 687.4793719999725,
+          "depth": 8,
+          "nodes": 354955,
+          "scoreCp": 386,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2270,
+            "actualWaitMs": 2270.77
+          }
+        },
+        {
+          "ply": 119,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e1f1",
+          "actualWallMs": 474,
+          "clockBeforeMs": {
+            "white": 19557,
+            "black": 17638
+          },
+          "clockAfterMs": {
+            "white": 19083,
+            "black": 17638
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 37,
+          "nodes": 412275,
+          "engineTimeMs": 467,
+          "actualSearchResponseMs": 467.59
+        },
+        {
+          "ply": 120,
+          "side": "black",
+          "engine": "study",
+          "move": "b4d6",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 19083,
+            "black": 17638
+          },
+          "clockAfterMs": {
+            "white": 19083,
+            "black": 14637
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 587.9300999999978,
+          "depth": 7,
+          "nodes": 201760,
+          "scoreCp": 384,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2376,
+            "actualWaitMs": 2376.66
+          }
+        },
+        {
+          "ply": 121,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e4f5",
+          "actualWallMs": 614,
+          "clockBeforeMs": {
+            "white": 19083,
+            "black": 14637
+          },
+          "clockAfterMs": {
+            "white": 18469,
+            "black": 14637
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 513089,
+          "engineTimeMs": 606,
+          "actualSearchResponseMs": 605.48
+        },
+        {
+          "ply": 122,
+          "side": "black",
+          "engine": "study",
+          "move": "d6d8",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 18469,
+            "black": 14637
+          },
+          "clockAfterMs": {
+            "white": 18469,
+            "black": 11636
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 490.07841000007465,
+          "depth": 8,
+          "nodes": 279132,
+          "scoreCp": 384,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2420,
+            "actualWaitMs": 2421.48
+          }
+        },
+        {
+          "ply": 123,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f5e5",
+          "actualWallMs": 2123,
+          "clockBeforeMs": {
+            "white": 18469,
+            "black": 11636
+          },
+          "clockAfterMs": {
+            "white": 16346,
+            "black": 11636
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 26,
+          "nodes": 1851734,
+          "engineTimeMs": 2115,
+          "actualSearchResponseMs": 2115.17
+        },
+        {
+          "ply": 124,
+          "side": "black",
+          "engine": "study",
+          "move": "d8f6",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 16346,
+            "black": 11636
+          },
+          "clockAfterMs": {
+            "white": 16346,
+            "black": 8635
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 387.6231479999842,
+          "depth": 8,
+          "nodes": 233431,
+          "scoreCp": 260,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2512,
+            "actualWaitMs": 2512.58
+          }
+        },
+        {
+          "ply": 125,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e5c7",
+          "actualWallMs": 735,
+          "clockBeforeMs": {
+            "white": 16346,
+            "black": 8635
+          },
+          "clockAfterMs": {
+            "white": 15611,
+            "black": 8635
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 25,
+          "nodes": 788960,
+          "engineTimeMs": 726,
+          "actualSearchResponseMs": 726.5
+        },
+        {
+          "ply": 126,
+          "side": "black",
+          "engine": "study",
+          "move": "g7h6",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 15611,
+            "black": 8635
+          },
+          "clockAfterMs": {
+            "white": 15611,
+            "black": 5634
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 287.54266899998765,
+          "depth": 8,
+          "nodes": 153067,
+          "scoreCp": 390,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2670,
+            "actualWaitMs": 2670.3
+          }
+        },
+        {
+          "ply": 127,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c7c8",
+          "actualWallMs": 542,
+          "clockBeforeMs": {
+            "white": 15611,
+            "black": 5634
+          },
+          "clockAfterMs": {
+            "white": 15069,
+            "black": 5634
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 515410,
+          "engineTimeMs": 534,
+          "actualSearchResponseMs": 534.11
+        },
+        {
+          "ply": 128,
+          "side": "black",
+          "engine": "study",
+          "move": "f6d6",
+          "actualWallMs": 2636,
+          "clockBeforeMs": {
+            "white": 15069,
+            "black": 5634
+          },
+          "clockAfterMs": {
+            "white": 15069,
+            "black": 2998
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 189.19103200000245,
+          "depth": 7,
+          "nodes": 112165,
+          "scoreCp": 390,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 2410,
+            "actualWaitMs": 2411
+          }
+        },
+        {
+          "ply": 129,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1e1",
+          "actualWallMs": 489,
+          "clockBeforeMs": {
+            "white": 15069,
+            "black": 2998
+          },
+          "clockAfterMs": {
+            "white": 14580,
+            "black": 2998
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 564759,
+          "engineTimeMs": 480,
+          "actualSearchResponseMs": 480.55
+        },
+        {
+          "ply": 130,
+          "side": "black",
+          "engine": "study",
+          "move": "d6b4",
+          "actualWallMs": 128,
+          "clockBeforeMs": {
+            "white": 14580,
+            "black": 2998
+          },
+          "clockAfterMs": {
+            "white": 14580,
+            "black": 2870
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 99.40622200001962,
+          "depth": 5,
+          "nodes": 37444,
+          "scoreCp": 410,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 131,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e1f1",
+          "actualWallMs": 356,
+          "clockBeforeMs": {
+            "white": 14580,
+            "black": 2870
+          },
+          "clockAfterMs": {
+            "white": 14224,
+            "black": 2870
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 27,
+          "nodes": 351252,
+          "engineTimeMs": 347,
+          "actualSearchResponseMs": 347.21
+        },
+        {
+          "ply": 132,
+          "side": "black",
+          "engine": "study",
+          "move": "b4b5",
+          "actualWallMs": 133,
+          "clockBeforeMs": {
+            "white": 14224,
+            "black": 2870
+          },
+          "clockAfterMs": {
+            "white": 14224,
+            "black": 2737
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 98.27760099992156,
+          "depth": 4,
+          "nodes": 10285,
+          "scoreCp": 410,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 133,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c1e2",
+          "actualWallMs": 428,
+          "clockBeforeMs": {
+            "white": 14224,
+            "black": 2737
+          },
+          "clockAfterMs": {
+            "white": 13796,
+            "black": 2737
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 28,
+          "nodes": 464099,
+          "engineTimeMs": 422,
+          "actualSearchResponseMs": 422.43
+        },
+        {
+          "ply": 134,
+          "side": "black",
+          "engine": "study",
+          "move": "d4d3",
+          "actualWallMs": 122,
+          "clockBeforeMs": {
+            "white": 13796,
+            "black": 2737
+          },
+          "clockAfterMs": {
+            "white": 13796,
+            "black": 2615
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 91.55965700000525,
+          "depth": 5,
+          "nodes": 18649,
+          "scoreCp": 410,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 135,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1g2",
+          "actualWallMs": 921,
+          "clockBeforeMs": {
+            "white": 13796,
+            "black": 2615
+          },
+          "clockAfterMs": {
+            "white": 12875,
+            "black": 2615
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 1107113,
+          "engineTimeMs": 914,
+          "actualSearchResponseMs": 915.07
+        },
+        {
+          "ply": 136,
+          "side": "black",
+          "engine": "study",
+          "move": "d3e2",
+          "actualWallMs": 118,
+          "clockBeforeMs": {
+            "white": 12875,
+            "black": 2615
+          },
+          "clockAfterMs": {
+            "white": 12875,
+            "black": 2497
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 87.42054700001609,
+          "depth": 7,
+          "nodes": 45387,
+          "scoreCp": 800,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 137,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c8e6",
+          "actualWallMs": 2182,
+          "clockBeforeMs": {
+            "white": 12875,
+            "black": 2497
+          },
+          "clockAfterMs": {
+            "white": 10693,
+            "black": 2497
+          },
+          "scoreCp": -620,
+          "mateIn": null,
+          "depth": 33,
+          "nodes": 3162458,
+          "engineTimeMs": 2173,
+          "actualSearchResponseMs": 2174.63
+        },
+        {
+          "ply": 138,
+          "side": "black",
+          "engine": "study",
+          "move": "h6g7",
+          "actualWallMs": 129,
+          "clockBeforeMs": {
+            "white": 10693,
+            "black": 2497
+          },
+          "clockAfterMs": {
+            "white": 10693,
+            "black": 2368
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 83.2241980000399,
+          "depth": 9,
+          "nodes": 56812,
+          "scoreCp": 802,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 139,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e6e4",
+          "actualWallMs": 351,
+          "clockBeforeMs": {
+            "white": 10693,
+            "black": 2368
+          },
+          "clockAfterMs": {
+            "white": 10342,
+            "black": 2368
+          },
+          "scoreCp": -975,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 395789,
+          "engineTimeMs": 344,
+          "actualSearchResponseMs": 344.13
+        },
+        {
+          "ply": 140,
+          "side": "black",
+          "engine": "study",
+          "move": "e2e1q",
+          "actualWallMs": 108,
+          "clockBeforeMs": {
+            "white": 10342,
+            "black": 2368
+          },
+          "clockAfterMs": {
+            "white": 10342,
+            "black": 2260
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 79.35882900003344,
+          "depth": 5,
+          "nodes": 25618,
+          "scoreCp": 1544,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 141,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e4d4",
+          "actualWallMs": 697,
+          "clockBeforeMs": {
+            "white": 10342,
+            "black": 2260
+          },
+          "clockAfterMs": {
+            "white": 9645,
+            "black": 2260
+          },
+          "scoreCp": null,
+          "mateIn": -5,
+          "depth": 104,
+          "nodes": 1209002,
+          "engineTimeMs": 692,
+          "actualSearchResponseMs": 692.02
+        },
+        {
+          "ply": 142,
+          "side": "black",
+          "engine": "study",
+          "move": "g7f7",
+          "actualWallMs": 66,
+          "clockBeforeMs": {
+            "white": 9645,
+            "black": 2260
+          },
+          "clockAfterMs": {
+            "white": 9645,
+            "black": 2194
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 31.44268999993801,
+          "depth": 6,
+          "nodes": 22265,
+          "scoreCp": null,
+          "mateIn": 5,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 143,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d4a7",
+          "actualWallMs": 145,
+          "clockBeforeMs": {
+            "white": 9645,
+            "black": 2194
+          },
+          "clockAfterMs": {
+            "white": 9500,
+            "black": 2194
+          },
+          "scoreCp": null,
+          "mateIn": -4,
+          "depth": 245,
+          "nodes": 499995,
+          "engineTimeMs": 140,
+          "actualSearchResponseMs": 139.95
+        },
+        {
+          "ply": 144,
+          "side": "black",
+          "engine": "study",
+          "move": "f7g6",
+          "actualWallMs": 42,
+          "clockBeforeMs": {
+            "white": 9500,
+            "black": 2194
+          },
+          "clockAfterMs": {
+            "white": 9500,
+            "black": 2152
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 13.36651000007987,
+          "depth": 5,
+          "nodes": 8490,
+          "scoreCp": null,
+          "mateIn": 4,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 145,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a7g7",
+          "actualWallMs": 42,
+          "clockBeforeMs": {
+            "white": 9500,
+            "black": 2152
+          },
+          "clockAfterMs": {
+            "white": 9458,
+            "black": 2152
+          },
+          "scoreCp": null,
+          "mateIn": -3,
+          "depth": 245,
+          "nodes": 127062,
+          "engineTimeMs": 37,
+          "actualSearchResponseMs": 37.19
+        },
+        {
+          "ply": 146,
+          "side": "black",
+          "engine": "study",
+          "move": "g6g7",
+          "actualWallMs": 34,
+          "clockBeforeMs": {
+            "white": 9458,
+            "black": 2152
+          },
+          "clockAfterMs": {
+            "white": 9458,
+            "black": 2118
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 4.382609999971464,
+          "depth": 4,
+          "nodes": 1608,
+          "scoreCp": null,
+          "mateIn": 3,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 147,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g2h3",
+          "actualWallMs": 14,
+          "clockBeforeMs": {
+            "white": 9458,
+            "black": 2118
+          },
+          "clockAfterMs": {
+            "white": 9444,
+            "black": 2118
+          },
+          "scoreCp": null,
+          "mateIn": -1,
+          "depth": 245,
+          "nodes": 12745,
+          "engineTimeMs": 7,
+          "actualSearchResponseMs": 9.23
+        },
+        {
+          "ply": 148,
+          "side": "black",
+          "engine": "study",
+          "move": "e1g3",
+          "actualWallMs": 34,
+          "clockBeforeMs": {
+            "white": 9444,
+            "black": 2118
+          },
+          "clockAfterMs": {
+            "white": 9444,
+            "black": 2084
+          },
+          "style": "balanced",
+          "actualSearchResponseMs": 0.49403900001198053,
+          "depth": 1,
+          "nodes": 101,
+          "scoreCp": null,
+          "mateIn": 1,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        }
+      ],
+      "finalClocksMs": {
+        "white": 9444,
+        "black": 2084
+      },
+      "wallTimeMs": 598132
+    }
+  ],
+  "matchId": "4fc41e16-b39a-4701-9be9-772c151a1b0f"
+}
