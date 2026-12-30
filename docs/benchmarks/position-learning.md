@@ -87,5 +87,4 @@ a separate state file, for example:
 
     ENGINE_BIN=build/sirco-position-candidate STATE_FILE=data/position-candidate-state.json npm start
 
-The separate real-clock reference calibration is reported only after
-its completed games are validated.
+See [the completed real-clock reference calibration](position-calibration.md).

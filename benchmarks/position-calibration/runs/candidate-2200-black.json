@@ -1,0 +1,2321 @@
+{
+  "engine": "Sirco Cheap Steak 0.3.3 position-evaluation candidate (local disclosed AI service)",
+  "stockfish": {
+    "minimum": 1320,
+    "maximum": 3190,
+    "id": "Stockfish dev-20261226-2ff5946d"
+  },
+  "referenceTarget": 2200,
+  "botId": "cheap-steak",
+  "style": "balanced",
+  "timeControl": {
+    "baseMs": 300000,
+    "incrementMs": 0,
+    "clockMode": "real service clocks, no acceleration",
+    "studyDepthCap": null,
+    "paceMode": "3s",
+    "presentationPacing": {
+      "id": "3s",
+      "minimumTurnMs": 3000,
+      "label": "3-second AI presentation target",
+      "clockReserveMs": 3000,
+      "disclosed": true
+    }
+  },
+  "games": [
+    {
+      "game": 1,
+      "studyColor": "black",
+      "result": "1-0",
+      "termination": "checkmate",
+      "plies": 83,
+      "moves": [
+        "e2e4",
+        "e7e6",
+        "b1c3",
+        "b8c6",
+        "d2d4",
+        "f8b4",
+        "a2a3",
+        "b4c3",
+        "b2c3",
+        "g8f6",
+        "f2f3",
+        "e8g8",
+        "f1b5",
+        "a7a6",
+        "b5e2",
+        "d7d6",
+        "d1d2",
+        "e6e5",
+        "e2d3",
+        "e5d4",
+        "c1b2",
+        "d4c3",
+        "b2c3",
+        "c6e5",
+        "f3f4",
+        "e5d3",
+        "c2d3",
+        "c8g4",
+        "h2h3",
+        "g4d7",
+        "g1f3",
+        "b7b6",
+        "e1g1",
+        "d8e7",
+        "f4f5",
+        "f6h5",
+        "f3h2",
+        "d6d5",
+        "e4e5",
+        "h5g3",
+        "f5f6",
+        "e7c5",
+        "f1f2",
+        "g3e2",
+        "d2e2",
+        "c5c3",
+        "a1f1",
+        "g7g6",
+        "e2e3",
+        "g8h8",
+        "h2f3",
+        "f8g8",
+        "f3g5",
+        "a8f8",
+        "f2f4",
+        "d7b5",
+        "f1c1",
+        "c3a3",
+        "c1c7",
+        "h7h5",
+        "c7f7",
+        "f8f7",
+        "g5f7",
+        "h8h7",
+        "f4f2",
+        "a3f8",
+        "e5e6",
+        "d5d4",
+        "f7g5",
+        "h7h8",
+        "e3f4",
+        "b5d3",
+        "e6e7",
+        "d3f5",
+        "e7f8b",
+        "g8f8",
+        "f4c7",
+        "f5d7",
+        "c7d7",
+        "f8f7",
+        "d7f7",
+        "d4d3",
+        "f7e8"
+      ],
+      "moveData": [
+        {
+          "ply": 1,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2e4",
+          "actualWallMs": 11344,
+          "clockBeforeMs": {
+            "white": 300000,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 288656,
+            "black": 300000
+          },
+          "scoreCp": 32,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 1138230,
+          "engineTimeMs": 11139,
+          "actualSearchResponseMs": 11143.11
+        },
+        {
+          "ply": 2,
+          "side": "black",
+          "engine": "study",
+          "move": "e7e6",
+          "actualWallMs": 10164,
+          "clockBeforeMs": {
+            "white": 288656,
+            "black": 300000
+          },
+          "clockAfterMs": {
+            "white": 288656,
+            "black": 289836
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 70,
+          "clockSentMs": 299805,
+          "actualSearchResponseMs": 10004.725265000001,
+          "depth": 8,
+          "nodes": 443390,
+          "scoreCp": -20,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 3,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b1c3",
+          "actualWallMs": 6173,
+          "clockBeforeMs": {
+            "white": 288656,
+            "black": 289836
+          },
+          "clockAfterMs": {
+            "white": 282483,
+            "black": 289836
+          },
+          "scoreCp": 24,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 899814,
+          "engineTimeMs": 6158,
+          "actualSearchResponseMs": 6161.45
+        },
+        {
+          "ply": 4,
+          "side": "black",
+          "engine": "study",
+          "move": "b8c6",
+          "actualWallMs": 9965,
+          "clockBeforeMs": {
+            "white": 282483,
+            "black": 289836
+          },
+          "clockAfterMs": {
+            "white": 282483,
+            "black": 279871
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 270,
+          "clockSentMs": 289490,
+          "actualSearchResponseMs": 9654.326459999997,
+          "depth": 8,
+          "nodes": 695281,
+          "scoreCp": -16,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 5,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2d4",
+          "actualWallMs": 4548,
+          "clockBeforeMs": {
+            "white": 282483,
+            "black": 279871
+          },
+          "clockAfterMs": {
+            "white": 277935,
+            "black": 279871
+          },
+          "scoreCp": 71,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 833532,
+          "engineTimeMs": 4513,
+          "actualSearchResponseMs": 4521.29
+        },
+        {
+          "ply": 6,
+          "side": "black",
+          "engine": "study",
+          "move": "f8b4",
+          "actualWallMs": 9420,
+          "clockBeforeMs": {
+            "white": 277935,
+            "black": 279871
+          },
+          "clockAfterMs": {
+            "white": 277935,
+            "black": 270451
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 73,
+          "clockSentMs": 279742,
+          "actualSearchResponseMs": 9325.930700999997,
+          "depth": 8,
+          "nodes": 1136968,
+          "scoreCp": -39,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 7,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a2a3",
+          "actualWallMs": 18618,
+          "clockBeforeMs": {
+            "white": 277935,
+            "black": 270451
+          },
+          "clockAfterMs": {
+            "white": 259317,
+            "black": 270451
+          },
+          "scoreCp": 86,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 2760353,
+          "engineTimeMs": 18582,
+          "actualSearchResponseMs": 18582.97
+        },
+        {
+          "ply": 8,
+          "side": "black",
+          "engine": "study",
+          "move": "b4c3",
+          "actualWallMs": 9245,
+          "clockBeforeMs": {
+            "white": 259317,
+            "black": 270451
+          },
+          "clockAfterMs": {
+            "white": 259317,
+            "black": 261206
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 219,
+          "clockSentMs": 270178,
+          "actualSearchResponseMs": 9007.815451999995,
+          "depth": 9,
+          "nodes": 971166,
+          "scoreCp": -46,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 9,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b2c3",
+          "actualWallMs": 6103,
+          "clockBeforeMs": {
+            "white": 259317,
+            "black": 261206
+          },
+          "clockAfterMs": {
+            "white": 253214,
+            "black": 261206
+          },
+          "scoreCp": 81,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1184103,
+          "engineTimeMs": 6076,
+          "actualSearchResponseMs": 6080.35
+        },
+        {
+          "ply": 10,
+          "side": "black",
+          "engine": "study",
+          "move": "g8f6",
+          "actualWallMs": 8775,
+          "clockBeforeMs": {
+            "white": 253214,
+            "black": 261206
+          },
+          "clockAfterMs": {
+            "white": 253214,
+            "black": 252431
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 44,
+          "clockSentMs": 261103,
+          "actualSearchResponseMs": 8706.117211999997,
+          "depth": 8,
+          "nodes": 775738,
+          "scoreCp": -46,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 11,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f2f3",
+          "actualWallMs": 4222,
+          "clockBeforeMs": {
+            "white": 253214,
+            "black": 252431
+          },
+          "clockAfterMs": {
+            "white": 248992,
+            "black": 252431
+          },
+          "scoreCp": 40,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1265837,
+          "engineTimeMs": 4205,
+          "actualSearchResponseMs": 4210.15
+        },
+        {
+          "ply": 12,
+          "side": "black",
+          "engine": "study",
+          "move": "e8g8",
+          "actualWallMs": 8461,
+          "clockBeforeMs": {
+            "white": 248992,
+            "black": 252431
+          },
+          "clockAfterMs": {
+            "white": 248992,
+            "black": 243970
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 38,
+          "clockSentMs": 252351,
+          "actualSearchResponseMs": 8415.710731999992,
+          "depth": 8,
+          "nodes": 1312613,
+          "scoreCp": -2,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 13,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1b5",
+          "actualWallMs": 28855,
+          "clockBeforeMs": {
+            "white": 248992,
+            "black": 243970
+          },
+          "clockAfterMs": {
+            "white": 220137,
+            "black": 243970
+          },
+          "scoreCp": 27,
+          "mateIn": null,
+          "depth": 24,
+          "nodes": 7389834,
+          "engineTimeMs": 28824,
+          "actualSearchResponseMs": 28824.04
+        },
+        {
+          "ply": 14,
+          "side": "black",
+          "engine": "study",
+          "move": "a7a6",
+          "actualWallMs": 8359,
+          "clockBeforeMs": {
+            "white": 220137,
+            "black": 243970
+          },
+          "clockAfterMs": {
+            "white": 220137,
+            "black": 235611
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 188,
+          "clockSentMs": 243700,
+          "actualSearchResponseMs": 8124.41857400001,
+          "depth": 8,
+          "nodes": 742294,
+          "scoreCp": 10,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 15,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b5e2",
+          "actualWallMs": 4624,
+          "clockBeforeMs": {
+            "white": 220137,
+            "black": 235611
+          },
+          "clockAfterMs": {
+            "white": 215513,
+            "black": 235611
+          },
+          "scoreCp": 2,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 720814,
+          "engineTimeMs": 4614,
+          "actualSearchResponseMs": 4614.22
+        },
+        {
+          "ply": 16,
+          "side": "black",
+          "engine": "study",
+          "move": "d7d6",
+          "actualWallMs": 8034,
+          "clockBeforeMs": {
+            "white": 215513,
+            "black": 235611
+          },
+          "clockAfterMs": {
+            "white": 215513,
+            "black": 227577
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 172,
+          "clockSentMs": 235395,
+          "actualSearchResponseMs": 7853.721007000015,
+          "depth": 8,
+          "nodes": 467431,
+          "scoreCp": 39,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 17,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d1d2",
+          "actualWallMs": 4440,
+          "clockBeforeMs": {
+            "white": 215513,
+            "black": 227577
+          },
+          "clockAfterMs": {
+            "white": 211073,
+            "black": 227577
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 13,
+          "nodes": 395155,
+          "engineTimeMs": 4435,
+          "actualSearchResponseMs": 4434.82
+        },
+        {
+          "ply": 18,
+          "side": "black",
+          "engine": "study",
+          "move": "e6e5",
+          "actualWallMs": 7896,
+          "clockBeforeMs": {
+            "white": 211073,
+            "black": 227577
+          },
+          "clockAfterMs": {
+            "white": 211073,
+            "black": 219681
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 279,
+          "clockSentMs": 227238,
+          "actualSearchResponseMs": 7591.898059999978,
+          "depth": 8,
+          "nodes": 558058,
+          "scoreCp": 99,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 19,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2d3",
+          "actualWallMs": 17171,
+          "clockBeforeMs": {
+            "white": 211073,
+            "black": 219681
+          },
+          "clockAfterMs": {
+            "white": 193902,
+            "black": 219681
+          },
+          "scoreCp": -33,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1915391,
+          "engineTimeMs": 17147,
+          "actualSearchResponseMs": 17149.23
+        },
+        {
+          "ply": 20,
+          "side": "black",
+          "engine": "study",
+          "move": "e5d4",
+          "actualWallMs": 7752,
+          "clockBeforeMs": {
+            "white": 193902,
+            "black": 219681
+          },
+          "clockAfterMs": {
+            "white": 193902,
+            "black": 211929
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 346,
+          "clockSentMs": 219204,
+          "actualSearchResponseMs": 7310.161369000009,
+          "depth": 8,
+          "nodes": 923210,
+          "scoreCp": 136,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 21,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c1b2",
+          "actualWallMs": 3367,
+          "clockBeforeMs": {
+            "white": 193902,
+            "black": 211929
+          },
+          "clockAfterMs": {
+            "white": 190535,
+            "black": 211929
+          },
+          "scoreCp": -40,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 543774,
+          "engineTimeMs": 3228,
+          "actualSearchResponseMs": 3227.9
+        },
+        {
+          "ply": 22,
+          "side": "black",
+          "engine": "study",
+          "move": "d4c3",
+          "actualWallMs": 7479,
+          "clockBeforeMs": {
+            "white": 190535,
+            "black": 211929
+          },
+          "clockAfterMs": {
+            "white": 190535,
+            "black": 204450
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 382,
+          "clockSentMs": 211482,
+          "actualSearchResponseMs": 7063.670948000014,
+          "depth": 8,
+          "nodes": 612952,
+          "scoreCp": 157,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 23,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "b2c3",
+          "actualWallMs": 3375,
+          "clockBeforeMs": {
+            "white": 190535,
+            "black": 204450
+          },
+          "clockAfterMs": {
+            "white": 187160,
+            "black": 204450
+          },
+          "scoreCp": -65,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 621848,
+          "engineTimeMs": 3337,
+          "actualSearchResponseMs": 3347.82
+        },
+        {
+          "ply": 24,
+          "side": "black",
+          "engine": "study",
+          "move": "c6e5",
+          "actualWallMs": 6987,
+          "clockBeforeMs": {
+            "white": 187160,
+            "black": 204450
+          },
+          "clockAfterMs": {
+            "white": 187160,
+            "black": 197463
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 120,
+          "clockSentMs": 204243,
+          "actualSearchResponseMs": 6812.858114000002,
+          "depth": 7,
+          "nodes": 407402,
+          "scoreCp": 137,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 25,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3f4",
+          "actualWallMs": 4681,
+          "clockBeforeMs": {
+            "white": 187160,
+            "black": 197463
+          },
+          "clockAfterMs": {
+            "white": 182479,
+            "black": 197463
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 14,
+          "nodes": 753851,
+          "engineTimeMs": 4589,
+          "actualSearchResponseMs": 4618.52
+        },
+        {
+          "ply": 26,
+          "side": "black",
+          "engine": "study",
+          "move": "e5d3",
+          "actualWallMs": 6689,
+          "clockBeforeMs": {
+            "white": 182479,
+            "black": 197463
+          },
+          "clockAfterMs": {
+            "white": 182479,
+            "black": 190774
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 58,
+          "clockSentMs": 197329,
+          "actualSearchResponseMs": 6590.672251999989,
+          "depth": 8,
+          "nodes": 535357,
+          "scoreCp": 179,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 27,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c2d3",
+          "actualWallMs": 9092,
+          "clockBeforeMs": {
+            "white": 182479,
+            "black": 190774
+          },
+          "clockAfterMs": {
+            "white": 173387,
+            "black": 190774
+          },
+          "scoreCp": -216,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 2110682,
+          "engineTimeMs": 9086,
+          "actualSearchResponseMs": 9086.42
+        },
+        {
+          "ply": 28,
+          "side": "black",
+          "engine": "study",
+          "move": "c8g4",
+          "actualWallMs": 6498,
+          "clockBeforeMs": {
+            "white": 173387,
+            "black": 190774
+          },
+          "clockAfterMs": {
+            "white": 173387,
+            "black": 184276
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 112,
+          "clockSentMs": 190598,
+          "actualSearchResponseMs": 6358.17267499998,
+          "depth": 7,
+          "nodes": 234076,
+          "scoreCp": 179,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 29,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "h2h3",
+          "actualWallMs": 4497,
+          "clockBeforeMs": {
+            "white": 173387,
+            "black": 184276
+          },
+          "clockAfterMs": {
+            "white": 168890,
+            "black": 184276
+          },
+          "scoreCp": -51,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1026991,
+          "engineTimeMs": 4453,
+          "actualSearchResponseMs": 4456.03
+        },
+        {
+          "ply": 30,
+          "side": "black",
+          "engine": "study",
+          "move": "g4d7",
+          "actualWallMs": 6333,
+          "clockBeforeMs": {
+            "white": 168890,
+            "black": 184276
+          },
+          "clockAfterMs": {
+            "white": 168890,
+            "black": 177943
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 93,
+          "clockSentMs": 184107,
+          "actualSearchResponseMs": 6191.719005000021,
+          "depth": 9,
+          "nodes": 1395059,
+          "scoreCp": 109,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 31,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g1f3",
+          "actualWallMs": 8278,
+          "clockBeforeMs": {
+            "white": 168890,
+            "black": 177943
+          },
+          "clockAfterMs": {
+            "white": 160612,
+            "black": 177943
+          },
+          "scoreCp": -43,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1266516,
+          "engineTimeMs": 8241,
+          "actualSearchResponseMs": 8241.64
+        },
+        {
+          "ply": 32,
+          "side": "black",
+          "engine": "study",
+          "move": "b7b6",
+          "actualWallMs": 6052,
+          "clockBeforeMs": {
+            "white": 160612,
+            "black": 177943
+          },
+          "clockAfterMs": {
+            "white": 160612,
+            "black": 171891
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 99,
+          "clockSentMs": 177804,
+          "actualSearchResponseMs": 5947.584283999982,
+          "depth": 7,
+          "nodes": 503474,
+          "scoreCp": 125,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 33,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e1g1",
+          "actualWallMs": 6421,
+          "clockBeforeMs": {
+            "white": 160612,
+            "black": 171891
+          },
+          "clockAfterMs": {
+            "white": 154191,
+            "black": 171891
+          },
+          "scoreCp": -7,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 712271,
+          "engineTimeMs": 6410,
+          "actualSearchResponseMs": 6411.6
+        },
+        {
+          "ply": 34,
+          "side": "black",
+          "engine": "study",
+          "move": "d8e7",
+          "actualWallMs": 5792,
+          "clockBeforeMs": {
+            "white": 154191,
+            "black": 171891
+          },
+          "clockAfterMs": {
+            "white": 154191,
+            "black": 166099
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 43,
+          "clockSentMs": 171808,
+          "actualSearchResponseMs": 5744.016215000011,
+          "depth": 7,
+          "nodes": 612440,
+          "scoreCp": 106,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 35,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f4f5",
+          "actualWallMs": 13623,
+          "clockBeforeMs": {
+            "white": 154191,
+            "black": 166099
+          },
+          "clockAfterMs": {
+            "white": 140568,
+            "black": 166099
+          },
+          "scoreCp": 92,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 1614446,
+          "engineTimeMs": 13610,
+          "actualSearchResponseMs": 13615.69
+        },
+        {
+          "ply": 36,
+          "side": "black",
+          "engine": "study",
+          "move": "f6h5",
+          "actualWallMs": 5633,
+          "clockBeforeMs": {
+            "white": 140568,
+            "black": 166099
+          },
+          "clockAfterMs": {
+            "white": 140568,
+            "black": 160466
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 85,
+          "clockSentMs": 165969,
+          "actualSearchResponseMs": 5538.396586999996,
+          "depth": 8,
+          "nodes": 1525467,
+          "scoreCp": 93,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 37,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3h2",
+          "actualWallMs": 7757,
+          "clockBeforeMs": {
+            "white": 140568,
+            "black": 160466
+          },
+          "clockAfterMs": {
+            "white": 132811,
+            "black": 160466
+          },
+          "scoreCp": 187,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 633576,
+          "engineTimeMs": 7737,
+          "actualSearchResponseMs": 7740.12
+        },
+        {
+          "ply": 38,
+          "side": "black",
+          "engine": "study",
+          "move": "d6d5",
+          "actualWallMs": 5699,
+          "clockBeforeMs": {
+            "white": 132811,
+            "black": 160466
+          },
+          "clockAfterMs": {
+            "white": 132811,
+            "black": 154767
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 278,
+          "clockSentMs": 160075,
+          "actualSearchResponseMs": 5338.816369000007,
+          "depth": 7,
+          "nodes": 489214,
+          "scoreCp": 145,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 39,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e4e5",
+          "actualWallMs": 2425,
+          "clockBeforeMs": {
+            "white": 132811,
+            "black": 154767
+          },
+          "clockAfterMs": {
+            "white": 130386,
+            "black": 154767
+          },
+          "scoreCp": 146,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 370009,
+          "engineTimeMs": 2379,
+          "actualSearchResponseMs": 2379.95
+        },
+        {
+          "ply": 40,
+          "side": "black",
+          "engine": "study",
+          "move": "h5g3",
+          "actualWallMs": 5205,
+          "clockBeforeMs": {
+            "white": 130386,
+            "black": 154767
+          },
+          "clockAfterMs": {
+            "white": 130386,
+            "black": 149562
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 29,
+          "clockSentMs": 154693,
+          "actualSearchResponseMs": 5167.129262999981,
+          "depth": 8,
+          "nodes": 960090,
+          "scoreCp": 153,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 41,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f5f6",
+          "actualWallMs": 5808,
+          "clockBeforeMs": {
+            "white": 130386,
+            "black": 149562
+          },
+          "clockAfterMs": {
+            "white": 124578,
+            "black": 149562
+          },
+          "scoreCp": 152,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 1061165,
+          "engineTimeMs": 5774,
+          "actualSearchResponseMs": 5774.76
+        },
+        {
+          "ply": 42,
+          "side": "black",
+          "engine": "study",
+          "move": "e7c5",
+          "actualWallMs": 5095,
+          "clockBeforeMs": {
+            "white": 124578,
+            "black": 149562
+          },
+          "clockAfterMs": {
+            "white": 124578,
+            "black": 144467
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 99,
+          "clockSentMs": 149416,
+          "actualSearchResponseMs": 4983.896018000029,
+          "depth": 8,
+          "nodes": 513452,
+          "scoreCp": 168,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 43,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1f2",
+          "actualWallMs": 2796,
+          "clockBeforeMs": {
+            "white": 124578,
+            "black": 144467
+          },
+          "clockAfterMs": {
+            "white": 121782,
+            "black": 144467
+          },
+          "scoreCp": 143,
+          "mateIn": null,
+          "depth": 21,
+          "nodes": 718335,
+          "engineTimeMs": 2778,
+          "actualSearchResponseMs": 2779.35
+        },
+        {
+          "ply": 44,
+          "side": "black",
+          "engine": "study",
+          "move": "g3e2",
+          "actualWallMs": 4886,
+          "clockBeforeMs": {
+            "white": 121782,
+            "black": 144467
+          },
+          "clockAfterMs": {
+            "white": 121782,
+            "black": 139581
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 44,
+          "clockSentMs": 144362,
+          "actualSearchResponseMs": 4816.521157999989,
+          "depth": 8,
+          "nodes": 678775,
+          "scoreCp": 165,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 45,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d2e2",
+          "actualWallMs": 3167,
+          "clockBeforeMs": {
+            "white": 121782,
+            "black": 139581
+          },
+          "clockAfterMs": {
+            "white": 118615,
+            "black": 139581
+          },
+          "scoreCp": 159,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 1083487,
+          "engineTimeMs": 3140,
+          "actualSearchResponseMs": 3145.43
+        },
+        {
+          "ply": 46,
+          "side": "black",
+          "engine": "study",
+          "move": "c5c3",
+          "actualWallMs": 4805,
+          "clockBeforeMs": {
+            "white": 118615,
+            "black": 139581
+          },
+          "clockAfterMs": {
+            "white": 118615,
+            "black": 134776
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 129,
+          "clockSentMs": 139406,
+          "actualSearchResponseMs": 4657.484998999978,
+          "depth": 8,
+          "nodes": 500936,
+          "scoreCp": 169,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 47,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "a1f1",
+          "actualWallMs": 5537,
+          "clockBeforeMs": {
+            "white": 118615,
+            "black": 134776
+          },
+          "clockAfterMs": {
+            "white": 113078,
+            "black": 134776
+          },
+          "scoreCp": 159,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 1623021,
+          "engineTimeMs": 5516,
+          "actualSearchResponseMs": 5516.54
+        },
+        {
+          "ply": 48,
+          "side": "black",
+          "engine": "study",
+          "move": "g7g6",
+          "actualWallMs": 4562,
+          "clockBeforeMs": {
+            "white": 113078,
+            "black": 134776
+          },
+          "clockAfterMs": {
+            "white": 113078,
+            "black": 130214
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 57,
+          "clockSentMs": 134675,
+          "actualSearchResponseMs": 4493.446600000025,
+          "depth": 8,
+          "nodes": 547358,
+          "scoreCp": 230,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 49,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e2e3",
+          "actualWallMs": 2514,
+          "clockBeforeMs": {
+            "white": 113078,
+            "black": 130214
+          },
+          "clockAfterMs": {
+            "white": 110564,
+            "black": 130214
+          },
+          "scoreCp": 633,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 876770,
+          "engineTimeMs": 2501,
+          "actualSearchResponseMs": 2501.65
+        },
+        {
+          "ply": 50,
+          "side": "black",
+          "engine": "study",
+          "move": "g8h8",
+          "actualWallMs": 4477,
+          "clockBeforeMs": {
+            "white": 110564,
+            "black": 130214
+          },
+          "clockAfterMs": {
+            "white": 110564,
+            "black": 125737
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 131,
+          "clockSentMs": 130043,
+          "actualSearchResponseMs": 4340.694402000052,
+          "depth": 7,
+          "nodes": 309447,
+          "scoreCp": 187,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 51,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "h2f3",
+          "actualWallMs": 6279,
+          "clockBeforeMs": {
+            "white": 110564,
+            "black": 125737
+          },
+          "clockAfterMs": {
+            "white": 104285,
+            "black": 125737
+          },
+          "scoreCp": 633,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 564726,
+          "engineTimeMs": 6219,
+          "actualSearchResponseMs": 6226.97
+        },
+        {
+          "ply": 52,
+          "side": "black",
+          "engine": "study",
+          "move": "f8g8",
+          "actualWallMs": 4633,
+          "clockBeforeMs": {
+            "white": 104285,
+            "black": 125737
+          },
+          "clockAfterMs": {
+            "white": 104285,
+            "black": 121104
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 277,
+          "clockSentMs": 125300,
+          "actualSearchResponseMs": 4231.355316000001,
+          "depth": 6,
+          "nodes": 543600,
+          "scoreCp": 74,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 53,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f3g5",
+          "actualWallMs": 3503,
+          "clockBeforeMs": {
+            "white": 104285,
+            "black": 121104
+          },
+          "clockAfterMs": {
+            "white": 100782,
+            "black": 121104
+          },
+          "scoreCp": 717,
+          "mateIn": null,
+          "depth": 16,
+          "nodes": 474910,
+          "engineTimeMs": 3483,
+          "actualSearchResponseMs": 3484.89
+        },
+        {
+          "ply": 54,
+          "side": "black",
+          "engine": "study",
+          "move": "a8f8",
+          "actualWallMs": 4156,
+          "clockBeforeMs": {
+            "white": 100782,
+            "black": 121104
+          },
+          "clockAfterMs": {
+            "white": 100782,
+            "black": 116948
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 104,
+          "clockSentMs": 120949,
+          "actualSearchResponseMs": 4036.3588549999986,
+          "depth": 8,
+          "nodes": 340594,
+          "scoreCp": 103,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 55,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f2f4",
+          "actualWallMs": 3108,
+          "clockBeforeMs": {
+            "white": 100782,
+            "black": 116948
+          },
+          "clockAfterMs": {
+            "white": 97674,
+            "black": 116948
+          },
+          "scoreCp": 735,
+          "mateIn": null,
+          "depth": 17,
+          "nodes": 336769,
+          "engineTimeMs": 3080,
+          "actualSearchResponseMs": 3082.16
+        },
+        {
+          "ply": 56,
+          "side": "black",
+          "engine": "study",
+          "move": "d7b5",
+          "actualWallMs": 4020,
+          "clockBeforeMs": {
+            "white": 97674,
+            "black": 116948
+          },
+          "clockAfterMs": {
+            "white": 97674,
+            "black": 112928
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 67,
+          "clockSentMs": 116801,
+          "actualSearchResponseMs": 3909.0628539999598,
+          "depth": 7,
+          "nodes": 351765,
+          "scoreCp": 36,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 57,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f1c1",
+          "actualWallMs": 2559,
+          "clockBeforeMs": {
+            "white": 97674,
+            "black": 112928
+          },
+          "clockAfterMs": {
+            "white": 95115,
+            "black": 112928
+          },
+          "scoreCp": 810,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 330337,
+          "engineTimeMs": 2506,
+          "actualSearchResponseMs": 2510.68
+        },
+        {
+          "ply": 58,
+          "side": "black",
+          "engine": "study",
+          "move": "c3a3",
+          "actualWallMs": 3900,
+          "clockBeforeMs": {
+            "white": 95115,
+            "black": 112928
+          },
+          "clockAfterMs": {
+            "white": 95115,
+            "black": 109028
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 62,
+          "clockSentMs": 112806,
+          "actualSearchResponseMs": 3813.3193999999785,
+          "depth": 7,
+          "nodes": 134324,
+          "scoreCp": -79,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 59,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c1c7",
+          "actualWallMs": 7886,
+          "clockBeforeMs": {
+            "white": 95115,
+            "black": 109028
+          },
+          "clockAfterMs": {
+            "white": 87229,
+            "black": 109028
+          },
+          "scoreCp": 1222,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1565916,
+          "engineTimeMs": 7851,
+          "actualSearchResponseMs": 7860.02
+        },
+        {
+          "ply": 60,
+          "side": "black",
+          "engine": "study",
+          "move": "h7h5",
+          "actualWallMs": 3725,
+          "clockBeforeMs": {
+            "white": 87229,
+            "black": 109028
+          },
+          "clockAfterMs": {
+            "white": 87229,
+            "black": 105303
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 60,
+          "clockSentMs": 108902,
+          "actualSearchResponseMs": 3633.0495100000408,
+          "depth": 7,
+          "nodes": 280603,
+          "scoreCp": -355,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 61,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c7f7",
+          "actualWallMs": 3600,
+          "clockBeforeMs": {
+            "white": 87229,
+            "black": 105303
+          },
+          "clockAfterMs": {
+            "white": 83629,
+            "black": 105303
+          },
+          "scoreCp": 0,
+          "mateIn": null,
+          "depth": 22,
+          "nodes": 733056,
+          "engineTimeMs": 3586,
+          "actualSearchResponseMs": 3586.48
+        },
+        {
+          "ply": 62,
+          "side": "black",
+          "engine": "study",
+          "move": "f8f7",
+          "actualWallMs": 3655,
+          "clockBeforeMs": {
+            "white": 83629,
+            "black": 105303
+          },
+          "clockAfterMs": {
+            "white": 83629,
+            "black": 101648
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 112,
+          "clockSentMs": 105146,
+          "actualSearchResponseMs": 3532.636796000006,
+          "depth": 9,
+          "nodes": 308594,
+          "scoreCp": -271,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 63,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "g5f7",
+          "actualWallMs": 4081,
+          "clockBeforeMs": {
+            "white": 83629,
+            "black": 101648
+          },
+          "clockAfterMs": {
+            "white": 79548,
+            "black": 101648
+          },
+          "scoreCp": 1086,
+          "mateIn": null,
+          "depth": 19,
+          "nodes": 1305270,
+          "engineTimeMs": 4048,
+          "actualSearchResponseMs": 4048.94
+        },
+        {
+          "ply": 64,
+          "side": "black",
+          "engine": "study",
+          "move": "h8h7",
+          "actualWallMs": 3007,
+          "clockBeforeMs": {
+            "white": 79548,
+            "black": 101648
+          },
+          "clockAfterMs": {
+            "white": 79548,
+            "black": 98641
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 71,
+          "clockSentMs": 101402,
+          "actualSearchResponseMs": 0.3423659999971278,
+          "depth": null,
+          "nodes": null,
+          "scoreCp": null,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 2787,
+            "actualWaitMs": 2793.62
+          }
+        },
+        {
+          "ply": 65,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f4f2",
+          "actualWallMs": 15490,
+          "clockBeforeMs": {
+            "white": 79548,
+            "black": 98641
+          },
+          "clockAfterMs": {
+            "white": 64058,
+            "black": 98641
+          },
+          "scoreCp": 1418,
+          "mateIn": null,
+          "depth": 24,
+          "nodes": 3649445,
+          "engineTimeMs": 15457,
+          "actualSearchResponseMs": 15460.44
+        },
+        {
+          "ply": 66,
+          "side": "black",
+          "engine": "study",
+          "move": "a3f8",
+          "actualWallMs": 3560,
+          "clockBeforeMs": {
+            "white": 64058,
+            "black": 98641
+          },
+          "clockAfterMs": {
+            "white": 64058,
+            "black": 95081
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 238,
+          "clockSentMs": 98345,
+          "actualSearchResponseMs": 3299.8516729999683,
+          "depth": 9,
+          "nodes": 438167,
+          "scoreCp": -375,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 67,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e5e6",
+          "actualWallMs": 5781,
+          "clockBeforeMs": {
+            "white": 64058,
+            "black": 95081
+          },
+          "clockAfterMs": {
+            "white": 58277,
+            "black": 95081
+          },
+          "scoreCp": 1563,
+          "mateIn": null,
+          "depth": 20,
+          "nodes": 1353186,
+          "engineTimeMs": 5768,
+          "actualSearchResponseMs": 5767.77
+        },
+        {
+          "ply": 68,
+          "side": "black",
+          "engine": "study",
+          "move": "d5d4",
+          "actualWallMs": 3244,
+          "clockBeforeMs": {
+            "white": 58277,
+            "black": 95081
+          },
+          "clockAfterMs": {
+            "white": 58277,
+            "black": 91837
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 43,
+          "clockSentMs": 94983,
+          "actualSearchResponseMs": 3181.135767000029,
+          "depth": 9,
+          "nodes": 617850,
+          "scoreCp": -327,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 69,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f7g5",
+          "actualWallMs": 1381,
+          "clockBeforeMs": {
+            "white": 58277,
+            "black": 91837
+          },
+          "clockAfterMs": {
+            "white": 56896,
+            "black": 91837
+          },
+          "scoreCp": 1619,
+          "mateIn": null,
+          "depth": 18,
+          "nodes": 664285,
+          "engineTimeMs": 1340,
+          "actualSearchResponseMs": 1340.61
+        },
+        {
+          "ply": 70,
+          "side": "black",
+          "engine": "study",
+          "move": "h7h8",
+          "actualWallMs": 3356,
+          "clockBeforeMs": {
+            "white": 56896,
+            "black": 91837
+          },
+          "clockAfterMs": {
+            "white": 56896,
+            "black": 88481
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 291,
+          "clockSentMs": 91496,
+          "actualSearchResponseMs": 3050.4561359999934,
+          "depth": 9,
+          "nodes": 204135,
+          "scoreCp": -374,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 71,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e3f4",
+          "actualWallMs": 2020,
+          "clockBeforeMs": {
+            "white": 56896,
+            "black": 88481
+          },
+          "clockAfterMs": {
+            "white": 54876,
+            "black": 88481
+          },
+          "scoreCp": 1798,
+          "mateIn": null,
+          "depth": 15,
+          "nodes": 238863,
+          "engineTimeMs": 1994,
+          "actualSearchResponseMs": 1995.83
+        },
+        {
+          "ply": 72,
+          "side": "black",
+          "engine": "study",
+          "move": "b5d3",
+          "actualWallMs": 3460,
+          "clockBeforeMs": {
+            "white": 54876,
+            "black": 88481
+          },
+          "clockAfterMs": {
+            "white": 54876,
+            "black": 85021
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 359,
+          "clockSentMs": 88024,
+          "actualSearchResponseMs": 3038.8590980000445,
+          "depth": 7,
+          "nodes": 240985,
+          "scoreCp": -784,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 73,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e6e7",
+          "actualWallMs": 2172,
+          "clockBeforeMs": {
+            "white": 54876,
+            "black": 85021
+          },
+          "clockAfterMs": {
+            "white": 52704,
+            "black": 85021
+          },
+          "scoreCp": null,
+          "mateIn": 7,
+          "depth": 20,
+          "nodes": 366023,
+          "engineTimeMs": 2130,
+          "actualSearchResponseMs": 2139.47
+        },
+        {
+          "ply": 74,
+          "side": "black",
+          "engine": "study",
+          "move": "d3f5",
+          "actualWallMs": 3320,
+          "clockBeforeMs": {
+            "white": 52704,
+            "black": 85021
+          },
+          "clockAfterMs": {
+            "white": 52704,
+            "black": 81701
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 485,
+          "clockSentMs": 84484,
+          "actualSearchResponseMs": 2818.0006000000285,
+          "depth": 9,
+          "nodes": 603605,
+          "scoreCp": -1228,
+          "mateIn": null,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 0,
+            "actualWaitMs": 0
+          }
+        },
+        {
+          "ply": 75,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "e7f8b",
+          "actualWallMs": 976,
+          "clockBeforeMs": {
+            "white": 52704,
+            "black": 81701
+          },
+          "clockAfterMs": {
+            "white": 51728,
+            "black": 81701
+          },
+          "scoreCp": null,
+          "mateIn": 5,
+          "depth": 70,
+          "nodes": 677293,
+          "engineTimeMs": 911,
+          "actualSearchResponseMs": 913.04
+        },
+        {
+          "ply": 76,
+          "side": "black",
+          "engine": "study",
+          "move": "g8f8",
+          "actualWallMs": 3003,
+          "clockBeforeMs": {
+            "white": 51728,
+            "black": 81701
+          },
+          "clockAfterMs": {
+            "white": 51728,
+            "black": 78698
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 156,
+          "clockSentMs": 81472,
+          "actualSearchResponseMs": 2597.9708039999823,
+          "depth": 9,
+          "nodes": 813658,
+          "scoreCp": null,
+          "mateIn": -4,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 208,
+            "actualWaitMs": 211.83
+          }
+        },
+        {
+          "ply": 77,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f4c7",
+          "actualWallMs": 1044,
+          "clockBeforeMs": {
+            "white": 51728,
+            "black": 78698
+          },
+          "clockAfterMs": {
+            "white": 50684,
+            "black": 78698
+          },
+          "scoreCp": null,
+          "mateIn": 4,
+          "depth": 50,
+          "nodes": 443058,
+          "engineTimeMs": 1032,
+          "actualSearchResponseMs": 1032.89
+        },
+        {
+          "ply": 78,
+          "side": "black",
+          "engine": "study",
+          "move": "f5d7",
+          "actualWallMs": 3000,
+          "clockBeforeMs": {
+            "white": 50684,
+            "black": 78698
+          },
+          "clockAfterMs": {
+            "white": 50684,
+            "black": 75698
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 65,
+          "clockSentMs": 78587,
+          "actualSearchResponseMs": 18.601072999997996,
+          "depth": 4,
+          "nodes": 1843,
+          "scoreCp": null,
+          "mateIn": -3,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 2905,
+            "actualWaitMs": 2905.81
+          }
+        },
+        {
+          "ply": 79,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "c7d7",
+          "actualWallMs": 1049,
+          "clockBeforeMs": {
+            "white": 50684,
+            "black": 75698
+          },
+          "clockAfterMs": {
+            "white": 49635,
+            "black": 75698
+          },
+          "scoreCp": null,
+          "mateIn": 3,
+          "depth": 103,
+          "nodes": 586390,
+          "engineTimeMs": 1016,
+          "actualSearchResponseMs": 1017.88
+        },
+        {
+          "ply": 80,
+          "side": "black",
+          "engine": "study",
+          "move": "f8f7",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 49635,
+            "black": 75698
+          },
+          "clockAfterMs": {
+            "white": 49635,
+            "black": 72697
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 35,
+          "clockSentMs": 75624,
+          "actualSearchResponseMs": 5.5591260000364855,
+          "depth": 2,
+          "nodes": 375,
+          "scoreCp": null,
+          "mateIn": -2,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 2956,
+            "actualWaitMs": 2956.84
+          }
+        },
+        {
+          "ply": 81,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "d7f7",
+          "actualWallMs": 129,
+          "clockBeforeMs": {
+            "white": 49635,
+            "black": 72697
+          },
+          "clockAfterMs": {
+            "white": 49506,
+            "black": 72697
+          },
+          "scoreCp": null,
+          "mateIn": 2,
+          "depth": 2,
+          "nodes": 360,
+          "engineTimeMs": 1,
+          "actualSearchResponseMs": 1.26
+        },
+        {
+          "ply": 82,
+          "side": "black",
+          "engine": "study",
+          "move": "d4d3",
+          "actualWallMs": 3001,
+          "clockBeforeMs": {
+            "white": 49506,
+            "black": 72697
+          },
+          "clockAfterMs": {
+            "white": 49506,
+            "black": 69696
+          },
+          "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+          "style": "balanced",
+          "startupElapsedMs": 24,
+          "clockSentMs": 72616,
+          "actualSearchResponseMs": 0.6205469999695197,
+          "depth": 2,
+          "nodes": 93,
+          "scoreCp": null,
+          "mateIn": -1,
+          "presentationPacing": {
+            "mode": "3s",
+            "minimumTurnMs": 3000,
+            "clockReserveMs": 3000,
+            "maxClockFraction": 0.0625,
+            "plannedWaitMs": 2954,
+            "actualWaitMs": 2954.56
+          }
+        },
+        {
+          "ply": 83,
+          "side": "white",
+          "engine": "stockfish",
+          "move": "f7e8",
+          "actualWallMs": 15,
+          "clockBeforeMs": {
+            "white": 49506,
+            "black": 69696
+          },
+          "clockAfterMs": {
+            "white": 49491,
+            "black": 69696
+          },
+          "scoreCp": null,
+          "mateIn": 1,
+          "depth": 1,
+          "nodes": 185,
+          "engineTimeMs": 1,
+          "actualSearchResponseMs": 4.19
+        }
+      ],
+      "finalClocksMs": {
+        "white": 49491,
+        "black": 69696
+      },
+      "wallTimeMs": 492696
+    }
+  ],
+  "matchId": "211a43fb-9c7e-4c5a-b935-ce95be9e29a3"
+}

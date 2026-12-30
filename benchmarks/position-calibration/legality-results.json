@@ -1,0 +1,140 @@
+{
+  "method": "Complete legal-move set comparisons against unrestricted Stockfish perft 1 on recorded engine-game positions, including terminal positions. Special rule positions also compare perft counts. No match simulated or accelerated.",
+  "data": [
+    {
+      "file": "benchmarks/baseline/matches.json",
+      "games": 20,
+      "positions": 1343
+    },
+    {
+      "file": "benchmarks/calibration/depth-1.json",
+      "games": 4,
+      "positions": 213
+    },
+    {
+      "file": "benchmarks/calibration/depth-3.json",
+      "games": 4,
+      "positions": 268
+    },
+    {
+      "file": "benchmarks/pacing/matches.json",
+      "games": 5,
+      "positions": 368
+    },
+    {
+      "file": "benchmarks/strategy/reference-5plus0/matches.json",
+      "games": 6,
+      "positions": 707
+    },
+    {
+      "file": "benchmarks/rating-reference/matches.json",
+      "games": 8,
+      "positions": 748
+    },
+    {
+      "file": "benchmarks/personality-update/matches.json",
+      "games": 2,
+      "positions": 152
+    },
+    {
+      "file": "benchmarks/position-calibration/matches.json",
+      "games": 12,
+      "positions": 1256
+    }
+  ],
+  "specialCases": [
+    {
+      "case": "initial",
+      "legalMoves": 20,
+      "referenceLegalMoves": 20,
+      "perftDepth": 3,
+      "sircoNodes": 8902,
+      "referenceNodes": 8902,
+      "passed": true
+    },
+    {
+      "case": "castling",
+      "legalMoves": 26,
+      "referenceLegalMoves": 26,
+      "perftDepth": 2,
+      "sircoNodes": 568,
+      "referenceNodes": 568,
+      "passed": true
+    },
+    {
+      "case": "en passant",
+      "legalMoves": 7,
+      "referenceLegalMoves": 7,
+      "perftDepth": 2,
+      "sircoNodes": 38,
+      "referenceNodes": 38,
+      "passed": true
+    },
+    {
+      "case": "pinned en passant",
+      "legalMoves": 6,
+      "referenceLegalMoves": 6,
+      "perftDepth": 2,
+      "sircoNodes": 77,
+      "referenceNodes": 77,
+      "passed": true
+    },
+    {
+      "case": "promotion",
+      "legalMoves": 9,
+      "referenceLegalMoves": 9,
+      "perftDepth": 2,
+      "sircoNodes": 69,
+      "referenceNodes": 69,
+      "passed": true
+    },
+    {
+      "case": "capture promotion",
+      "legalMoves": 13,
+      "referenceLegalMoves": 13,
+      "perftDepth": 2,
+      "sircoNodes": 136,
+      "referenceNodes": 136,
+      "passed": true
+    },
+    {
+      "case": "in check",
+      "legalMoves": 3,
+      "referenceLegalMoves": 3,
+      "perftDepth": 2,
+      "sircoNodes": 41,
+      "referenceNodes": 41,
+      "passed": true
+    },
+    {
+      "case": "castling through attack",
+      "legalMoves": 22,
+      "referenceLegalMoves": 22,
+      "perftDepth": 2,
+      "sircoNodes": 737,
+      "referenceNodes": 737,
+      "passed": true
+    },
+    {
+      "case": "checkmate",
+      "legalMoves": 0,
+      "referenceLegalMoves": 0,
+      "perftDepth": 2,
+      "sircoNodes": 0,
+      "referenceNodes": 0,
+      "passed": true
+    },
+    {
+      "case": "stalemate",
+      "legalMoves": 0,
+      "referenceLegalMoves": 0,
+      "perftDepth": 2,
+      "sircoNodes": 0,
+      "referenceNodes": 0,
+      "passed": true
+    }
+  ],
+  "mismatches": [],
+  "totalRecordedPositions": 5055,
+  "passed": true
+}

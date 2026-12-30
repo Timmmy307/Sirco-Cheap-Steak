@@ -29,8 +29,11 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--runs",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--replayed",nargs="*",default=[],help="Completed result filenames (without .json) replayed after an interrupted run")
     args=p.parse_args()
     allgames=[];batches=[];ref=None
+    expected_names={f"{kind}-{rating}-{color}" for kind,ratings in TARGETS.items() for rating in ratings for color in ("white","black")}
+    assert set(args.replayed)<=expected_names
     for variant,targets in TARGETS.items():
         subset=[]
         for target in targets:
@@ -47,6 +50,7 @@ def main():
                 assert len(r["games"])==1
                 g=r["games"][0]
                 assert g["studyColor"]==color and g["termination"]!="safety-ply-cap"
+                assert g["result"] in ("1-0","0-1","1/2-1/2")
                 assert len(g["moves"])==len(g["moveData"])==g["plies"]
                 clock={"white":300000,"black":300000}
                 for i,(row,move) in enumerate(zip(g["moveData"],g["moves"]),1):
@@ -60,7 +64,7 @@ def main():
                         assert row["presentationPacing"]["mode"]=="3s"
                 assert all(0<=g["finalClocksMs"][s]<=clock[s] for s in clock)
                 score=0.5 if g["result"]=="1/2-1/2" else int(g["result"]==("1-0" if color=="white" else "0-1"))
-                g={**g,"game":len(allgames)+1,"variant":variant,"referenceTarget":target,"score":score}
+                g={**g,"game":len(allgames)+1,"variant":variant,"referenceTarget":target,"score":score,"runBatch":"replacement" if path.stem in args.replayed else "initial"}
                 allgames.append(g);subset.append(g)
         by_target=[]
         for target in targets:
@@ -79,6 +83,8 @@ def main():
     summary={"method":"Actual 5+0 service clocks, both colors per nominal target, same explicit three-second presentation setting and unlimited baseline/candidate search. No accelerated matches; shared CPU host.",
              "referenceEngine":ref,"completedGames":len(allgames),"verifiedClockPlies":sum(g["plies"] for g in allgames),
              "variants":batches,"matchedTargets":[2200,2600],"matchedResults":common,
+             "replayedGames":args.replayed,"initialCompletedGames":len(allgames)-len(args.replayed),
+             "replacementCompletedGames":len(args.replayed),
              "limitations":"Small benchmark and nominal reference engine settings only. Do not promote or advertise a human-pool rating from this alone."}
     args.out.mkdir(parents=True,exist_ok=True)
     for name,data in (("summary.json",summary),("matches.json",{"summary":summary,"games":allgames})):

@@ -1,0 +1,109 @@
+{
+  "method": "Actual 5+0 service clocks, both colors per nominal target, same explicit three-second presentation setting and unlimited baseline/candidate search. No accelerated matches; shared CPU host.",
+  "referenceEngine": "Stockfish dev-20261226-2ff5946d",
+  "completedGames": 12,
+  "verifiedClockPlies": 1244,
+  "variants": [
+    {
+      "variant": "candidate",
+      "games": 8,
+      "wins": 3,
+      "draws": 0,
+      "losses": 5,
+      "totalPlies": 811,
+      "perTarget": [
+        {
+          "target": 1960,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
+        {
+          "target": 2200,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
+        {
+          "target": 2400,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
+        {
+          "target": 2600,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2
+        }
+      ],
+      "nominalRatingFit": 2166,
+      "approx95LikelihoodInterval": [
+        1852,
+        2456
+      ],
+      "method": "Logistic expected score versus nominal reference targets; draws as half a result; approximate profile likelihood interval. Tiny shared-host sample, not a human-pool or FIDE rating."
+    },
+    {
+      "variant": "baseline",
+      "games": 4,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3,
+      "totalPlies": 433,
+      "perTarget": [
+        {
+          "target": 2200,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
+        {
+          "target": 2600,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2
+        }
+      ],
+      "nominalRatingFit": 2151,
+      "approx95LikelihoodInterval": [
+        1610,
+        2559
+      ],
+      "method": "Logistic expected score versus nominal reference targets; draws as half a result; approximate profile likelihood interval. Tiny shared-host sample, not a human-pool or FIDE rating."
+    }
+  ],
+  "matchedTargets": [
+    2200,
+    2600
+  ],
+  "matchedResults": [
+    {
+      "variant": "candidate",
+      "games": 4,
+      "score": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3
+    },
+    {
+      "variant": "baseline",
+      "games": 4,
+      "score": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3
+    }
+  ],
+  "replayedGames": [
+    "candidate-1960-white",
+    "candidate-2200-white",
+    "candidate-2400-white",
+    "candidate-2400-black",
+    "candidate-2600-black",
+    "baseline-2600-white"
+  ],
+  "initialCompletedGames": 6,
+  "replacementCompletedGames": 6,
+  "limitations": "Small benchmark and nominal reference engine settings only. Do not promote or advertise a human-pool rating from this alone."
+}
