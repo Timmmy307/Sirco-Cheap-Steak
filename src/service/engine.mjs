@@ -52,7 +52,8 @@ export async function inspect(binary,moves,opts=null){
     const statusLine=await u.ask('status',x=>x.startsWith('info string status '));
     const status=Object.fromEntries([...statusLine.matchAll(/(side|check|halfmove|insufficient|legal) ([^\s]+)/g)].map(m=>[m[1],m[2]]));
     const legal=(await u.ask('legalmoves',x=>x.startsWith('info string legalmoves'))).slice('info string legalmoves'.length).trim().split(/\s+/).filter(Boolean);
-    const result={fen,side:status.side,check:status.check==='1',halfmove:Number(status.halfmove),insufficient:status.insufficient==='1',legal};
+    const engineId=u.lines.find(line=>line.startsWith('id name '))?.slice(8)??'Unknown UCI engine';
+    const result={engineId,fen,side:status.side,check:status.check==='1',halfmove:Number(status.halfmove),insufficient:status.insufficient==='1',legal};
     if(opts&&legal.length){
       const {increment,depth}=opts;
       const budgetClocks={white:opts.white,black:opts.black};
@@ -67,7 +68,7 @@ export async function inspect(binary,moves,opts=null){
       if(!legal.includes(best))throw new Error('Engine returned illegal move');
       const info=u.lines.slice(mark).filter(x=>x.startsWith('info depth ')).at(-1)||'';
       const n=k=>{const m=info.match(new RegExp('(?:^|\\s)'+k+' (-?\\d+)'));return m?Number(m[1]):null;};
-      result.search={move:best,style:style.id,startupElapsedMs,clockSentMs:remaining,actualSearchResponseMs:performance.now()-t,depth:n('depth'),nodes:n('nodes'),scoreCp:n('score cp'),mateIn:n('score mate')};
+      result.search={move:best,engineId,style:style.id,startupElapsedMs,clockSentMs:remaining,actualSearchResponseMs:performance.now()-t,depth:n('depth'),nodes:n('nodes'),scoreCp:n('score cp'),mateIn:n('score mate')};
     }
     return result;
   }finally{u.close();}

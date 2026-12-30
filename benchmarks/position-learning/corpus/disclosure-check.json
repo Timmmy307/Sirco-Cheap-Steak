@@ -1,0 +1,11 @@
+{
+  "method": "Real 5+0 opening-turn smoke test, explicit three-second presentation target; opponent resigned",
+  "engineId": "Sirco Cheap Steak 0.3.3 position-evaluation candidate",
+  "baselineRatingHidden": true,
+  "ratedRejected": true,
+  "missingDisclosureRejected": true,
+  "move": "b1c3",
+  "turnMs": 3003,
+  "remainingMs": 296997,
+  "passed": true
+}

@@ -1,0 +1,2204 @@
+{
+  "source": "Chess Game Dataset (Lichess), datasnaek; CC0, mirrored public CSV",
+  "sourceUrl": "https://www.kaggle.com/datasets/datasnaek/chess",
+  "mirrorUrl": "https://github.com/Tanvib24/chess-outcome-prediction/blob/main/data/games.csv",
+  "mirrorBlob": "21bbb99067886a2a6eec881b99f30621cc2706a4",
+  "sampledSourceRanges": [
+    [
+      1,
+      151
+    ],
+    [
+      2001,
+      2200
+    ],
+    [
+      4001,
+      4200
+    ],
+    [
+      6001,
+      6200
+    ],
+    [
+      8001,
+      8200
+    ],
+    [
+      10001,
+      10200
+    ],
+    [
+      12001,
+      12200
+    ],
+    [
+      14001,
+      14200
+    ],
+    [
+      16001,
+      16200
+    ],
+    [
+      18001,
+      18200
+    ],
+    [
+      19801,
+      20059
+    ]
+  ],
+  "method": "Seed 307; sample distinct rated games across average-rating coverage; sample up to eight positions between ply 12 and 96; split whole games; deduplicate identical board states globally. Ratings describe coverage only, not model inputs.",
+  "sourceUniqueGames": 2209,
+  "acceptedGames": 268,
+  "positions": 2137,
+  "parseFailures": {},
+  "games": [
+    {
+      "game": 1,
+      "sourceRow": 4052,
+      "split": "test",
+      "whiteRating": 1107,
+      "blackRating": 1022,
+      "positions": 8
+    },
+    {
+      "game": 2,
+      "sourceRow": 2087,
+      "split": "validation",
+      "whiteRating": 1341,
+      "blackRating": 1056,
+      "positions": 8
+    },
+    {
+      "game": 3,
+      "sourceRow": 4107,
+      "split": "train",
+      "whiteRating": 1203,
+      "blackRating": 1140,
+      "positions": 8
+    },
+    {
+      "game": 4,
+      "sourceRow": 4131,
+      "split": "train",
+      "whiteRating": 978,
+      "blackRating": 1179,
+      "positions": 8
+    },
+    {
+      "game": 5,
+      "sourceRow": 10054,
+      "split": "train",
+      "whiteRating": 1244,
+      "blackRating": 1141,
+      "positions": 8
+    },
+    {
+      "game": 6,
+      "sourceRow": 4134,
+      "split": "test",
+      "whiteRating": 1142,
+      "blackRating": 1061,
+      "positions": 8
+    },
+    {
+      "game": 7,
+      "sourceRow": 16200,
+      "split": "validation",
+      "whiteRating": 1176,
+      "blackRating": 1120,
+      "positions": 8
+    },
+    {
+      "game": 8,
+      "sourceRow": 18094,
+      "split": "train",
+      "whiteRating": 1341,
+      "blackRating": 1053,
+      "positions": 8
+    },
+    {
+      "game": 9,
+      "sourceRow": 4199,
+      "split": "train",
+      "whiteRating": 856,
+      "blackRating": 1541,
+      "positions": 8
+    },
+    {
+      "game": 10,
+      "sourceRow": 12072,
+      "split": "train",
+      "whiteRating": 1194,
+      "blackRating": 1175,
+      "positions": 8
+    },
+    {
+      "game": 11,
+      "sourceRow": 4133,
+      "split": "test",
+      "whiteRating": 1032,
+      "blackRating": 1011,
+      "positions": 8
+    },
+    {
+      "game": 12,
+      "sourceRow": 16067,
+      "split": "validation",
+      "whiteRating": 1072,
+      "blackRating": 947,
+      "positions": 8
+    },
+    {
+      "game": 13,
+      "sourceRow": 12057,
+      "split": "train",
+      "whiteRating": 1186,
+      "blackRating": 1098,
+      "positions": 8
+    },
+    {
+      "game": 14,
+      "sourceRow": 128,
+      "split": "train",
+      "whiteRating": 1139,
+      "blackRating": 1212,
+      "positions": 8
+    },
+    {
+      "game": 15,
+      "sourceRow": 10046,
+      "split": "train",
+      "whiteRating": 1172,
+      "blackRating": 1075,
+      "positions": 8
+    },
+    {
+      "game": 16,
+      "sourceRow": 32,
+      "split": "test",
+      "whiteRating": 1358,
+      "blackRating": 1036,
+      "positions": 8
+    },
+    {
+      "game": 17,
+      "sourceRow": 16063,
+      "split": "validation",
+      "whiteRating": 1104,
+      "blackRating": 1175,
+      "positions": 8
+    },
+    {
+      "game": 18,
+      "sourceRow": 12091,
+      "split": "train",
+      "whiteRating": 1212,
+      "blackRating": 1169,
+      "positions": 8
+    },
+    {
+      "game": 19,
+      "sourceRow": 20039,
+      "split": "train",
+      "whiteRating": 1156,
+      "blackRating": 1238,
+      "positions": 8
+    },
+    {
+      "game": 20,
+      "sourceRow": 14100,
+      "split": "train",
+      "whiteRating": 1219,
+      "blackRating": 1162,
+      "positions": 8
+    },
+    {
+      "game": 21,
+      "sourceRow": 27,
+      "split": "test",
+      "whiteRating": 1078,
+      "blackRating": 1219,
+      "positions": 8
+    },
+    {
+      "game": 22,
+      "sourceRow": 10104,
+      "split": "validation",
+      "whiteRating": 1199,
+      "blackRating": 1129,
+      "positions": 8
+    },
+    {
+      "game": 23,
+      "sourceRow": 4041,
+      "split": "train",
+      "whiteRating": 1150,
+      "blackRating": 1223,
+      "positions": 8
+    },
+    {
+      "game": 24,
+      "sourceRow": 31,
+      "split": "train",
+      "whiteRating": 1077,
+      "blackRating": 1148,
+      "positions": 8
+    },
+    {
+      "game": 25,
+      "sourceRow": 4132,
+      "split": "train",
+      "whiteRating": 1172,
+      "blackRating": 996,
+      "positions": 8
+    },
+    {
+      "game": 26,
+      "sourceRow": 10094,
+      "split": "test",
+      "whiteRating": 1072,
+      "blackRating": 1111,
+      "positions": 8
+    },
+    {
+      "game": 27,
+      "sourceRow": 12087,
+      "split": "validation",
+      "whiteRating": 1139,
+      "blackRating": 1221,
+      "positions": 8
+    },
+    {
+      "game": 28,
+      "sourceRow": 33,
+      "split": "train",
+      "whiteRating": 1200,
+      "blackRating": 1002,
+      "positions": 8
+    },
+    {
+      "game": 29,
+      "sourceRow": 12069,
+      "split": "train",
+      "whiteRating": 1151,
+      "blackRating": 1118,
+      "positions": 8
+    },
+    {
+      "game": 30,
+      "sourceRow": 14182,
+      "split": "train",
+      "whiteRating": 1180,
+      "blackRating": 1193,
+      "positions": 8
+    },
+    {
+      "game": 31,
+      "sourceRow": 10096,
+      "split": "test",
+      "whiteRating": 1129,
+      "blackRating": 1208,
+      "positions": 8
+    },
+    {
+      "game": 32,
+      "sourceRow": 10047,
+      "split": "validation",
+      "whiteRating": 1196,
+      "blackRating": 1172,
+      "positions": 8
+    },
+    {
+      "game": 33,
+      "sourceRow": 12061,
+      "split": "train",
+      "whiteRating": 1160,
+      "blackRating": 946,
+      "positions": 8
+    },
+    {
+      "game": 34,
+      "sourceRow": 10048,
+      "split": "train",
+      "whiteRating": 1336,
+      "blackRating": 1058,
+      "positions": 8
+    },
+    {
+      "game": 35,
+      "sourceRow": 14012,
+      "split": "train",
+      "whiteRating": 1166,
+      "blackRating": 1123,
+      "positions": 8
+    },
+    {
+      "game": 36,
+      "sourceRow": 12097,
+      "split": "test",
+      "whiteRating": 1197,
+      "blackRating": 1197,
+      "positions": 8
+    },
+    {
+      "game": 37,
+      "sourceRow": 10095,
+      "split": "validation",
+      "whiteRating": 1271,
+      "blackRating": 1119,
+      "positions": 8
+    },
+    {
+      "game": 38,
+      "sourceRow": 10140,
+      "split": "train",
+      "whiteRating": 986,
+      "blackRating": 1289,
+      "positions": 8
+    },
+    {
+      "game": 39,
+      "sourceRow": 10043,
+      "split": "train",
+      "whiteRating": 1255,
+      "blackRating": 1142,
+      "positions": 8
+    },
+    {
+      "game": 40,
+      "sourceRow": 30,
+      "split": "train",
+      "whiteRating": 1056,
+      "blackRating": 1156,
+      "positions": 8
+    },
+    {
+      "game": 41,
+      "sourceRow": 4036,
+      "split": "test",
+      "whiteRating": 1142,
+      "blackRating": 1066,
+      "positions": 8
+    },
+    {
+      "game": 42,
+      "sourceRow": 4190,
+      "split": "validation",
+      "whiteRating": 1264,
+      "blackRating": 1064,
+      "positions": 8
+    },
+    {
+      "game": 43,
+      "sourceRow": 12071,
+      "split": "train",
+      "whiteRating": 952,
+      "blackRating": 1159,
+      "positions": 8
+    },
+    {
+      "game": 44,
+      "sourceRow": 4038,
+      "split": "train",
+      "whiteRating": 1204,
+      "blackRating": 1187,
+      "positions": 8
+    },
+    {
+      "game": 45,
+      "sourceRow": 4175,
+      "split": "train",
+      "whiteRating": 1073,
+      "blackRating": 1135,
+      "positions": 8
+    },
+    {
+      "game": 46,
+      "sourceRow": 34,
+      "split": "test",
+      "whiteRating": 1203,
+      "blackRating": 1019,
+      "positions": 8
+    },
+    {
+      "game": 47,
+      "sourceRow": 12005,
+      "split": "validation",
+      "whiteRating": 1302,
+      "blackRating": 875,
+      "positions": 8
+    },
+    {
+      "game": 48,
+      "sourceRow": 14098,
+      "split": "train",
+      "whiteRating": 1099,
+      "blackRating": 1222,
+      "positions": 8
+    },
+    {
+      "game": 49,
+      "sourceRow": 10092,
+      "split": "train",
+      "whiteRating": 1144,
+      "blackRating": 1096,
+      "positions": 8
+    },
+    {
+      "game": 50,
+      "sourceRow": 6142,
+      "split": "train",
+      "whiteRating": 998,
+      "blackRating": 1299,
+      "positions": 8
+    },
+    {
+      "game": 51,
+      "sourceRow": 12059,
+      "split": "test",
+      "whiteRating": 1146,
+      "blackRating": 1158,
+      "positions": 8
+    },
+    {
+      "game": 52,
+      "sourceRow": 16197,
+      "split": "validation",
+      "whiteRating": 1118,
+      "blackRating": 1125,
+      "positions": 8
+    },
+    {
+      "game": 53,
+      "sourceRow": 29,
+      "split": "train",
+      "whiteRating": 1328,
+      "blackRating": 1038,
+      "positions": 8
+    },
+    {
+      "game": 54,
+      "sourceRow": 10099,
+      "split": "train",
+      "whiteRating": 1141,
+      "blackRating": 1230,
+      "positions": 7
+    },
+    {
+      "game": 55,
+      "sourceRow": 12070,
+      "split": "train",
+      "whiteRating": 1133,
+      "blackRating": 1161,
+      "positions": 8
+    },
+    {
+      "game": 56,
+      "sourceRow": 14024,
+      "split": "test",
+      "whiteRating": 1478,
+      "blackRating": 1473,
+      "positions": 8
+    },
+    {
+      "game": 57,
+      "sourceRow": 20037,
+      "split": "validation",
+      "whiteRating": 1427,
+      "blackRating": 1265,
+      "positions": 8
+    },
+    {
+      "game": 58,
+      "sourceRow": 6066,
+      "split": "train",
+      "whiteRating": 1662,
+      "blackRating": 1265,
+      "positions": 8
+    },
+    {
+      "game": 59,
+      "sourceRow": 2047,
+      "split": "train",
+      "whiteRating": 1313,
+      "blackRating": 1335,
+      "positions": 8
+    },
+    {
+      "game": 60,
+      "sourceRow": 14145,
+      "split": "train",
+      "whiteRating": 1487,
+      "blackRating": 1424,
+      "positions": 8
+    },
+    {
+      "game": 61,
+      "sourceRow": 14131,
+      "split": "test",
+      "whiteRating": 1591,
+      "blackRating": 1389,
+      "positions": 8
+    },
+    {
+      "game": 62,
+      "sourceRow": 8092,
+      "split": "validation",
+      "whiteRating": 1305,
+      "blackRating": 1402,
+      "positions": 8
+    },
+    {
+      "game": 63,
+      "sourceRow": 14144,
+      "split": "train",
+      "whiteRating": 1415,
+      "blackRating": 1431,
+      "positions": 8
+    },
+    {
+      "game": 64,
+      "sourceRow": 4073,
+      "split": "train",
+      "whiteRating": 1465,
+      "blackRating": 1493,
+      "positions": 8
+    },
+    {
+      "game": 65,
+      "sourceRow": 14047,
+      "split": "train",
+      "whiteRating": 1498,
+      "blackRating": 1206,
+      "positions": 8
+    },
+    {
+      "game": 66,
+      "sourceRow": 20046,
+      "split": "test",
+      "whiteRating": 1523,
+      "blackRating": 1256,
+      "positions": 8
+    },
+    {
+      "game": 67,
+      "sourceRow": 4058,
+      "split": "validation",
+      "whiteRating": 1497,
+      "blackRating": 1494,
+      "positions": 8
+    },
+    {
+      "game": 68,
+      "sourceRow": 4080,
+      "split": "train",
+      "whiteRating": 1479,
+      "blackRating": 1514,
+      "positions": 8
+    },
+    {
+      "game": 69,
+      "sourceRow": 14004,
+      "split": "train",
+      "whiteRating": 1511,
+      "blackRating": 1328,
+      "positions": 8
+    },
+    {
+      "game": 70,
+      "sourceRow": 59,
+      "split": "train",
+      "whiteRating": 1414,
+      "blackRating": 1442,
+      "positions": 8
+    },
+    {
+      "game": 71,
+      "sourceRow": 14167,
+      "split": "test",
+      "whiteRating": 1241,
+      "blackRating": 1280,
+      "positions": 8
+    },
+    {
+      "game": 72,
+      "sourceRow": 8137,
+      "split": "validation",
+      "whiteRating": 1247,
+      "blackRating": 1702,
+      "positions": 8
+    },
+    {
+      "game": 73,
+      "sourceRow": 6138,
+      "split": "train",
+      "whiteRating": 1348,
+      "blackRating": 1291,
+      "positions": 8
+    },
+    {
+      "game": 74,
+      "sourceRow": 4123,
+      "split": "train",
+      "whiteRating": 989,
+      "blackRating": 1658,
+      "positions": 8
+    },
+    {
+      "game": 75,
+      "sourceRow": 2026,
+      "split": "train",
+      "whiteRating": 1359,
+      "blackRating": 1411,
+      "positions": 8
+    },
+    {
+      "game": 76,
+      "sourceRow": 2083,
+      "split": "test",
+      "whiteRating": 1340,
+      "blackRating": 1548,
+      "positions": 8
+    },
+    {
+      "game": 77,
+      "sourceRow": 18069,
+      "split": "validation",
+      "whiteRating": 1271,
+      "blackRating": 1433,
+      "positions": 8
+    },
+    {
+      "game": 78,
+      "sourceRow": 2075,
+      "split": "train",
+      "whiteRating": 1635,
+      "blackRating": 1358,
+      "positions": 8
+    },
+    {
+      "game": 79,
+      "sourceRow": 18050,
+      "split": "train",
+      "whiteRating": 1299,
+      "blackRating": 1580,
+      "positions": 8
+    },
+    {
+      "game": 80,
+      "sourceRow": 19896,
+      "split": "train",
+      "whiteRating": 1099,
+      "blackRating": 1567,
+      "positions": 8
+    },
+    {
+      "game": 81,
+      "sourceRow": 2061,
+      "split": "test",
+      "whiteRating": 1346,
+      "blackRating": 1361,
+      "positions": 8
+    },
+    {
+      "game": 82,
+      "sourceRow": 18135,
+      "split": "validation",
+      "whiteRating": 1220,
+      "blackRating": 1368,
+      "positions": 8
+    },
+    {
+      "game": 83,
+      "sourceRow": 14155,
+      "split": "train",
+      "whiteRating": 1436,
+      "blackRating": 1423,
+      "positions": 8
+    },
+    {
+      "game": 84,
+      "sourceRow": 14092,
+      "split": "train",
+      "whiteRating": 1416,
+      "blackRating": 1201,
+      "positions": 8
+    },
+    {
+      "game": 85,
+      "sourceRow": 14074,
+      "split": "train",
+      "whiteRating": 1446,
+      "blackRating": 1517,
+      "positions": 8
+    },
+    {
+      "game": 86,
+      "sourceRow": 18117,
+      "split": "test",
+      "whiteRating": 1368,
+      "blackRating": 1239,
+      "positions": 8
+    },
+    {
+      "game": 87,
+      "sourceRow": 4142,
+      "split": "validation",
+      "whiteRating": 1508,
+      "blackRating": 1440,
+      "positions": 8
+    },
+    {
+      "game": 88,
+      "sourceRow": 71,
+      "split": "train",
+      "whiteRating": 1563,
+      "blackRating": 1335,
+      "positions": 8
+    },
+    {
+      "game": 89,
+      "sourceRow": 14147,
+      "split": "train",
+      "whiteRating": 1384,
+      "blackRating": 1446,
+      "positions": 8
+    },
+    {
+      "game": 90,
+      "sourceRow": 20057,
+      "split": "train",
+      "whiteRating": 1219,
+      "blackRating": 1286,
+      "positions": 8
+    },
+    {
+      "game": 91,
+      "sourceRow": 10117,
+      "split": "test",
+      "whiteRating": 1313,
+      "blackRating": 1491,
+      "positions": 8
+    },
+    {
+      "game": 92,
+      "sourceRow": 16064,
+      "split": "validation",
+      "whiteRating": 1500,
+      "blackRating": 1172,
+      "positions": 8
+    },
+    {
+      "game": 93,
+      "sourceRow": 6147,
+      "split": "train",
+      "whiteRating": 1230,
+      "blackRating": 1563,
+      "positions": 8
+    },
+    {
+      "game": 94,
+      "sourceRow": 5,
+      "split": "train",
+      "whiteRating": 1439,
+      "blackRating": 1454,
+      "positions": 8
+    },
+    {
+      "game": 95,
+      "sourceRow": 2016,
+      "split": "train",
+      "whiteRating": 1700,
+      "blackRating": 982,
+      "positions": 8
+    },
+    {
+      "game": 96,
+      "sourceRow": 8101,
+      "split": "test",
+      "whiteRating": 1114,
+      "blackRating": 1286,
+      "positions": 8
+    },
+    {
+      "game": 97,
+      "sourceRow": 10041,
+      "split": "validation",
+      "whiteRating": 1399,
+      "blackRating": 1381,
+      "positions": 8
+    },
+    {
+      "game": 98,
+      "sourceRow": 4029,
+      "split": "train",
+      "whiteRating": 1215,
+      "blackRating": 1511,
+      "positions": 8
+    },
+    {
+      "game": 99,
+      "sourceRow": 14023,
+      "split": "train",
+      "whiteRating": 1436,
+      "blackRating": 1449,
+      "positions": 8
+    },
+    {
+      "game": 100,
+      "sourceRow": 12088,
+      "split": "train",
+      "whiteRating": 1503,
+      "blackRating": 1146,
+      "positions": 8
+    },
+    {
+      "game": 101,
+      "sourceRow": 2107,
+      "split": "test",
+      "whiteRating": 1419,
+      "blackRating": 1449,
+      "positions": 8
+    },
+    {
+      "game": 102,
+      "sourceRow": 60,
+      "split": "validation",
+      "whiteRating": 1457,
+      "blackRating": 1294,
+      "positions": 8
+    },
+    {
+      "game": 103,
+      "sourceRow": 8147,
+      "split": "train",
+      "whiteRating": 1094,
+      "blackRating": 1334,
+      "positions": 8
+    },
+    {
+      "game": 104,
+      "sourceRow": 8099,
+      "split": "train",
+      "whiteRating": 1689,
+      "blackRating": 1273,
+      "positions": 8
+    },
+    {
+      "game": 105,
+      "sourceRow": 10123,
+      "split": "train",
+      "whiteRating": 1375,
+      "blackRating": 1314,
+      "positions": 8
+    },
+    {
+      "game": 106,
+      "sourceRow": 4116,
+      "split": "test",
+      "whiteRating": 1446,
+      "blackRating": 1133,
+      "positions": 8
+    },
+    {
+      "game": 107,
+      "sourceRow": 4187,
+      "split": "validation",
+      "whiteRating": 1009,
+      "blackRating": 1513,
+      "positions": 8
+    },
+    {
+      "game": 108,
+      "sourceRow": 4197,
+      "split": "train",
+      "whiteRating": 1535,
+      "blackRating": 1182,
+      "positions": 8
+    },
+    {
+      "game": 109,
+      "sourceRow": 2055,
+      "split": "train",
+      "whiteRating": 1384,
+      "blackRating": 1380,
+      "positions": 8
+    },
+    {
+      "game": 110,
+      "sourceRow": 4193,
+      "split": "train",
+      "whiteRating": 1793,
+      "blackRating": 1076,
+      "positions": 8
+    },
+    {
+      "game": 111,
+      "sourceRow": 14117,
+      "split": "test",
+      "whiteRating": 1352,
+      "blackRating": 1304,
+      "positions": 8
+    },
+    {
+      "game": 112,
+      "sourceRow": 18142,
+      "split": "validation",
+      "whiteRating": 1596,
+      "blackRating": 1277,
+      "positions": 8
+    },
+    {
+      "game": 113,
+      "sourceRow": 2031,
+      "split": "train",
+      "whiteRating": 1369,
+      "blackRating": 1408,
+      "positions": 8
+    },
+    {
+      "game": 114,
+      "sourceRow": 18124,
+      "split": "train",
+      "whiteRating": 1232,
+      "blackRating": 1547,
+      "positions": 8
+    },
+    {
+      "game": 115,
+      "sourceRow": 131,
+      "split": "train",
+      "whiteRating": 1275,
+      "blackRating": 1236,
+      "positions": 8
+    },
+    {
+      "game": 116,
+      "sourceRow": 16087,
+      "split": "test",
+      "whiteRating": 1593,
+      "blackRating": 1590,
+      "positions": 8
+    },
+    {
+      "game": 117,
+      "sourceRow": 12106,
+      "split": "validation",
+      "whiteRating": 1440,
+      "blackRating": 1647,
+      "positions": 8
+    },
+    {
+      "game": 118,
+      "sourceRow": 8094,
+      "split": "train",
+      "whiteRating": 1406,
+      "blackRating": 1823,
+      "positions": 8
+    },
+    {
+      "game": 119,
+      "sourceRow": 14052,
+      "split": "train",
+      "whiteRating": 1596,
+      "blackRating": 1466,
+      "positions": 8
+    },
+    {
+      "game": 120,
+      "sourceRow": 10077,
+      "split": "train",
+      "whiteRating": 1735,
+      "blackRating": 1759,
+      "positions": 8
+    },
+    {
+      "game": 121,
+      "sourceRow": 19808,
+      "split": "test",
+      "whiteRating": 1572,
+      "blackRating": 1600,
+      "positions": 8
+    },
+    {
+      "game": 122,
+      "sourceRow": 16095,
+      "split": "validation",
+      "whiteRating": 1602,
+      "blackRating": 1650,
+      "positions": 8
+    },
+    {
+      "game": 123,
+      "sourceRow": 6019,
+      "split": "train",
+      "whiteRating": 1762,
+      "blackRating": 1361,
+      "positions": 8
+    },
+    {
+      "game": 124,
+      "sourceRow": 18166,
+      "split": "train",
+      "whiteRating": 1613,
+      "blackRating": 1970,
+      "positions": 8
+    },
+    {
+      "game": 125,
+      "sourceRow": 8128,
+      "split": "train",
+      "whiteRating": 1462,
+      "blackRating": 1715,
+      "positions": 8
+    },
+    {
+      "game": 126,
+      "sourceRow": 6100,
+      "split": "test",
+      "whiteRating": 1581,
+      "blackRating": 1690,
+      "positions": 8
+    },
+    {
+      "game": 127,
+      "sourceRow": 18141,
+      "split": "validation",
+      "whiteRating": 1269,
+      "blackRating": 1828,
+      "positions": 8
+    },
+    {
+      "game": 128,
+      "sourceRow": 84,
+      "split": "train",
+      "whiteRating": 1521,
+      "blackRating": 1549,
+      "positions": 8
+    },
+    {
+      "game": 129,
+      "sourceRow": 16120,
+      "split": "train",
+      "whiteRating": 1508,
+      "blackRating": 1567,
+      "positions": 8
+    },
+    {
+      "game": 130,
+      "sourceRow": 2120,
+      "split": "train",
+      "whiteRating": 1605,
+      "blackRating": 1517,
+      "positions": 8
+    },
+    {
+      "game": 131,
+      "sourceRow": 6020,
+      "split": "test",
+      "whiteRating": 1785,
+      "blackRating": 1489,
+      "positions": 8
+    },
+    {
+      "game": 132,
+      "sourceRow": 12046,
+      "split": "validation",
+      "whiteRating": 1613,
+      "blackRating": 1593,
+      "positions": 8
+    },
+    {
+      "game": 133,
+      "sourceRow": 2041,
+      "split": "train",
+      "whiteRating": 1360,
+      "blackRating": 1873,
+      "positions": 8
+    },
+    {
+      "game": 134,
+      "sourceRow": 2122,
+      "split": "train",
+      "whiteRating": 1547,
+      "blackRating": 1626,
+      "positions": 8
+    },
+    {
+      "game": 135,
+      "sourceRow": 2071,
+      "split": "train",
+      "whiteRating": 1349,
+      "blackRating": 1832,
+      "positions": 8
+    },
+    {
+      "game": 136,
+      "sourceRow": 2141,
+      "split": "test",
+      "whiteRating": 1629,
+      "blackRating": 1749,
+      "positions": 8
+    },
+    {
+      "game": 137,
+      "sourceRow": 6173,
+      "split": "validation",
+      "whiteRating": 1658,
+      "blackRating": 1678,
+      "positions": 8
+    },
+    {
+      "game": 138,
+      "sourceRow": 2068,
+      "split": "train",
+      "whiteRating": 1741,
+      "blackRating": 1371,
+      "positions": 8
+    },
+    {
+      "game": 139,
+      "sourceRow": 8037,
+      "split": "train",
+      "whiteRating": 1790,
+      "blackRating": 1657,
+      "positions": 8
+    },
+    {
+      "game": 140,
+      "sourceRow": 14111,
+      "split": "train",
+      "whiteRating": 1617,
+      "blackRating": 1697,
+      "positions": 8
+    },
+    {
+      "game": 141,
+      "sourceRow": 8127,
+      "split": "test",
+      "whiteRating": 1433,
+      "blackRating": 1597,
+      "positions": 8
+    },
+    {
+      "game": 142,
+      "sourceRow": 8057,
+      "split": "validation",
+      "whiteRating": 1834,
+      "blackRating": 1723,
+      "positions": 8
+    },
+    {
+      "game": 143,
+      "sourceRow": 100,
+      "split": "train",
+      "whiteRating": 1745,
+      "blackRating": 1714,
+      "positions": 8
+    },
+    {
+      "game": 144,
+      "sourceRow": 12104,
+      "split": "train",
+      "whiteRating": 1730,
+      "blackRating": 1656,
+      "positions": 8
+    },
+    {
+      "game": 145,
+      "sourceRow": 12034,
+      "split": "train",
+      "whiteRating": 1590,
+      "blackRating": 1656,
+      "positions": 8
+    },
+    {
+      "game": 146,
+      "sourceRow": 18097,
+      "split": "test",
+      "whiteRating": 1574,
+      "blackRating": 1607,
+      "positions": 8
+    },
+    {
+      "game": 147,
+      "sourceRow": 118,
+      "split": "validation",
+      "whiteRating": 1783,
+      "blackRating": 1721,
+      "positions": 8
+    },
+    {
+      "game": 148,
+      "sourceRow": 14049,
+      "split": "train",
+      "whiteRating": 1502,
+      "blackRating": 1603,
+      "positions": 8
+    },
+    {
+      "game": 149,
+      "sourceRow": 19960,
+      "split": "train",
+      "whiteRating": 1623,
+      "blackRating": 1428,
+      "positions": 8
+    },
+    {
+      "game": 150,
+      "sourceRow": 19913,
+      "split": "train",
+      "whiteRating": 1558,
+      "blackRating": 1962,
+      "positions": 8
+    },
+    {
+      "game": 151,
+      "sourceRow": 6179,
+      "split": "test",
+      "whiteRating": 1654,
+      "blackRating": 1573,
+      "positions": 8
+    },
+    {
+      "game": 152,
+      "sourceRow": 12049,
+      "split": "validation",
+      "whiteRating": 1600,
+      "blackRating": 1584,
+      "positions": 7
+    },
+    {
+      "game": 153,
+      "sourceRow": 14026,
+      "split": "train",
+      "whiteRating": 1550,
+      "blackRating": 1496,
+      "positions": 8
+    },
+    {
+      "game": 154,
+      "sourceRow": 18098,
+      "split": "train",
+      "whiteRating": 1612,
+      "blackRating": 1618,
+      "positions": 8
+    },
+    {
+      "game": 155,
+      "sourceRow": 14033,
+      "split": "train",
+      "whiteRating": 1545,
+      "blackRating": 1491,
+      "positions": 8
+    },
+    {
+      "game": 156,
+      "sourceRow": 16115,
+      "split": "test",
+      "whiteRating": 1413,
+      "blackRating": 1616,
+      "positions": 8
+    },
+    {
+      "game": 157,
+      "sourceRow": 16094,
+      "split": "validation",
+      "whiteRating": 1587,
+      "blackRating": 1592,
+      "positions": 8
+    },
+    {
+      "game": 158,
+      "sourceRow": 8054,
+      "split": "train",
+      "whiteRating": 1825,
+      "blackRating": 1769,
+      "positions": 8
+    },
+    {
+      "game": 159,
+      "sourceRow": 2199,
+      "split": "train",
+      "whiteRating": 1555,
+      "blackRating": 1575,
+      "positions": 8
+    },
+    {
+      "game": 160,
+      "sourceRow": 19889,
+      "split": "train",
+      "whiteRating": 1561,
+      "blackRating": 1562,
+      "positions": 8
+    },
+    {
+      "game": 161,
+      "sourceRow": 8032,
+      "split": "test",
+      "whiteRating": 1673,
+      "blackRating": 1678,
+      "positions": 8
+    },
+    {
+      "game": 162,
+      "sourceRow": 19920,
+      "split": "validation",
+      "whiteRating": 1860,
+      "blackRating": 1650,
+      "positions": 8
+    },
+    {
+      "game": 163,
+      "sourceRow": 6105,
+      "split": "train",
+      "whiteRating": 1660,
+      "blackRating": 1685,
+      "positions": 8
+    },
+    {
+      "game": 164,
+      "sourceRow": 18100,
+      "split": "train",
+      "whiteRating": 1657,
+      "blackRating": 1640,
+      "positions": 8
+    },
+    {
+      "game": 165,
+      "sourceRow": 8066,
+      "split": "train",
+      "whiteRating": 1811,
+      "blackRating": 1755,
+      "positions": 8
+    },
+    {
+      "game": 166,
+      "sourceRow": 6018,
+      "split": "test",
+      "whiteRating": 1456,
+      "blackRating": 1765,
+      "positions": 8
+    },
+    {
+      "game": 167,
+      "sourceRow": 6167,
+      "split": "validation",
+      "whiteRating": 1678,
+      "blackRating": 1649,
+      "positions": 8
+    },
+    {
+      "game": 168,
+      "sourceRow": 8042,
+      "split": "train",
+      "whiteRating": 1662,
+      "blackRating": 1656,
+      "positions": 8
+    },
+    {
+      "game": 169,
+      "sourceRow": 12105,
+      "split": "train",
+      "whiteRating": 1662,
+      "blackRating": 1844,
+      "positions": 8
+    },
+    {
+      "game": 170,
+      "sourceRow": 16173,
+      "split": "train",
+      "whiteRating": 1649,
+      "blackRating": 1756,
+      "positions": 8
+    },
+    {
+      "game": 171,
+      "sourceRow": 2191,
+      "split": "test",
+      "whiteRating": 1433,
+      "blackRating": 1653,
+      "positions": 8
+    },
+    {
+      "game": 172,
+      "sourceRow": 12052,
+      "split": "validation",
+      "whiteRating": 1587,
+      "blackRating": 1582,
+      "positions": 8
+    },
+    {
+      "game": 173,
+      "sourceRow": 19958,
+      "split": "train",
+      "whiteRating": 1638,
+      "blackRating": 1679,
+      "positions": 8
+    },
+    {
+      "game": 174,
+      "sourceRow": 16171,
+      "split": "train",
+      "whiteRating": 1689,
+      "blackRating": 1746,
+      "positions": 8
+    },
+    {
+      "game": 175,
+      "sourceRow": 14125,
+      "split": "train",
+      "whiteRating": 1613,
+      "blackRating": 1613,
+      "positions": 8
+    },
+    {
+      "game": 176,
+      "sourceRow": 18178,
+      "split": "test",
+      "whiteRating": 1961,
+      "blackRating": 1905,
+      "positions": 8
+    },
+    {
+      "game": 177,
+      "sourceRow": 18008,
+      "split": "validation",
+      "whiteRating": 1984,
+      "blackRating": 1846,
+      "positions": 8
+    },
+    {
+      "game": 178,
+      "sourceRow": 18006,
+      "split": "train",
+      "whiteRating": 1976,
+      "blackRating": 1875,
+      "positions": 8
+    },
+    {
+      "game": 179,
+      "sourceRow": 14196,
+      "split": "train",
+      "whiteRating": 1993,
+      "blackRating": 1830,
+      "positions": 8
+    },
+    {
+      "game": 180,
+      "sourceRow": 18148,
+      "split": "train",
+      "whiteRating": 2076,
+      "blackRating": 2123,
+      "positions": 8
+    },
+    {
+      "game": 181,
+      "sourceRow": 19996,
+      "split": "test",
+      "whiteRating": 1798,
+      "blackRating": 2044,
+      "positions": 8
+    },
+    {
+      "game": 182,
+      "sourceRow": 18179,
+      "split": "validation",
+      "whiteRating": 1899,
+      "blackRating": 1702,
+      "positions": 8
+    },
+    {
+      "game": 183,
+      "sourceRow": 8004,
+      "split": "train",
+      "whiteRating": 1862,
+      "blackRating": 1871,
+      "positions": 8
+    },
+    {
+      "game": 184,
+      "sourceRow": 20022,
+      "split": "train",
+      "whiteRating": 1871,
+      "blackRating": 1866,
+      "positions": 8
+    },
+    {
+      "game": 185,
+      "sourceRow": 8178,
+      "split": "train",
+      "whiteRating": 1712,
+      "blackRating": 1973,
+      "positions": 8
+    },
+    {
+      "game": 186,
+      "sourceRow": 8108,
+      "split": "test",
+      "whiteRating": 2012,
+      "blackRating": 2074,
+      "positions": 8
+    },
+    {
+      "game": 187,
+      "sourceRow": 16139,
+      "split": "validation",
+      "whiteRating": 1828,
+      "blackRating": 1802,
+      "positions": 8
+    },
+    {
+      "game": 188,
+      "sourceRow": 10178,
+      "split": "train",
+      "whiteRating": 1809,
+      "blackRating": 2058,
+      "positions": 8
+    },
+    {
+      "game": 189,
+      "sourceRow": 8181,
+      "split": "train",
+      "whiteRating": 1953,
+      "blackRating": 1770,
+      "positions": 8
+    },
+    {
+      "game": 190,
+      "sourceRow": 18002,
+      "split": "train",
+      "whiteRating": 2003,
+      "blackRating": 1985,
+      "positions": 8
+    },
+    {
+      "game": 191,
+      "sourceRow": 8200,
+      "split": "test",
+      "whiteRating": 1872,
+      "blackRating": 1919,
+      "positions": 8
+    },
+    {
+      "game": 192,
+      "sourceRow": 18036,
+      "split": "validation",
+      "whiteRating": 1770,
+      "blackRating": 1880,
+      "positions": 8
+    },
+    {
+      "game": 193,
+      "sourceRow": 19997,
+      "split": "train",
+      "whiteRating": 2001,
+      "blackRating": 2030,
+      "positions": 8
+    },
+    {
+      "game": 194,
+      "sourceRow": 16140,
+      "split": "train",
+      "whiteRating": 2318,
+      "blackRating": 1830,
+      "positions": 8
+    },
+    {
+      "game": 195,
+      "sourceRow": 18037,
+      "split": "train",
+      "whiteRating": 1891,
+      "blackRating": 1910,
+      "positions": 7
+    },
+    {
+      "game": 196,
+      "sourceRow": 12150,
+      "split": "test",
+      "whiteRating": 1804,
+      "blackRating": 1895,
+      "positions": 8
+    },
+    {
+      "game": 197,
+      "sourceRow": 18041,
+      "split": "validation",
+      "whiteRating": 1876,
+      "blackRating": 1869,
+      "positions": 8
+    },
+    {
+      "game": 198,
+      "sourceRow": 12178,
+      "split": "train",
+      "whiteRating": 1911,
+      "blackRating": 1894,
+      "positions": 8
+    },
+    {
+      "game": 199,
+      "sourceRow": 19918,
+      "split": "train",
+      "whiteRating": 1653,
+      "blackRating": 2040,
+      "positions": 8
+    },
+    {
+      "game": 200,
+      "sourceRow": 16133,
+      "split": "train",
+      "whiteRating": 2005,
+      "blackRating": 1809,
+      "positions": 8
+    },
+    {
+      "game": 201,
+      "sourceRow": 19999,
+      "split": "test",
+      "whiteRating": 2010,
+      "blackRating": 1781,
+      "positions": 8
+    },
+    {
+      "game": 202,
+      "sourceRow": 20024,
+      "split": "validation",
+      "whiteRating": 2049,
+      "blackRating": 1882,
+      "positions": 7
+    },
+    {
+      "game": 203,
+      "sourceRow": 18028,
+      "split": "train",
+      "whiteRating": 1901,
+      "blackRating": 1918,
+      "positions": 8
+    },
+    {
+      "game": 204,
+      "sourceRow": 18026,
+      "split": "train",
+      "whiteRating": 1938,
+      "blackRating": 1923,
+      "positions": 8
+    },
+    {
+      "game": 205,
+      "sourceRow": 12143,
+      "split": "train",
+      "whiteRating": 1875,
+      "blackRating": 1921,
+      "positions": 8
+    },
+    {
+      "game": 206,
+      "sourceRow": 12192,
+      "split": "test",
+      "whiteRating": 1947,
+      "blackRating": 1771,
+      "positions": 8
+    },
+    {
+      "game": 207,
+      "sourceRow": 18029,
+      "split": "validation",
+      "whiteRating": 1891,
+      "blackRating": 1832,
+      "positions": 8
+    },
+    {
+      "game": 208,
+      "sourceRow": 16127,
+      "split": "train",
+      "whiteRating": 1816,
+      "blackRating": 1817,
+      "positions": 8
+    },
+    {
+      "game": 209,
+      "sourceRow": 2143,
+      "split": "train",
+      "whiteRating": 1851,
+      "blackRating": 1887,
+      "positions": 8
+    },
+    {
+      "game": 210,
+      "sourceRow": 18169,
+      "split": "train",
+      "whiteRating": 1955,
+      "blackRating": 1696,
+      "positions": 8
+    },
+    {
+      "game": 211,
+      "sourceRow": 10027,
+      "split": "test",
+      "whiteRating": 1784,
+      "blackRating": 2121,
+      "positions": 8
+    },
+    {
+      "game": 212,
+      "sourceRow": 19968,
+      "split": "validation",
+      "whiteRating": 1860,
+      "blackRating": 1851,
+      "positions": 8
+    },
+    {
+      "game": 213,
+      "sourceRow": 2194,
+      "split": "train",
+      "whiteRating": 1807,
+      "blackRating": 1798,
+      "positions": 8
+    },
+    {
+      "game": 214,
+      "sourceRow": 19895,
+      "split": "train",
+      "whiteRating": 1568,
+      "blackRating": 2067,
+      "positions": 8
+    },
+    {
+      "game": 215,
+      "sourceRow": 8168,
+      "split": "train",
+      "whiteRating": 1842,
+      "blackRating": 2013,
+      "positions": 8
+    },
+    {
+      "game": 216,
+      "sourceRow": 14198,
+      "split": "test",
+      "whiteRating": 1796,
+      "blackRating": 1832,
+      "positions": 8
+    },
+    {
+      "game": 217,
+      "sourceRow": 18190,
+      "split": "validation",
+      "whiteRating": 1841,
+      "blackRating": 1929,
+      "positions": 8
+    },
+    {
+      "game": 218,
+      "sourceRow": 8172,
+      "split": "train",
+      "whiteRating": 1688,
+      "blackRating": 1995,
+      "positions": 8
+    },
+    {
+      "game": 219,
+      "sourceRow": 19965,
+      "split": "train",
+      "whiteRating": 1882,
+      "blackRating": 2193,
+      "positions": 8
+    },
+    {
+      "game": 220,
+      "sourceRow": 19993,
+      "split": "train",
+      "whiteRating": 2056,
+      "blackRating": 1873,
+      "positions": 8
+    },
+    {
+      "game": 221,
+      "sourceRow": 12182,
+      "split": "test",
+      "whiteRating": 1929,
+      "blackRating": 1916,
+      "positions": 8
+    },
+    {
+      "game": 222,
+      "sourceRow": 8166,
+      "split": "validation",
+      "whiteRating": 1935,
+      "blackRating": 1999,
+      "positions": 8
+    },
+    {
+      "game": 223,
+      "sourceRow": 12181,
+      "split": "train",
+      "whiteRating": 1904,
+      "blackRating": 2122,
+      "positions": 8
+    },
+    {
+      "game": 224,
+      "sourceRow": 12193,
+      "split": "train",
+      "whiteRating": 2195,
+      "blackRating": 1952,
+      "positions": 8
+    },
+    {
+      "game": 225,
+      "sourceRow": 18016,
+      "split": "train",
+      "whiteRating": 1946,
+      "blackRating": 1976,
+      "positions": 8
+    },
+    {
+      "game": 226,
+      "sourceRow": 18172,
+      "split": "test",
+      "whiteRating": 1894,
+      "blackRating": 1946,
+      "positions": 8
+    },
+    {
+      "game": 227,
+      "sourceRow": 6199,
+      "split": "validation",
+      "whiteRating": 1783,
+      "blackRating": 1847,
+      "positions": 8
+    },
+    {
+      "game": 228,
+      "sourceRow": 19983,
+      "split": "train",
+      "whiteRating": 1770,
+      "blackRating": 2053,
+      "positions": 8
+    },
+    {
+      "game": 229,
+      "sourceRow": 12149,
+      "split": "train",
+      "whiteRating": 1905,
+      "blackRating": 2022,
+      "positions": 8
+    },
+    {
+      "game": 230,
+      "sourceRow": 16129,
+      "split": "train",
+      "whiteRating": 2043,
+      "blackRating": 1814,
+      "positions": 8
+    },
+    {
+      "game": 231,
+      "sourceRow": 18018,
+      "split": "test",
+      "whiteRating": 1964,
+      "blackRating": 2087,
+      "positions": 8
+    },
+    {
+      "game": 232,
+      "sourceRow": 8174,
+      "split": "validation",
+      "whiteRating": 2006,
+      "blackRating": 1757,
+      "positions": 8
+    },
+    {
+      "game": 233,
+      "sourceRow": 8191,
+      "split": "train",
+      "whiteRating": 1939,
+      "blackRating": 2008,
+      "positions": 8
+    },
+    {
+      "game": 234,
+      "sourceRow": 19985,
+      "split": "train",
+      "whiteRating": 1883,
+      "blackRating": 2067,
+      "positions": 8
+    },
+    {
+      "game": 235,
+      "sourceRow": 12157,
+      "split": "train",
+      "whiteRating": 1932,
+      "blackRating": 1886,
+      "positions": 8
+    },
+    {
+      "game": 236,
+      "sourceRow": 18107,
+      "split": "test",
+      "whiteRating": 2213,
+      "blackRating": 2224,
+      "positions": 8
+    },
+    {
+      "game": 237,
+      "sourceRow": 18114,
+      "split": "validation",
+      "whiteRating": 2148,
+      "blackRating": 2185,
+      "positions": 8
+    },
+    {
+      "game": 238,
+      "sourceRow": 12028,
+      "split": "train",
+      "whiteRating": 2180,
+      "blackRating": 2298,
+      "positions": 8
+    },
+    {
+      "game": 239,
+      "sourceRow": 20011,
+      "split": "train",
+      "whiteRating": 2007,
+      "blackRating": 2249,
+      "positions": 8
+    },
+    {
+      "game": 240,
+      "sourceRow": 12027,
+      "split": "train",
+      "whiteRating": 2308,
+      "blackRating": 2173,
+      "positions": 8
+    },
+    {
+      "game": 241,
+      "sourceRow": 18106,
+      "split": "test",
+      "whiteRating": 2182,
+      "blackRating": 2201,
+      "positions": 8
+    },
+    {
+      "game": 242,
+      "sourceRow": 18105,
+      "split": "validation",
+      "whiteRating": 2200,
+      "blackRating": 2188,
+      "positions": 8
+    },
+    {
+      "game": 243,
+      "sourceRow": 20013,
+      "split": "train",
+      "whiteRating": 2239,
+      "blackRating": 2401,
+      "positions": 8
+    },
+    {
+      "game": 244,
+      "sourceRow": 18108,
+      "split": "train",
+      "whiteRating": 2089,
+      "blackRating": 2218,
+      "positions": 8
+    },
+    {
+      "game": 245,
+      "sourceRow": 20007,
+      "split": "train",
+      "whiteRating": 2232,
+      "blackRating": 2272,
+      "positions": 8
+    },
+    {
+      "game": 246,
+      "sourceRow": 18103,
+      "split": "test",
+      "whiteRating": 2100,
+      "blackRating": 2212,
+      "positions": 8
+    },
+    {
+      "game": 247,
+      "sourceRow": 20017,
+      "split": "validation",
+      "whiteRating": 2162,
+      "blackRating": 2214,
+      "positions": 8
+    },
+    {
+      "game": 248,
+      "sourceRow": 20016,
+      "split": "train",
+      "whiteRating": 2229,
+      "blackRating": 2220,
+      "positions": 7
+    },
+    {
+      "game": 249,
+      "sourceRow": 20005,
+      "split": "train",
+      "whiteRating": 2283,
+      "blackRating": 2358,
+      "positions": 8
+    },
+    {
+      "game": 250,
+      "sourceRow": 10150,
+      "split": "train",
+      "whiteRating": 2199,
+      "blackRating": 2233,
+      "positions": 8
+    },
+    {
+      "game": 251,
+      "sourceRow": 18109,
+      "split": "test",
+      "whiteRating": 2223,
+      "blackRating": 2084,
+      "positions": 8
+    },
+    {
+      "game": 252,
+      "sourceRow": 20018,
+      "split": "validation",
+      "whiteRating": 2236,
+      "blackRating": 2148,
+      "positions": 8
+    },
+    {
+      "game": 253,
+      "sourceRow": 18111,
+      "split": "train",
+      "whiteRating": 2205,
+      "blackRating": 2072,
+      "positions": 8
+    },
+    {
+      "game": 254,
+      "sourceRow": 20008,
+      "split": "train",
+      "whiteRating": 2264,
+      "blackRating": 2082,
+      "positions": 8
+    },
+    {
+      "game": 255,
+      "sourceRow": 20006,
+      "split": "train",
+      "whiteRating": 2214,
+      "blackRating": 2286,
+      "positions": 8
+    },
+    {
+      "game": 256,
+      "sourceRow": 10151,
+      "split": "test",
+      "whiteRating": 2239,
+      "blackRating": 2198,
+      "positions": 8
+    },
+    {
+      "game": 257,
+      "sourceRow": 18115,
+      "split": "validation",
+      "whiteRating": 2200,
+      "blackRating": 2183,
+      "positions": 8
+    },
+    {
+      "game": 258,
+      "sourceRow": 8079,
+      "split": "train",
+      "whiteRating": 2177,
+      "blackRating": 2024,
+      "positions": 8
+    },
+    {
+      "game": 259,
+      "sourceRow": 20015,
+      "split": "train",
+      "whiteRating": 2094,
+      "blackRating": 2228,
+      "positions": 8
+    },
+    {
+      "game": 260,
+      "sourceRow": 10149,
+      "split": "train",
+      "whiteRating": 2622,
+      "blackRating": 2188,
+      "positions": 8
+    },
+    {
+      "game": 261,
+      "sourceRow": 10153,
+      "split": "test",
+      "whiteRating": 2183,
+      "blackRating": 2257,
+      "positions": 8
+    },
+    {
+      "game": 262,
+      "sourceRow": 20019,
+      "split": "validation",
+      "whiteRating": 2268,
+      "blackRating": 2254,
+      "positions": 8
+    },
+    {
+      "game": 263,
+      "sourceRow": 12026,
+      "split": "train",
+      "whiteRating": 2166,
+      "blackRating": 2318,
+      "positions": 7
+    },
+    {
+      "game": 264,
+      "sourceRow": 8109,
+      "split": "train",
+      "whiteRating": 2017,
+      "blackRating": 2232,
+      "positions": 8
+    },
+    {
+      "game": 265,
+      "sourceRow": 8164,
+      "split": "train",
+      "whiteRating": 1977,
+      "blackRating": 2241,
+      "positions": 8
+    },
+    {
+      "game": 266,
+      "sourceRow": 10148,
+      "split": "test",
+      "whiteRating": 2182,
+      "blackRating": 2210,
+      "positions": 8
+    },
+    {
+      "game": 267,
+      "sourceRow": 6080,
+      "split": "validation",
+      "whiteRating": 2242,
+      "blackRating": 1967,
+      "positions": 7
+    },
+    {
+      "game": 268,
+      "sourceRow": 10152,
+      "split": "train",
+      "whiteRating": 2184,
+      "blackRating": 2200,
+      "positions": 8
+    }
+  ],
+  "limits": "Public online game records; titles and human status are not independently verified; not a representative database sample."
+}

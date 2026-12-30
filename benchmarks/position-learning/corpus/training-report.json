@@ -1,0 +1,113 @@
+{
+  "method": "Bounded \u00b1250 CP ridge residual against independent 50,000-node Stockfish position scores. Whole-game splits, exact board deduplication; only validation selects ridge; test evaluated once.",
+  "labelMethod": "Unrestricted Stockfish; fresh hash per position; exact full legal-move set compared independently; only position scores labeled.",
+  "referenceEngine": "Stockfish dev-20261226-2ff5946d",
+  "nodesPerPosition": 50000,
+  "totalVerifiedPositions": 2137,
+  "excludedPositions": {
+    "outside1000Cp": 118,
+    "mate": 97
+  },
+  "uniqueGames": 268,
+  "candidateWeights": [
+    -0.027367769548076796,
+    0.057026990185659356,
+    -0.0452994995893955,
+    -0.029058098725410122,
+    -0.2690652310269484,
+    -0.2757644753417306,
+    0.6094509517618284,
+    0.28580002269343097,
+    -0.09791102435619467,
+    0.6333464886330389,
+    -0.23259162186445875,
+    0.4347620733080686
+  ],
+  "selectedRidge": 1000,
+  "featureNames": [
+    "baseEval",
+    "pawnDifference",
+    "knightDifference",
+    "bishopDifference",
+    "rookDifference",
+    "queenDifference",
+    "openingFundamentals",
+    "slidingMobility",
+    "baseTimesPhase",
+    "kingSafety",
+    "endgameKingActivity",
+    "tempo"
+  ],
+  "validationTrials": [
+    {
+      "ridge": 1,
+      "maeCp": 206.077
+    },
+    {
+      "ridge": 3,
+      "maeCp": 206.068
+    },
+    {
+      "ridge": 10,
+      "maeCp": 206.019
+    },
+    {
+      "ridge": 30,
+      "maeCp": 205.786
+    },
+    {
+      "ridge": 100,
+      "maeCp": 204.68
+    },
+    {
+      "ridge": 300,
+      "maeCp": 202.202
+    },
+    {
+      "ridge": 1000,
+      "maeCp": 198.156
+    }
+  ],
+  "baseline": {
+    "train": {
+      "positions": 1150,
+      "maeCp": 222.585,
+      "rmseCp": 321.544,
+      "medianAbsoluteErrorCp": 143.5
+    },
+    "validation": {
+      "positions": 386,
+      "maeCp": 197.096,
+      "rmseCp": 275.761,
+      "medianAbsoluteErrorCp": 124.0
+    },
+    "test": {
+      "positions": 386,
+      "maeCp": 213.484,
+      "rmseCp": 298.068,
+      "medianAbsoluteErrorCp": 148.0
+    }
+  },
+  "candidate": {
+    "train": {
+      "positions": 1150,
+      "maeCp": 213.534,
+      "rmseCp": 301.96,
+      "medianAbsoluteErrorCp": 146.778
+    },
+    "validation": {
+      "positions": 386,
+      "maeCp": 198.156,
+      "rmseCp": 268.091,
+      "medianAbsoluteErrorCp": 136.199
+    },
+    "test": {
+      "positions": 386,
+      "maeCp": 206.943,
+      "rmseCp": 283.585,
+      "medianAbsoluteErrorCp": 142.167
+    }
+  },
+  "testMaeReductionPct": 3.06,
+  "limits": "These labels approximate chess position quality, not player identity or move choice. Static held-out accuracy is not playing strength; the separate candidate must be tested in real games."
+}

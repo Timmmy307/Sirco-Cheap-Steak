@@ -11,6 +11,11 @@ const here=dirname(fileURLToPath(import.meta.url));
 const root=resolve(here,'../..');
 const port=Number(process.env.PORT??8766);
 const binary=resolve(process.env.ENGINE_BIN||resolve(root,'build','sirco-cheap-steak'));
+if(!fs.existsSync(binary))throw new Error('Build the engine before starting the service');
+const engineIdentity=(await inspect(binary,[])).engineId;
+// The historical rating profiles apply only to the baseline executable.
+const experimentalEngine=engineIdentity!=='Sirco Cheap Steak 0.3.2';
+
 const stateFile=resolve(process.env.STATE_FILE||resolve(root,'data','state.json'));
 const apiKey=process.env.BOT_API_KEY||'';
 const configs=JSON.parse(fs.readFileSync(resolve(here,'profiles.json'),'utf8')).profiles;
@@ -34,12 +39,13 @@ function available(profile,date=new Date()){
 }
 function config(id){const p=configs.find(x=>x.id===id);if(!p)error(404,'Unknown bot');return p;}
 function rating(p){
+ if(experimentalEngine)return {estimate:null,games:0,wins:0,losses:0,draws:0,source:'Experimental engine; independent calibration not established'};
  const r=state.ratings[p.id]||{estimate:p.rating,games:0,wins:0,losses:0,draws:0};
  return {...r,source:r.games?'local reference matches (provisional)':p.ratingSource};
 }
 function activeCount(id){return Object.values(state.matches).filter(m=>m.bot.id===id&&m.status==='active').length;}
 function bots(){
- return configs.map(p=>({id:p.id,name:p.name,kind:'bot',isBot:true,disclosed:true,
+ return configs.map(p=>({id:p.id,name:experimentalEngine?p.name+' — experimental':p.name,kind:'bot',isBot:true,disclosed:true,engineId:engineIdentity,experimental:experimentalEngine,
   rating:rating(p),searchDepth:p.searchDepth,availability:{scheduled:available(p),active:activeCount(p.id),capacity:p.capacity,timezone:'UTC',windows:p.scheduleUtc}}));
 }
 function find(id){const m=state.matches[id];if(!m)error(404,'Unknown match');return m;}
@@ -52,7 +58,7 @@ function resultFor(winner){return winner==='white'?'1-0':winner==='black'?'0-1':
 function finish(m,winner,reason,at=now()){
  if(m.status!=='active')return;
  m.clocks=remaining(m,at);m.status='completed';m.winner=winner;m.result=resultFor(winner);m.reason=reason;m.endedAt=at;
- if(m.rated&&reason!=='safety-ply-cap'&&Number.isFinite(m.opponent.referenceRating)){
+ if(!experimentalEngine&&m.rated&&reason!=='safety-ply-cap'&&Number.isFinite(m.opponent.referenceRating)){
    const p=config(m.bot.id);const r=state.ratings[p.id]||{estimate:p.rating??m.opponent.referenceRating,games:0,wins:0,losses:0,draws:0};
    const score=winner===null?.5:winner===m.bot.color?1:0;
    const expected=1/(1+10**((m.opponent.referenceRating-r.estimate)/400));
@@ -96,7 +102,7 @@ async function route(req,res){
  if(req.method==='GET'&&pathname==='/'){
   const page=fs.readFileSync(resolve(root,'web','index.html'));res.writeHead(200,{'content-type':'text/html; charset=utf-8','cache-control':'no-store'});res.end(page);return;
  }
- if(req.method==='GET'&&pathname==='/v1/health')return reply(res,200,{status:'ok',engine:'Sirco Cheap Steak',service:'disclosed-bot-service',activeEngineJobs:jobs,localOnly:true});
+ if(req.method==='GET'&&pathname==='/v1/health')return reply(res,200,{status:'ok',engine:'Sirco Cheap Steak',engineId:engineIdentity,experimental:experimentalEngine,service:'disclosed-bot-service',activeEngineJobs:jobs,localOnly:true});
  if(req.method==='GET'&&pathname==='/v1/bots')return reply(res,200,{bots:bots(),presentationPaces:PACE_OPTIONS,clockReserveMs:CLOCK_RESERVE_MS,styles:STYLES});
  if(req.method==='GET'&&pathname==='/v1/matches')return reply(res,200,{matches:Object.values(state.matches).map(view)});
  if(req.method==='POST'&&pathname==='/v1/matches'){
@@ -107,6 +113,7 @@ async function route(req,res){
   const base=b.baseMs??300000,inc=b.incrementMs??0;
   if(!Number.isInteger(base)||base<60000||base>3600000||!Number.isInteger(inc)||inc<0||inc>60000)error(400,'Invalid clock');
   const pace=getPace(b.paceMode??'off');if(!pace)error(400,'Unknown presentation pace');
+  if(b.rated===true&&experimentalEngine)error(400,'Experimental engines do not inherit baseline ratings');
   if(b.rated===true&&pace.id!=='off')error(400,'Paced matches are unrated until separately calibrated');
   const style=getStyle(b.style??'balanced');if(!style)error(400,'Unknown strategic preference');
   if(b.rated===true&&style.id!=='balanced')error(400,'Alternate strategies are unrated until separately calibrated');
@@ -115,7 +122,7 @@ async function route(req,res){
   const pos=await engine([]);
   if(activeCount(p.id)>=p.capacity)error(409,'Bot capacity filled');
   const id=randomUUID();const t=now();
-  const m={id,bot:{id:p.id,name:p.name,isBot:true,kind:'bot',color:b.botColor,disclosed:true,searchDepth:p.searchDepth,style:style.id,styleLabel:style.label},
+  const m={id,bot:{id:p.id,name:experimentalEngine?p.name+' — experimental':p.name,isBot:true,kind:'bot',color:b.botColor,disclosed:true,engineId:engineIdentity,experimental:experimentalEngine,searchDepth:p.searchDepth,style:style.id,styleLabel:style.label},
    opponent:{kind:o.kind,referenceRating:b.rated===true?o.referenceRating:null},rated:b.rated===true,status:'active',result:null,
    paceMode:pace.id,presentationPacing:{...pace,clockReserveMs:CLOCK_RESERVE_MS,disclosed:true},
    baseMs:base,incrementMs:inc,clocks:{white:base,black:base},turnStartedAt:t,createdAt:t,
@@ -148,7 +155,6 @@ async function route(req,res){
   return reply(res,200,view(m));
  });
 }
-if(!fs.existsSync(binary))throw new Error('Build the engine before starting the service');
 const server=http.createServer((req,res)=>{route(req,res).catch(e=>{if(!res.headersSent)reply(res,e.status||500,{error:e.status?e.message:'Service error'});else res.end();if(!e.status)console.error(e);});});
 server.listen(port,'127.0.0.1',()=>console.log('Sirco disclosed-bot service: http://127.0.0.1:'+server.address().port));
 setInterval(()=>{for(const m of Object.values(state.matches))if(m.status==='active'&&!activeLocks.has(m.id))flag(m);},1000).unref();

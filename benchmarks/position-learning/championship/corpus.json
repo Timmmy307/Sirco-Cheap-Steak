@@ -1,0 +1,360 @@
+{
+  "method": "Additional external holdout: five positions per World Championship game, no game or board overlap with training data used. No refitting or model selection.",
+  "sourceUrl": "https://pgnmentor.com/files.html",
+  "mirrors": [
+    {
+      "year": 2016,
+      "url": "https://github.com/rozim/ChessData/blob/master/PgnMentor/WorldChamp2016.pgn",
+      "sha": "4b201b642c442353bed0d7d0fdcda3a244f827f9"
+    },
+    {
+      "year": 2018,
+      "url": "https://github.com/rozim/ChessData/blob/master/PgnMentor/WorldChamp2018.pgn",
+      "sha": "ae567ed6d683e660ca644e27c6b0dd514a8b9066"
+    },
+    {
+      "year": 2021,
+      "url": "https://github.com/rozim/ChessData/blob/master/PgnMentor/WorldChamp2021.pgn",
+      "sha": "411a41827109a0372389938b86a7411a7c1089a3"
+    }
+  ],
+  "games": [
+    {
+      "game": 1,
+      "source": "WorldChamp2016.pgn",
+      "round": "1",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 2,
+      "source": "WorldChamp2016.pgn",
+      "round": "2",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 5
+    },
+    {
+      "game": 3,
+      "source": "WorldChamp2016.pgn",
+      "round": "3",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 4,
+      "source": "WorldChamp2016.pgn",
+      "round": "4",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 5
+    },
+    {
+      "game": 5,
+      "source": "WorldChamp2016.pgn",
+      "round": "5",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 6,
+      "source": "WorldChamp2016.pgn",
+      "round": "6",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 4
+    },
+    {
+      "game": 7,
+      "source": "WorldChamp2016.pgn",
+      "round": "7",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 5
+    },
+    {
+      "game": 8,
+      "source": "WorldChamp2016.pgn",
+      "round": "8",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 9,
+      "source": "WorldChamp2016.pgn",
+      "round": "9",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 5
+    },
+    {
+      "game": 10,
+      "source": "WorldChamp2016.pgn",
+      "round": "10",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 11,
+      "source": "WorldChamp2016.pgn",
+      "round": "11",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 4
+    },
+    {
+      "game": 12,
+      "source": "WorldChamp2016.pgn",
+      "round": "12",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 4
+    },
+    {
+      "game": 13,
+      "source": "WorldChamp2016.pgn",
+      "round": "1",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 4
+    },
+    {
+      "game": 14,
+      "source": "WorldChamp2016.pgn",
+      "round": "2",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 15,
+      "source": "WorldChamp2016.pgn",
+      "round": "3",
+      "whiteRating": 2772,
+      "blackRating": 2853,
+      "positions": 4
+    },
+    {
+      "game": 16,
+      "source": "WorldChamp2016.pgn",
+      "round": "4",
+      "whiteRating": 2853,
+      "blackRating": 2772,
+      "positions": 5
+    },
+    {
+      "game": 17,
+      "source": "WorldChamp2018.pgn",
+      "round": "1",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 5
+    },
+    {
+      "game": 18,
+      "source": "WorldChamp2018.pgn",
+      "round": "2",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 19,
+      "source": "WorldChamp2018.pgn",
+      "round": "3",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 5
+    },
+    {
+      "game": 20,
+      "source": "WorldChamp2018.pgn",
+      "round": "4",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 21,
+      "source": "WorldChamp2018.pgn",
+      "round": "5",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 5
+    },
+    {
+      "game": 22,
+      "source": "WorldChamp2018.pgn",
+      "round": "6",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 23,
+      "source": "WorldChamp2018.pgn",
+      "round": "7",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 4
+    },
+    {
+      "game": 24,
+      "source": "WorldChamp2018.pgn",
+      "round": "8",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 5
+    },
+    {
+      "game": 25,
+      "source": "WorldChamp2018.pgn",
+      "round": "9",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 4
+    },
+    {
+      "game": 26,
+      "source": "WorldChamp2018.pgn",
+      "round": "10",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 4
+    },
+    {
+      "game": 27,
+      "source": "WorldChamp2018.pgn",
+      "round": "11",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 28,
+      "source": "WorldChamp2018.pgn",
+      "round": "12",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 5
+    },
+    {
+      "game": 29,
+      "source": "WorldChamp2018.pgn",
+      "round": "1",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 30,
+      "source": "WorldChamp2018.pgn",
+      "round": "2",
+      "whiteRating": 2832,
+      "blackRating": 2835,
+      "positions": 4
+    },
+    {
+      "game": 31,
+      "source": "WorldChamp2018.pgn",
+      "round": "3",
+      "whiteRating": 2835,
+      "blackRating": 2832,
+      "positions": 5
+    },
+    {
+      "game": 32,
+      "source": "WorldChamp2021.pgn",
+      "round": "1",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 5
+    },
+    {
+      "game": 33,
+      "source": "WorldChamp2021.pgn",
+      "round": "2",
+      "whiteRating": 2855,
+      "blackRating": 2782,
+      "positions": 5
+    },
+    {
+      "game": 34,
+      "source": "WorldChamp2021.pgn",
+      "round": "3",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 5
+    },
+    {
+      "game": 35,
+      "source": "WorldChamp2021.pgn",
+      "round": "4",
+      "whiteRating": 2855,
+      "blackRating": 2782,
+      "positions": 5
+    },
+    {
+      "game": 36,
+      "source": "WorldChamp2021.pgn",
+      "round": "5",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 5
+    },
+    {
+      "game": 37,
+      "source": "WorldChamp2021.pgn",
+      "round": "6",
+      "whiteRating": 2855,
+      "blackRating": 2782,
+      "positions": 5
+    },
+    {
+      "game": 38,
+      "source": "WorldChamp2021.pgn",
+      "round": "7",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 4
+    },
+    {
+      "game": 39,
+      "source": "WorldChamp2021.pgn",
+      "round": "8",
+      "whiteRating": 2855,
+      "blackRating": 2782,
+      "positions": 5
+    },
+    {
+      "game": 40,
+      "source": "WorldChamp2021.pgn",
+      "round": "9",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 5
+    },
+    {
+      "game": 41,
+      "source": "WorldChamp2021.pgn",
+      "round": "10",
+      "whiteRating": 2855,
+      "blackRating": 2782,
+      "positions": 5
+    },
+    {
+      "game": 42,
+      "source": "WorldChamp2021.pgn",
+      "round": "11",
+      "whiteRating": 2782,
+      "blackRating": 2855,
+      "positions": 5
+    }
+  ],
+  "positions": 200
+}

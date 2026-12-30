@@ -201,3 +201,21 @@ result when generating the final Markdown report:
     python3 scripts/report-personality-update.py --runs data/personality-update --checks data/personality-update/aggregate --low-clock data/test-results/high-strength/low-clock-result.json --out data/personality-update/report.md
 
 The numeric analysis is postgame evaluation, not an accelerated chess game.
+
+
+## 0.3.3 position-evaluation candidate
+
+The separate candidate is built with `make position-candidate`; it shares
+the latest baseline source and applies a bounded learned residual only to
+balanced evaluations. Its training input consists of board positions from
+public games labeled by independent Stockfish evaluation. See
+[position learning and held-out results](benchmarks/position-learning.md).
+
+The default remains the 0.3.2 engine. To select the candidate for a disclosed,
+unrated local match service, use a separate state file:
+
+    ENGINE_BIN=build/sirco-position-candidate STATE_FILE=data/position-candidate-state.json npm start
+
+The service reads the actual UCI engine name, includes it in bot identity and
+move telemetry, hides baseline-rated estimates for other engine versions,
+and rejects rated matches for experimental engines.

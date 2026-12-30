@@ -14,6 +14,9 @@
 #include <string>
 #include <thread>
 #include <vector>
+#ifdef SIRCO_POSITION_CANDIDATE
+#include "position_weights.hpp"
+#endif
 
 // A small, original UCI chess engine for the partnered study environment.
 // Board indexing is 0x88: a1=112, h8=7. White pieces are positive.
@@ -473,7 +476,7 @@ int kingSafetyBonus(const Board& b, const int pawns[2][8], int side, int enemyFo
     return score*std::min(2800,enemyForce)/2800;
 }
 
-int evaluate(const Board& b) {
+int evaluateBase(const Board& b) {
     int score = 0, materialNoPawns = 0, bishops[2] = {0,0};
     int pawns[2][8]{}, force[2]{};
     for (int s = 0; s < 128; ++s) {
@@ -544,6 +547,49 @@ int evaluate(const Board& b) {
         }
     }
     return b.side * score;
+}
+
+
+// A compact position-only feature vector. Training labels are independent
+// reference evaluations, not recorded player moves, ratings, or thinking times.
+std::array<double,12> positionFeatures(const Board& b, int baseCp) {
+    int counts[7]{}, material=0, activity=0;
+    int pawns[2][8]{}, force[2]{};
+    for(int s=0;s<128;++s) {
+        if(s&0x88){s+=7;continue;}
+        int p=b.sq[s],type=std::abs(p);if(!p)continue;
+        int side=signOf(p),idx=side==1?0:1;
+        counts[type]+=b.side*side;
+        if(type==PAWN) ++pawns[idx][fileOf(s)];
+        if(type>PAWN && type<KING){ material+=pieceValue(p);force[idx]+=pieceValue(p); }
+        if(type==BISHOP || type==ROOK) activity+=b.side*side*mobility(b,s);
+    }
+    const double phase=std::min(1.0,material/6580.0);
+    int safety=0,kingCenter=0;
+    for(int side:{1,-1}) {
+        safety+=b.side*side*kingSafetyBonus(b,pawns,side,force[side==1?1:0]);
+        int k=findKing(b,side);
+        if(k>=0) kingCenter+=b.side*side*(7-(std::abs(2*fileOf(k)-7)+std::abs(2*rowOf(k)-7))/2);
+    }
+    double base=baseCp/100.0;
+    return {base,double(counts[PAWN]),double(counts[KNIGHT]),double(counts[BISHOP]),
+            double(counts[ROOK]),double(counts[QUEEN]),
+            b.side*fundamentals(b)/100.0*phase,activity/10.0,base*phase,
+            safety/100.0,kingCenter*(1.0-phase),1.0};
+}
+
+int evaluate(const Board& b) {
+    int base=evaluateBase(b);
+#ifdef SIRCO_POSITION_CANDIDATE
+    // Fit is specific to balanced evaluation. Other strategies are untouched.
+    if(evaluationStyle==EvaluationStyle::Balanced) {
+        auto x=positionFeatures(b,base);
+        double residual=0;
+        for(size_t i=0;i<x.size();++i) residual+=x[i]*POSITION_CORRECTION[i];
+        base+=int(std::lround(100*std::clamp(residual,-2.5,2.5)));
+    }
+#endif
+    return base;
 }
 
 struct TTEntry { uint64_t key = 0; Move best{}; int score = 0; int depth = -1; int bound = 0; };
@@ -804,7 +850,12 @@ int main() {
     std::string line;
     while (std::getline(std::cin,line)) {
         if (line=="uci") {
-            std::cout<<"id name Sirco Cheap Steak 0.3.2\nid author Sirco\noption name Style type combo default Balanced var Balanced var Activity var Structure var KingSafety var Endgame\nuciok\n"<<std::flush;
+#ifdef SIRCO_POSITION_CANDIDATE
+            std::cout<<"id name Sirco Cheap Steak 0.3.3 position-evaluation candidate\n";
+#else
+            std::cout<<"id name Sirco Cheap Steak 0.3.2\n";
+#endif
+            std::cout<<"id author Sirco\noption name Style type combo default Balanced var Balanced var Activity var Structure var KingSafety var Endgame\nuciok\n"<<std::flush;
         } else if (line.rfind("setoption name Style value ",0)==0) {
             const std::string requested=line.substr(std::string("setoption name Style value ").size());
             EvaluationStyle next;
@@ -827,6 +878,12 @@ int main() {
             auto moves=legalMoves(board);
             std::cout<<"info string legalmoves";
             for (const auto& m:moves) std::cout<<' '<<moveName(m);
+            std::cout<<"\n"<<std::flush;
+        } else if (line=="features") {
+            stopWorker();
+            auto values=positionFeatures(board,evaluateBase(board));
+            std::cout<<"info string features";
+            for(double v:values) std::cout<<' '<<v;
             std::cout<<"\n"<<std::flush;
         } else if (line=="evaluate") {
             std::cout<<"info string evaluation cp "<<evaluate(board)<<"\n"<<std::flush;

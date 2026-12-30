@@ -1,0 +1,78 @@
+{
+  "method": "Static evaluations and a forced legal move, not chess match simulation",
+  "balancedRegressionPositions": 6,
+  "directPreviousBinaryCheck": false,
+  "colorSymmetryChecks": 25,
+  "forcedLegalMove": "a8b8",
+  "forcedMoveVerified": true,
+  "kingSafetyDirectionVerified": true,
+  "endgameDirectionVerified": true,
+  "positions": {
+    "start": {
+      "position": "startpos",
+      "previousBalancedCp": 0,
+      "evaluationsCp": {
+        "Balanced": 0,
+        "Activity": 0,
+        "Structure": 0,
+        "KingSafety": 0,
+        "Endgame": 0
+      }
+    },
+    "sheltered": {
+      "position": "fen r4rk1/ppp2ppp/2n5/3p4/3P4/2N2N2/PPP2PPP/R4RK1 w - - 0 1",
+      "previousBalancedCp": 352,
+      "evaluationsCp": {
+        "Balanced": 352,
+        "Activity": 364,
+        "Structure": 352,
+        "KingSafety": 347,
+        "Endgame": 352
+      }
+    },
+    "exposed": {
+      "position": "fen r4rk1/ppp2ppp/2n5/3p4/3P2PP/2N2N2/PPP2P2/R4RK1 w - - 0 1",
+      "previousBalancedCp": 388,
+      "evaluationsCp": {
+        "Balanced": 388,
+        "Activity": 400,
+        "Structure": 388,
+        "KingSafety": 362,
+        "Endgame": 388
+      }
+    },
+    "central_king": {
+      "position": "fen 8/8/4k3/8/3K4/3P4/8/8 w - - 0 1",
+      "previousBalancedCp": 131,
+      "evaluationsCp": {
+        "Balanced": 131,
+        "Activity": 131,
+        "Structure": 125,
+        "KingSafety": 131,
+        "Endgame": 157
+      }
+    },
+    "edge_king": {
+      "position": "fen 8/8/4k3/8/K7/3P4/8/8 w - - 0 1",
+      "previousBalancedCp": 107,
+      "evaluationsCp": {
+        "Balanced": 107,
+        "Activity": 107,
+        "Structure": 101,
+        "KingSafety": 107,
+        "Endgame": 112
+      }
+    },
+    "development": {
+      "position": "fen rnbqkbnr/pppppppp/8/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2",
+      "previousBalancedCp": -82,
+      "evaluationsCp": {
+        "Balanced": -82,
+        "Activity": -108,
+        "Structure": -82,
+        "KingSafety": -58,
+        "Endgame": -82
+      }
+    }
+  }
+}

@@ -51,7 +51,8 @@ try{
      ...(isBot?{presentationPacing:row.search?.presentationPacing}:{}),};
  });
  const game={game:1,studyColor:color,result:match.result,termination:match.reason,plies:rows.length,moves:match.moves,moveData:rows,finalClocksMs:match.clocks,wallTimeMs:Math.round(performance.now()-started)};
- const out={engine:'Sirco Cheap Steak 0.3.2 (local disclosed AI service)',stockfish:sfInfo,referenceTarget:elo,botId:profile,style,
+ const engineId=match.moveLog.find(row=>row.search?.engineId)?.search.engineId??'Unknown UCI engine';
+ const out={engine:engineId+' (local disclosed AI service)',stockfish:sfInfo,referenceTarget:elo,botId:profile,style,
    timeControl:{baseMs:300000,incrementMs:0,clockMode:'real service clocks, no acceleration',studyDepthCap:match.bot.searchDepth,paceMode:pace,presentationPacing:match.presentationPacing},games:[game],matchId:match.id};
  await mkdir(dirname(resolve(output)),{recursive:true});await writeFile(output,JSON.stringify(out,null,2)+'\n');
  console.log('Completed',game.result,game.termination,game.plies,'plies',Math.round(game.wallTimeMs/1000)+'s',output);
